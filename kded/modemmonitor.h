@@ -2,6 +2,7 @@
     SPDX-FileCopyrightText: 2009 Will Stephenson <wstephenson@kde.org>
     SPDX-FileCopyrightText: 2013 Lukas Tinkl <ltinkl@redhat.com>
     SPDX-FileCopyrightText: 2014 Jan Grulich <jgrulich@redhat.com>
+    SPDX-FileCopyrightText: 2026 Tushar Gupta <tushar.197712@gmail.com>
 
     SPDX-License-Identifier: LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL
 */
@@ -32,6 +33,9 @@ public Q_SLOTS:
     void unlockModem(const QString &modemUni);
 private Q_SLOTS:
     void requestPin(MMModemLock lock);
+
+    void sendUnlockCode(const QString &modemUni);
+    void closePrompt();
     void onSendPinArrived(QDBusPendingCallWatcher *);
 
 private:

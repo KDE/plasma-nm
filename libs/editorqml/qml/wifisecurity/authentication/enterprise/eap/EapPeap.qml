@@ -130,7 +130,7 @@ Kirigami.FormLayout {
         Kirigami.FormData.label: i18n("PEAP version:")
         Layout.fillWidth: true
 
-        model: [i18n("Automatic"), i18n("Version 0"), i18n("Version 1")]
+        model: [i18nc("@item:inlistbox", "Automatic"), i18nc("@item:inlistbox", "Version 0"), i18nc("@item:inlistbox", "Version 1")]
 
         currentIndex: root.setting.peapVersion
 

@@ -15,7 +15,7 @@ Kirigami.Dialog {
 
     required property IPv4Setting setting
 
-    title: i18n("Advanced IPv4 Settings")
+    title: i18nc("@title:window", "Advanced IPv4 Settings")
     standardButtons: Kirigami.Dialog.Ok | Kirigami.Dialog.Cancel
 
     preferredWidth: Kirigami.Units.gridUnit * 26

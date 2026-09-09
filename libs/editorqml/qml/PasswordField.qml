@@ -21,6 +21,7 @@ Item {
 
     signal passwordEdited(string password)
     signal passwordOptionEdited(int option)
+    signal accepted
 
     enum PasswordOption {
         StoreForUser = 0,
@@ -113,6 +114,7 @@ Item {
                 text: root.password
 
                 onTextEdited: root.passwordEdited(text)
+                onAccepted: root.accepted()
             }
 
             QQC2.ComboBox {

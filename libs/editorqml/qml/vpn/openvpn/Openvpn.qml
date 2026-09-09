@@ -51,7 +51,7 @@ ColumnLayout {
             QQC2.ToolTip.visible: hovered
             QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
 
-            model: [i18n("Certificates (TLS)"), i18n("Static Key"), i18n("Password"), i18n("Password with Certificates (TLS)")]
+            model: [i18nc("@item:inlistbox", "Certificates (TLS)"), i18nc("@item:inlistbox", "Static Key"), i18nc("@item:inlistbox", "Password"), i18nc("@item:inlistbox", "Password with Certificates (TLS)")]
 
             currentIndex: root.setting.connectionType
             onActivated: root.setting.connectionType = currentIndex
@@ -163,7 +163,7 @@ ColumnLayout {
             QQC2.ToolTip.visible: hovered
             QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
 
-            model: [i18n("None"), i18n("0"), i18n("1")]
+            model: [i18nc("@item:inlistbox", "None"), "0", "1"]
 
             currentIndex: root.setting.keyDirection
             onActivated: root.setting.keyDirection = currentIndex

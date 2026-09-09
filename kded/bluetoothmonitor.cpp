@@ -3,15 +3,22 @@
     SPDX-FileCopyrightText: 2013 Lukas Tinkl <ltinkl@redhat.com>
     SPDX-FileCopyrightText: 2013-2014 Jan Grulich <jgrulich@redhat.com>
     SPDX-FileCopyrightText: 2015 David Rosca <nowrep@gmail.com>
+    SPDX-FileCopyrightText: 2026 Tushar Gupta <tushar.197712@gmail.com>
 
     SPDX-License-Identifier: LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL
 */
 
 #include "bluetoothmonitor.h"
 #include "plasma_nm_kded.h"
-
 #include <KLocalizedString>
 #include <KMessageBox>
+
+#ifdef HAVE_KDEDQML
+#include "mobilewizard.h"
+#include "promptwindow.h"
+#else
+#include "mobileconnectionwizard.h"
+#endif
 
 #include <NetworkManagerQt/BluetoothSetting>
 #include <NetworkManagerQt/ConnectionSettings>
@@ -24,7 +31,10 @@ BluetoothMonitor::BluetoothMonitor(QObject *parent)
 {
 }
 
-BluetoothMonitor::~BluetoothMonitor() = default;
+BluetoothMonitor::~BluetoothMonitor()
+{
+    delete m_wizard;
+}
 
 bool BluetoothMonitor::bluetoothConnectionExists(const QString &bdAddr, const QString &service)
 {
@@ -86,15 +96,16 @@ void BluetoothMonitor::addBluetoothConnection(const QString &bdAddr, const QStri
 
         NetworkManager::addConnection(connectionSettings.toMap());
     } else if (service == QLatin1String("dun")) {
-        QPointer<MobileConnectionWizard> mobileConnectionWizard = new MobileConnectionWizard(NetworkManager::ConnectionSettings::Bluetooth);
-        mobileConnectionWizard->setAttribute(Qt::WA_DeleteOnClose);
-        connect(mobileConnectionWizard.data(), &MobileConnectionWizard::accepted, [bdAddr, connectionName, mobileConnectionWizard]() {
-            if (mobileConnectionWizard->getError() == MobileProviders::Success) {
-                qCDebug(PLASMA_NM_KDED_LOG) << "Mobile broadband wizard finished:" << mobileConnectionWizard->type() << mobileConnectionWizard->args();
-                if (mobileConnectionWizard->args().count() == 2) { // GSM or CDMA
+        closeWizard();
+
+        m_wizard = new MobileWizardRequest(NetworkManager::ConnectionSettings::Bluetooth);
+        connect(m_wizard, &MobileWizardRequest::accepted, this, [this, bdAddr, connectionName]() {
+            if (m_wizard->getError() == MobileProviders::Success) {
+                qCDebug(PLASMA_NM_KDED_LOG) << "Mobile broadband wizard finished:" << m_wizard->type() << m_wizard->args();
+                if (m_wizard->args().count() == 2) { // GSM or CDMA
                     qCDebug(PLASMA_NM_KDED_LOG) << "Creating new DUN connection for BT device:" << bdAddr;
 
-                    auto tmp = qdbus_cast<QVariantMap>(mobileConnectionWizard->args().value(1));
+                    auto tmp = qdbus_cast<QVariantMap>(m_wizard->args().value(1));
                     NetworkManager::ConnectionSettings connectionSettings(NetworkManager::ConnectionSettings::Bluetooth, NM_BT_CAPABILITY_DUN);
                     connectionSettings.setUuid(NetworkManager::ConnectionSettings::createNewUuid());
                     connectionSettings.setId(connectionName);
@@ -104,10 +115,10 @@ void BluetoothMonitor::addBluetoothConnection(const QString &bdAddr, const QStri
                     btSetting->setProfileType(NetworkManager::BluetoothSetting::Dun);
                     btSetting->setInitialized(true);
 
-                    if (mobileConnectionWizard->type() == NetworkManager::ConnectionSettings::Gsm) {
+                    if (m_wizard->type() == NetworkManager::ConnectionSettings::Gsm) {
                         connectionSettings.setting(NetworkManager::Setting::Gsm)->fromMap(tmp);
                         connectionSettings.setting(NetworkManager::Setting::Gsm)->setInitialized(true);
-                    } else if (mobileConnectionWizard->type() == NetworkManager::ConnectionSettings::Cdma) {
+                    } else if (m_wizard->type() == NetworkManager::ConnectionSettings::Cdma) {
                         connectionSettings.setting(NetworkManager::Setting::Cdma)->fromMap(tmp);
                         connectionSettings.setting(NetworkManager::Setting::Cdma)->setInitialized(true);
                     }
@@ -117,10 +128,35 @@ void BluetoothMonitor::addBluetoothConnection(const QString &bdAddr, const QStri
                     NetworkManager::addConnection(connectionSettings.toMap());
                 }
             }
+
+            closeWizard();
         });
-        mobileConnectionWizard->setModal(true);
-        mobileConnectionWizard->show();
+        connect(m_wizard, &MobileWizardRequest::rejected, this, &BluetoothMonitor::closeWizard);
+
+#ifdef HAVE_KDEDQML
+        if (!m_promptWindow) {
+            m_promptWindow = new PromptWindow(this);
+        }
+        m_promptWindow->show(QUrl(QStringLiteral("qrc:/plasma-nm/kdedqml/qml/MobileWizard.qml")), m_wizard);
+#else
+        m_wizard->setModal(true);
+        m_wizard->show();
+#endif
     }
+}
+
+void BluetoothMonitor::closeWizard()
+{
+#ifdef HAVE_KDEDQML
+    if (m_promptWindow) {
+        m_promptWindow->close();
+    }
+#endif
+
+    if (m_wizard) {
+        m_wizard->deleteLater();
+    }
+    m_wizard = nullptr;
 }
 
 #include "moc_bluetoothmonitor.cpp"

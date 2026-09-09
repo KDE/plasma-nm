@@ -41,7 +41,7 @@ Kirigami.FormLayout {
     QQC2.ComboBox {
         Layout.fillWidth: true
 
-        model: [i18n("Open System"), i18n("Shared Key")]
+        model: [i18nc("@item:inlistbox", "Open System"), i18nc("@item:inlistbox", "Shared Key")]
         currentIndex: root.setting.wepAuth
         onActivated: root.setting.wepAuth = currentIndex
 

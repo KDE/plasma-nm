@@ -24,7 +24,7 @@ Kirigami.FormLayout {
 
             anchors.horizontalCenter: parent.horizontalCenter
 
-            text: i18n("Connection")
+            text: i18nc("@title:group", "Connection")
             level: 2
         }
     }
@@ -70,7 +70,7 @@ Kirigami.FormLayout {
         Kirigami.FormData.label: i18n("Mode:")
         Layout.fillWidth: true
 
-        model: [i18n("Infrastructure"), i18n("Ad-hoc"), i18n("Access Point")]
+        model: [i18nc("@item:inlistbox", "Infrastructure"), i18nc("@item:inlistbox", "Ad-hoc"), i18nc("@item:inlistbox", "Access Point")]
 
         currentIndex: root.setting.mode
         onActivated: root.setting.mode = currentIndex
@@ -87,7 +87,7 @@ Kirigami.FormLayout {
 
             anchors.horizontalCenter: parent.horizontalCenter
 
-            text: i18n("Advanced")
+            text: i18nc("@title:group", "Advanced")
             level: 2
         }
     }
@@ -133,7 +133,7 @@ Kirigami.FormLayout {
         Kirigami.FormData.label: i18n("Band:")
         Layout.fillWidth: true
 
-        model: [i18nc("@item wireless band", "Automatic"), i18n("A (5 GHz)"), i18n("B/G (2.4 GHz)")]
+        model: [i18nc("@item wireless band", "Automatic"), i18nc("@item:inlistbox", "A (5 GHz)"), i18nc("@item:inlistbox", "B/G (2.4 GHz)")]
 
         currentIndex: root.setting.band
         onActivated: root.setting.band = currentIndex

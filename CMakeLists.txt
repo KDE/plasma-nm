@@ -18,6 +18,7 @@ find_package(ECM ${KF6_MIN_VERSION} REQUIRED NO_MODULE)
 set(CMAKE_MODULE_PATH ${ECM_MODULE_PATH})
 
 option(BUILD_OPENCONNECT "Build OpenConnect VPN plugin" ON)
+option(BUILD_EDITORQML "Build the QML connection editor and the QML kded prompts instead of the QtWidgets ones" OFF)
 
 include(KDEInstallDirs)
 include(KDECMakeSettings)
@@ -116,9 +117,13 @@ add_definitions(-DQT_NO_URL_CAST_FROM_STRING)
 remove_definitions(-DQT_NO_CAST_FROM_ASCII -DQT_NO_CAST_FROM_BYTEARRAY)
 
 add_subdirectory(applet)
+add_subdirectory(libs)
+
+if(BUILD_EDITORQML)
+    add_subdirectory(kdedqml)
+endif()
 add_subdirectory(kded)
 add_subdirectory(kcms)
-add_subdirectory(libs)
 add_subdirectory(vpn)
 
 # Enable unit testing

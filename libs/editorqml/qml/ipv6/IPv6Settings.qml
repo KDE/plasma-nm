@@ -23,7 +23,7 @@ ColumnLayout {
         Layout.fillWidth: true
 
         QQC2.ComboBox {
-            Kirigami.FormData.label: i18n("Method:")
+            Kirigami.FormData.label: i18nc("@label", "Method:")
             Layout.fillWidth: true
 
             model: [i18nc("@item:inlistbox IPv6 method", "Automatic"), i18nc("@item:inlistbox IPv6 method", "Automatic (Only addresses)"), i18nc("@item:inlistbox IPv6 method", "Automatic (Only DHCP)"), i18nc("@item:inlistbox IPv6 method", "Link-Local"), i18nc("@item:inlistbox like in use Manual configuration", "Manual"), i18nc("@item:inlistbox like in this setting is Ignored", "Ignored"), i18nc("@item:inlistbox like in this setting is Disabled", "Disabled")]
@@ -112,7 +112,7 @@ ColumnLayout {
         }
 
         QQC2.ComboBox {
-            Kirigami.FormData.label: i18n("Privacy:")
+            Kirigami.FormData.label: i18nc("@label", "Privacy:")
             Layout.fillWidth: true
 
             enabled: root.setting.privacyEnabled
@@ -129,7 +129,7 @@ ColumnLayout {
         }
 
         QQC2.SpinBox {
-            Kirigami.FormData.label: i18n("Route Metric:")
+            Kirigami.FormData.label: i18nc("@label", "Route Metric:")
             Layout.fillWidth: true
 
             from: -1
@@ -162,7 +162,7 @@ ColumnLayout {
     Kirigami.Heading {
         Layout.fillWidth: true
 
-        text: i18n("Addresses")
+        text: i18nc("@title:group", "Addresses")
         level: 2
         font.weight: Font.Bold
 
@@ -290,7 +290,7 @@ ColumnLayout {
 
             QQC2.Button {
                 Layout.fillWidth: true
-                text: i18n("Add")
+                text: i18nc("@action:button Add an entry", "Add")
                 icon.name: "list-add"
 
                 onClicked: root.setting.addressModel.addRoute()
@@ -298,7 +298,7 @@ ColumnLayout {
 
             QQC2.Button {
                 Layout.fillWidth: true
-                text: i18n("Remove")
+                text: i18nc("@action:button Remove an entry", "Remove")
                 icon.name: "list-remove"
 
                 enabled: addressSelection.hasSelection

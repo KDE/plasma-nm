@@ -15,7 +15,7 @@ Kirigami.Dialog {
 
     required property IPv4Setting setting
 
-    title: i18n("Edit IPv4 Routes")
+    title: i18nc("@title:window", "Edit IPv4 Routes")
     standardButtons: Kirigami.Dialog.Ok | Kirigami.Dialog.Cancel
 
     preferredWidth: Kirigami.Units.gridUnit * 46

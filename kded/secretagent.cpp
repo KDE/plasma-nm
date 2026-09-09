@@ -2,12 +2,18 @@
     SPDX-FileCopyrightText: 2013 Jan Grulich <jgrulich@redhat.com>
     SPDX-FileCopyrightText: 2013 Lukas Tinkl <ltinkl@redhat.com>
     SPDX-FileCopyrightText: 2013 Daniel Nicoletti <dantti12@gmail.com>
+    SPDX-FileCopyrightText: 2026 Tushar Gupta <tushar.197712@gmail.com>
 
     SPDX-License-Identifier: LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL
 */
 
 #include "secretagent.h"
+#ifdef HAVE_KDEDQML
+#include "passwordprompt.h"
+#include "promptwindow.h"
+#else
 #include "passworddialog.h"
+#endif
 
 #include "plasma_nm_kded.h"
 
@@ -24,7 +30,6 @@
 #include <NetworkManagerQt/WirelessSetting>
 
 #include <QDBusConnection>
-#include <QDialog>
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QStringBuilder>
@@ -149,9 +154,10 @@ void SecretAgent::CancelGetSecrets(const QDBusObjectPath &connection_path, const
         auto request = m_calls.at(i);
         if (request->type == SecretsRequest::GetSecrets && callId == request->callId) {
             if (m_dialog == request->dialog) {
-                m_dialog = nullptr;
+                closePrompt();
+            } else {
+                delete request->dialog;
             }
-            delete request->dialog;
             sendError(SecretAgent::AgentCanceled, QStringLiteral("Agent canceled the password dialog"), request->message);
             m_calls.removeAt(i);
             break;
@@ -271,10 +277,23 @@ void SecretAgent::dialogAccepted()
         }
     }
 
-    m_dialog->deleteLater();
-    m_dialog = nullptr;
+    closePrompt();
 
     processNext();
+}
+
+void SecretAgent::closePrompt()
+{
+#ifdef HAVE_KDEDQML
+    if (m_promptWindow) {
+        m_promptWindow->close();
+    }
+#endif
+
+    if (m_dialog) {
+        m_dialog->deleteLater();
+    }
+    m_dialog = nullptr;
 }
 
 void SecretAgent::dialogRejected()
@@ -288,8 +307,7 @@ void SecretAgent::dialogRejected()
         }
     }
 
-    m_dialog->deleteLater();
-    m_dialog = nullptr;
+    closePrompt();
 
     processNext();
 }
@@ -300,7 +318,11 @@ void SecretAgent::killDialogs()
     while (i < m_calls.size()) {
         auto request = m_calls[i];
         if (request->type == SecretsRequest::GetSecrets) {
-            delete request->dialog;
+            if (m_dialog == request->dialog) {
+                closePrompt();
+            } else {
+                delete request->dialog;
+            }
             m_calls.removeAt(i);
             continue;
         }
@@ -444,9 +466,9 @@ bool SecretAgent::processGetSecrets(QSharedPointer<SecretsRequest> request)
         return true;
     } else if (requestNew || (allowInteraction && !setting->needSecrets(requestNew).isEmpty()) || (allowInteraction && userRequested)
                || (isVpn && allowInteraction)) {
-        m_dialog = new PasswordDialog(connectionSettings, request->flags, request->setting_name, request->hints);
-        connect(m_dialog, &PasswordDialog::accepted, this, &SecretAgent::dialogAccepted);
-        connect(m_dialog, &PasswordDialog::rejected, this, &SecretAgent::dialogRejected);
+        m_dialog = new SecretsPrompt(connectionSettings, request->flags, request->setting_name, request->hints);
+        connect(m_dialog, &SecretsPrompt::accepted, this, &SecretAgent::dialogAccepted);
+        connect(m_dialog, &SecretsPrompt::rejected, this, &SecretAgent::dialogRejected);
 
         if (m_dialog->hasError()) {
             sendError(m_dialog->error(), m_dialog->errorMessage(), request->message);
@@ -456,10 +478,17 @@ bool SecretAgent::processGetSecrets(QSharedPointer<SecretsRequest> request)
         } else {
             request->dialog = m_dialog;
             request->saveSecretsWithoutReply = !connectionSettings->permissions().isEmpty();
+#ifdef HAVE_KDEDQML
+            if (!m_promptWindow) {
+                m_promptWindow = new PromptWindow(this);
+            }
+            m_promptWindow->show(QUrl(QStringLiteral("qrc:/plasma-nm/kdedqml/qml/PasswordPrompt.qml")), m_dialog);
+#else
             m_dialog->show();
             if (KWindowSystem::isPlatformX11()) {
                 KX11Extras::setState(m_dialog->winId(), NET::KeepAbove);
             }
+#endif
             return false;
         }
     } else if (isVpn && userRequested) { // just return what we have

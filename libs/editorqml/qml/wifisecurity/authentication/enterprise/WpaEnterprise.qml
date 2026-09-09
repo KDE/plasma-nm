@@ -23,7 +23,7 @@ Kirigami.FormLayout {
 
         Layout.fillWidth: true
 
-        model: [i18n("TLS"), i18n("LEAP"), i18n("PWD"), i18n("FAST"), i18n("Tunneled TLS (TTLS)"), i18n("Protected EAP (PEAP)")]
+        model: [i18nc("@item:inlistbox", "TLS"), i18nc("@item:inlistbox", "LEAP"), i18nc("@item:inlistbox", "PWD"), i18nc("@item:inlistbox", "FAST"), i18nc("@item:inlistbox", "Tunneled TLS (TTLS)"), i18nc("@item:inlistbox", "Protected EAP (PEAP)")]
 
         currentIndex: {
             switch (root.setting.eapMethod) {

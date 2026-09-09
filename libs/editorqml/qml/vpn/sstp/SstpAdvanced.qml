@@ -145,7 +145,7 @@ Kirigami.Dialog {
 
                     enabled: dialog.setting.useMppe
 
-                    model: [i18nc("like in use Any configuration", "Any"), i18n("128 bit"), i18n("40 bit")]
+                    model: [i18nc("like in use Any configuration", "Any"), i18nc("@item:inlistbox", "128 bit"), i18nc("@item:inlistbox", "40 bit")]
 
                     currentIndex: dialog.setting.mppeCrypto
                     onActivated: dialog.setting.mppeCrypto = currentIndex

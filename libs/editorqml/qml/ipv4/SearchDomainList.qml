@@ -82,7 +82,7 @@ Kirigami.Dialog {
                 QQC2.Button {
                     id: addButton
                     Layout.fillWidth: true
-                    text: i18n("Add")
+                    text: i18nc("@action:button Add an entry", "Add")
                     icon.name: "list-add"
 
                     enabled: input.acceptableInput && !listModel.contains(input.text)
@@ -96,7 +96,7 @@ Kirigami.Dialog {
 
                 QQC2.Button {
                     Layout.fillWidth: true
-                    text: i18n("Remove")
+                    text: i18nc("@action:button Remove an entry", "Remove")
                     icon.name: "list-remove"
                     enabled: listView.currentIndex >= 0
                     onClicked: listModel.removeAt(listView.currentIndex)
@@ -104,7 +104,7 @@ Kirigami.Dialog {
 
                 QQC2.Button {
                     Layout.fillWidth: true
-                    text: i18n("Move Up")
+                    text: i18nc("@action:button Move an entry up", "Move Up")
                     icon.name: "arrow-up"
                     enabled: listView.currentIndex > 0
 
@@ -117,7 +117,7 @@ Kirigami.Dialog {
 
                 QQC2.Button {
                     Layout.fillWidth: true
-                    text: i18n("Move Down")
+                    text: i18nc("@action:button Move an entry down", "Move Down")
                     icon.name: "arrow-down"
                     enabled: listView.currentIndex >= 0 && listView.currentIndex < listView.count - 1
 

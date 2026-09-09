@@ -1089,3 +1089,8 @@ Name[zh_TW]=熱點建立失敗
 Urgency=Low
 IconName=applications-internet
 Action=Popup
+
+[Event/FailedToUnlockModem]
+Name=Failed to Unlock Modem
+IconName=phone
+Action=Popup

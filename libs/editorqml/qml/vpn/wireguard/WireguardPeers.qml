@@ -44,7 +44,13 @@ Kirigami.Dialog {
         }
     }
 
-    onOpened: peerTabs.currentIndex = dialog.peers.count > 0 ? 0 : -1
+    onOpened: {
+        if (dialog.peers.count === 0) {
+            dialog.peers.addPeer();
+        }
+
+        peerTabs.currentIndex = 0;
+    }
 
     onRejected: dialog.peers.revertEdit()
 
@@ -65,15 +71,6 @@ Kirigami.Dialog {
                     text: dialog.peerLabel(index)
                 }
             }
-        }
-
-        QQC2.Label {
-            Layout.fillWidth: true
-
-            visible: dialog.peers.count === 0
-
-            text: i18n("This interface has no peers, so it cannot connect to anything yet.")
-            wrapMode: Text.WordWrap
         }
 
         StackLayout {

@@ -46,7 +46,7 @@ ColumnLayout {
             QQC2.ToolTip.visible: hovered
             QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
 
-            model: [i18n("Password"), i18n("Certificates (TLS)")]
+            model: [i18nc("@item:inlistbox", "Password"), i18nc("@item:inlistbox", "Certificates (TLS)")]
 
             currentIndex: root.setting.authType
             onActivated: root.setting.authType = currentIndex

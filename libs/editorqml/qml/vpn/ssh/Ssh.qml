@@ -140,7 +140,7 @@ ColumnLayout {
             Kirigami.FormData.label: i18n("Type:")
             Layout.fillWidth: true
 
-            model: [i18n("SSH Agent"), i18n("Password"), i18n("Key authentication")]
+            model: [i18nc("@item:inlistbox", "SSH Agent"), i18nc("@item:inlistbox", "Password"), i18nc("@item:inlistbox", "Key authentication")]
 
             currentIndex: root.setting.authType
             onActivated: root.setting.authType = currentIndex

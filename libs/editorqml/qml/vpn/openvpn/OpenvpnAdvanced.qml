@@ -163,7 +163,7 @@ Kirigami.Dialog {
 
                         enabled: dialog.setting.useCompression
 
-                        model: [i18n("No"), i18n("LZO"), i18n("LZ4"), i18n("LZ4 v2"), i18n("Adaptive"), i18n("Automatic")]
+                        model: ["No", "LZO", "LZ4", "LZ4 v2", "Adaptive", "Automatic"]
 
                         currentIndex: dialog.setting.compression
                         onActivated: dialog.setting.compression = currentIndex
@@ -201,7 +201,7 @@ Kirigami.Dialog {
                         QQC2.ComboBox {
                             enabled: dialog.setting.useVirtualDeviceType
 
-                            model: [i18n("TUN"), i18n("TAP")]
+                            model: ["TUN", "TAP"]
 
                             currentIndex: dialog.setting.deviceType
                             onActivated: dialog.setting.deviceType = currentIndex
@@ -300,7 +300,7 @@ Kirigami.Dialog {
                         QQC2.ComboBox {
                             enabled: dialog.setting.useMtuDisc
 
-                            model: [i18n("No"), i18n("Maybe"), i18n("Yes")]
+                            model: [i18nc("@item:inlistbox", "None"), "Maybe", "Yes"]
 
                             currentIndex: dialog.setting.mtuDisc
                             onActivated: dialog.setting.mtuDisc = currentIndex
@@ -395,7 +395,7 @@ Kirigami.Dialog {
                         QQC2.ComboBox {
                             enabled: dialog.setting.useExitRestartPing
 
-                            model: [i18n("ping-exit"), i18n("ping-restart")]
+                            model: ["ping-exit", "ping-restart"]
 
                             currentIndex: dialog.setting.exitRestartPingMode
                             onActivated: dialog.setting.exitRestartPingMode = currentIndex
@@ -522,7 +522,7 @@ Kirigami.Dialog {
                         Kirigami.FormData.label: i18n("HMAC Authentication:")
                         Layout.fillWidth: true
 
-                        model: [i18n("Default"), i18n("None"), i18n("MD-4"), i18n("MD-5"), i18n("SHA-1"), i18n("SHA-224"), i18n("SHA-256"), i18n("SHA-384"), i18n("SHA-512"), i18n("RIPEMD-160")]
+                        model: [i18nc("@item:inlistbox", "Default"), i18nc("@item:inlistbox", "None"), "MD-4", "MD-5", "SHA-1", "SHA-224", "SHA-256", "SHA-384", "SHA-512", "RIPEMD-160"]
 
                         currentIndex: dialog.setting.hmacAuth
                         onActivated: dialog.setting.hmacAuth = currentIndex
@@ -585,7 +585,7 @@ Kirigami.Dialog {
 
                         enabled: dialog.setting.verifyRemoteCertTls
 
-                        model: [i18n("Server"), i18n("Client")]
+                        model: ["Server", "Client"]
 
                         currentIndex: dialog.setting.remoteCertTlsType
                         onActivated: dialog.setting.remoteCertTlsType = currentIndex
@@ -604,7 +604,7 @@ Kirigami.Dialog {
 
                         enabled: dialog.setting.verifyNsCertType
 
-                        model: [i18n("Server"), i18n("Client")]
+                        model: [i18nc("@item:inlistbox", "Server"), i18nc("@item:inlistbox", "Client")]
 
                         currentIndex: dialog.setting.nsCertType
                         onActivated: dialog.setting.nsCertType = currentIndex
@@ -614,7 +614,7 @@ Kirigami.Dialog {
                         Kirigami.FormData.label: i18n("Mode:")
                         Layout.fillWidth: true
 
-                        model: [i18n("None"), i18n("TLS-Auth"), i18n("TLS-Crypt"), i18n("TLS-Crypt v2")]
+                        model: [i18nc("@item:inlistbox", "None"), "TLS-Auth", "TLS-Crypt", "TLS-Crypt v2"]
 
                         currentIndex: dialog.setting.tlsMode
                         onActivated: dialog.setting.tlsMode = currentIndex
@@ -647,7 +647,7 @@ Kirigami.Dialog {
                         // Only TLS-Auth takes a direction.
                         enabled: dialog.setting.tlsMode === dialog.tlsModeAuth
 
-                        model: [i18n("None"), i18n("Server (0)"), i18n("Client (1)")]
+                        model: [i18nc("@item:inlistbox", "None"), "Server (0)", "Client (1)"]
 
                         currentIndex: dialog.setting.tlsAuthDirection
                         onActivated: dialog.setting.tlsAuthDirection = currentIndex
@@ -755,7 +755,7 @@ Kirigami.Dialog {
                             Kirigami.FormData.label: i18n("Proxy Type:")
                             Layout.fillWidth: true
 
-                            model: [i18n("Not Required"), i18n("HTTP"), i18n("SOCKS")]
+                            model: [i18nc("@item:inlistbox", "Not Required"), "HTTP", "SOCKS"]
 
                             currentIndex: dialog.setting.proxyType
                             onActivated: dialog.setting.proxyType = currentIndex

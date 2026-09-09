@@ -2,6 +2,7 @@
     SPDX-FileCopyrightText: 2009 Will Stephenson <wstephenson@kde.org>
     SPDX-FileCopyrightText: 2013 Lukas Tinkl <ltinkl@redhat.com>
     SPDX-FileCopyrightText: 2014 Jan Grulich <jgrulich@redhat.com>
+    SPDX-FileCopyrightText: 2026 Tushar Gupta <tushar.197712@gmail.com>
 
     SPDX-License-Identifier: LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL
 */
@@ -14,7 +15,7 @@
 
 #include <KConfigGroup>
 #include <KLocalizedString>
-#include <KMessageBox>
+#include <KNotification>
 #include <KSharedConfig>
 
 #include <NetworkManagerQt/Connection>
@@ -26,12 +27,22 @@
 #include <ModemManagerQt/Manager>
 #include <ModemManagerQt/Sim>
 
+#ifdef HAVE_KDEDQML
+#include "SimUnlockPrompt.h"
+#include "promptwindow.h"
+using PinRequest = SimUnlockPrompt;
+#else
 #include "pindialog.h"
+using PinRequest = PinDialog;
+#endif
 
 class ModemMonitorPrivate
 {
 public:
-    QPointer<PinDialog> dialog;
+    QPointer<PinRequest> prompt;
+#ifdef HAVE_KDEDQML
+    PromptWindow *window = nullptr;
+#endif
 };
 
 ModemMonitor::ModemMonitor(QObject *parent)
@@ -39,7 +50,10 @@ ModemMonitor::ModemMonitor(QObject *parent)
     , d_ptr(new ModemMonitorPrivate)
 {
     Q_D(ModemMonitor);
-    d->dialog.clear();
+    d->prompt.clear();
+#ifdef HAVE_KDEDQML
+    d->window = new PromptWindow(this);
+#endif
 
     KSharedConfigPtr config = KSharedConfig::openConfig(QLatin1String("plasma-nm"));
     KConfigGroup grp(config, QLatin1String("General"));
@@ -73,12 +87,11 @@ void ModemMonitor::unlockModem(const QString &modemUni)
 
     connect(modem.data(), &ModemManager::Modem::unlockRequiredChanged, this, &ModemMonitor::requestPin, Qt::UniqueConnection);
 
-    if (d->dialog || (modem && modem->unlockRequired() == MM_MODEM_LOCK_NONE) || (modem && modem->unlockRequired() == MM_MODEM_LOCK_UNKNOWN)) {
+    if (d->prompt || (modem && modem->unlockRequired() == MM_MODEM_LOCK_NONE) || (modem && modem->unlockRequired() == MM_MODEM_LOCK_UNKNOWN)) {
         return;
     }
 
     if (modem) {
-        // Using queued invocation to prevent kded stalling here until user enters the pin.
         QMetaObject::invokeMethod(modem.data(), "unlockRequiredChanged", Qt::QueuedConnection, Q_ARG(MMModemLock, modem->unlockRequired()));
     }
 }
@@ -97,14 +110,14 @@ void ModemMonitor::requestPin(MMModemLock lock)
         return;
     }
 
-    if (d->dialog) {
-        qCDebug(PLASMA_NM_KDED_LOG) << "PinDialog already running";
+    if (d->prompt) {
+        qCDebug(PLASMA_NM_KDED_LOG) << "PIN prompt already running";
         return;
     }
 
-#define MM_DIALOG(lockType, dialogType)                                                                                                                        \
+#define MM_DIALOG(lockType, promptType)                                                                                                                        \
     if (lock == lockType) {                                                                                                                                    \
-        d->dialog = QPointer<PinDialog>(new PinDialog(modem, PinDialog::dialogType));                                                                          \
+        d->prompt = QPointer<PinRequest>(new PinRequest(modem, PinRequest::promptType));                                                                       \
     }
 
     // clang-format off
@@ -125,49 +138,78 @@ void ModemMonitor::requestPin(MMModemLock lock)
     else MM_DIALOG(MM_MODEM_LOCK_PH_NETSUB_PUK, ModemNetworkSubsetPuk);
     // clang-format on
 
-    if (d->dialog.data()->exec() != QDialog::Accepted) {
-        goto OUT;
+    if (!d->prompt) {
+        return;
+    }
+
+    const QString modemUni = modem->uni();
+    connect(d->prompt, &PinRequest::accepted, this, [this, modemUni]() {
+        sendUnlockCode(modemUni);
+    });
+    connect(d->prompt, &PinRequest::rejected, this, &ModemMonitor::closePrompt);
+
+#ifdef HAVE_KDEDQML
+    d->window->show(QUrl(QStringLiteral("qrc:/plasma-nm/kdedqml/qml/SimUnlockPrompt.qml")), d->prompt);
+#else
+    d->prompt.data()->open();
+#endif
+}
+
+void ModemMonitor::sendUnlockCode(const QString &modemUni)
+{
+    Q_D(ModemMonitor);
+
+    if (!d->prompt) {
+        return;
     }
 
     qCDebug(PLASMA_NM_KDED_LOG) << "Sending unlock code";
 
-    {
-        ModemManager::Sim::Ptr sim;
-        ModemManager::ModemDevice::Ptr modemDevice = ModemManager::findModemDevice(modem->uni());
-        if (modemDevice && modemDevice->sim()) {
-            sim = modemDevice->sim();
-        }
+    ModemManager::Sim::Ptr sim;
+    ModemManager::ModemDevice::Ptr modemDevice = ModemManager::findModemDevice(modemUni);
+    if (modemDevice && modemDevice->sim()) {
+        sim = modemDevice->sim();
+    }
 
-        if (!sim) {
-            return;
-        }
+    if (!sim) {
+        closePrompt();
+        return;
+    }
 
-        QDBusPendingCallWatcher *watcher = nullptr;
+    QDBusPendingCallWatcher *watcher = nullptr;
 
-        PinDialog::Type type = d->dialog.data()->type();
+    const PinRequest::Type type = d->prompt.data()->type();
 
-        if (type == PinDialog::SimPin || type == PinDialog::SimPin2 //
-            || type == PinDialog::ModemServiceProviderPin || type == PinDialog::ModemNetworkPin //
-            || type == PinDialog::ModemPin || type == PinDialog::ModemCorporatePin //
-            || type == PinDialog::ModemPhFsimPin || type == PinDialog::ModemNetworkSubsetPin) {
-            QDBusPendingCall reply = sim->sendPin(d->dialog.data()->pin());
-            watcher = new QDBusPendingCallWatcher(reply, sim.data());
-        } else if (type == PinDialog::SimPuk //
-                   || type == PinDialog::SimPuk2 || type == PinDialog::ModemServiceProviderPuk //
-                   || type == PinDialog::ModemNetworkPuk || type == PinDialog::ModemCorporatePuk //
-                   || type == PinDialog::ModemPhFsimPuk || type == PinDialog::ModemNetworkSubsetPuk) {
-            QDBusPendingCall reply = sim->sendPuk(d->dialog.data()->puk(), d->dialog.data()->pin());
-            watcher = new QDBusPendingCallWatcher(reply, sim.data());
-        }
+    if (type == PinRequest::SimPin || type == PinRequest::SimPin2 || type == PinRequest::ModemServiceProviderPin || type == PinRequest::ModemNetworkPin
+        || type == PinRequest::ModemPin || type == PinRequest::ModemCorporatePin || type == PinRequest::ModemPhFsimPin
+        || type == PinRequest::ModemNetworkSubsetPin) {
+        QDBusPendingCall reply = sim->sendPin(d->prompt.data()->pin());
+        watcher = new QDBusPendingCallWatcher(reply, sim.data());
+    } else if (type == PinRequest::SimPuk || type == PinRequest::SimPuk2 || type == PinRequest::ModemServiceProviderPuk || type == PinRequest::ModemNetworkPuk
+               || type == PinRequest::ModemCorporatePuk || type == PinRequest::ModemPhFsimPuk || type == PinRequest::ModemNetworkSubsetPuk) {
+        QDBusPendingCall reply = sim->sendPuk(d->prompt.data()->puk(), d->prompt.data()->pin());
+        watcher = new QDBusPendingCallWatcher(reply, sim.data());
+    }
 
+    if (watcher) {
         connect(watcher, &QDBusPendingCallWatcher::finished, this, &ModemMonitor::onSendPinArrived);
     }
 
-OUT:
-    if (d->dialog) {
-        d->dialog.data()->deleteLater();
+    closePrompt();
+}
+
+void ModemMonitor::closePrompt()
+{
+    Q_D(ModemMonitor);
+
+#ifdef HAVE_KDEDQML
+    d->window->close();
+#endif
+
+    if (d->prompt) {
+        d->prompt.data()->deleteLater();
     }
-    d->dialog.clear();
+    d->prompt.clear();
 }
 
 void ModemMonitor::onSendPinArrived(QDBusPendingCallWatcher *watcher)
@@ -178,9 +220,12 @@ void ModemMonitor::onSendPinArrived(QDBusPendingCallWatcher *watcher)
         // Automatically enabling this for cell phones with expensive data plans is not a good idea.
         // NetworkManager::setWwanEnabled(true);
     } else {
-        KMessageBox::error(nullptr,
-                           i18nc("Text in GSM PIN/PUK unlock error dialog", "Error unlocking modem: %1", reply.error().message()),
-                           i18nc("Title for GSM PIN/PUK unlock error dialog", "PIN/PUK unlock error"));
+        KNotification::event(QStringLiteral("FailedToUnlockModem"),
+                             i18nc("@title Notification for a SIM that could not be unlocked", "PIN/PUK unlock error"),
+                             i18nc("@info", "Error unlocking modem: %1", reply.error().message()),
+                             QStringLiteral("phone"),
+                             KNotification::CloseOnTimeout,
+                             QStringLiteral("networkmanagement"));
     }
 
     watcher->deleteLater();

@@ -12,7 +12,7 @@ import org.kde.plasma.networkmanagement.editorqml
 Kirigami.Dialog {
     id: dialog
 
-    title: i18n("DNS Servers")
+    title: i18nc("@title:window", "DNS Servers")
     standardButtons: Kirigami.Dialog.Ok | Kirigami.Dialog.Cancel
 
     preferredWidth: Kirigami.Units.gridUnit * 28
@@ -88,7 +88,7 @@ Kirigami.Dialog {
                 QQC2.Button {
                     id: addButton
                     Layout.fillWidth: true
-                    text: i18n("Add")
+                    text: i18nc("@action:button Add an entry", "Add")
                     icon.name: "list-add"
 
                     enabled: dialog.validate(input.text) && !listModel.contains(input.text)
@@ -102,7 +102,7 @@ Kirigami.Dialog {
 
                 QQC2.Button {
                     Layout.fillWidth: true
-                    text: i18n("Remove")
+                    text: i18nc("@action:button Remove an entry", "Remove")
                     icon.name: "list-remove"
                     enabled: listView.currentIndex >= 0
                     onClicked: listModel.removeAt(listView.currentIndex)
@@ -110,7 +110,7 @@ Kirigami.Dialog {
 
                 QQC2.Button {
                     Layout.fillWidth: true
-                    text: i18n("Move Up")
+                    text: i18nc("@action:button Move an entry up", "Move Up")
                     icon.name: "arrow-up"
                     enabled: listView.currentIndex > 0
 
@@ -123,7 +123,7 @@ Kirigami.Dialog {
 
                 QQC2.Button {
                     Layout.fillWidth: true
-                    text: i18n("Move Down")
+                    text: i18nc("@action:button Move an entry down", "Move Down")
                     icon.name: "arrow-down"
                     enabled: listView.currentIndex >= 0 && listView.currentIndex < listView.count - 1
 

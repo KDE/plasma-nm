@@ -67,7 +67,7 @@ Kirigami.Dialog {
                 Kirigami.FormData.label: i18n("Token Mode:")
                 Layout.fillWidth: true
 
-                model: [i18nc("@item:inlistbox no software token", "Disabled"), i18n("RSA SecurID — read from ~/.stokenrc"), i18n("RSA SecurID — manually entered"), i18n("TOTP — manually entered"), i18n("HOTP — manually entered"), i18n("Yubikey")]
+                model: [i18nc("@item:inlistbox no software token", "Disabled"), i18nc("@item:inlistbox", "RSA SecurID — read from ~/.stokenrc"), i18nc("@item:inlistbox", "RSA SecurID — manually entered"), i18nc("@item:inlistbox", "TOTP — manually entered"), i18nc("@item:inlistbox", "HOTP — manually entered"), i18nc("@item:inlistbox", "Yubikey")]
 
                 currentIndex: dialog.setting.tokenMode
                 onActivated: dialog.setting.tokenMode = currentIndex

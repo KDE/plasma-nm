@@ -47,7 +47,7 @@ ColumnLayout {
             QQC2.ToolTip.visible: hovered
             QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
 
-            model: [i18n("Cisco AnyConnect"), i18n("Juniper Network Connect"), i18n("PAN Global Protect"), i18n("Pulse Connect Secure"), i18n("F5 BIG-IP SSL VPN"), i18n("Fortinet SSL VPN"), i18n("Array SSL VPN")]
+            model: [i18nc("@item:inlistbox", "Cisco AnyConnect"), i18nc("@item:inlistbox", "Juniper Network Connect"), i18nc("@item:inlistbox", "PAN Global Protect"), i18nc("@item:inlistbox", "Pulse Connect Secure"), i18nc("@item:inlistbox", "F5 BIG-IP SSL VPN"), i18nc("@item:inlistbox", "Fortinet SSL VPN"), i18nc("@item:inlistbox", "Array SSL VPN")]
 
             currentIndex: root.setting.protocol
             onActivated: root.setting.protocol = currentIndex
@@ -132,7 +132,7 @@ ColumnLayout {
             QQC2.ToolTip.visible: hovered
             QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
 
-            model: [i18nc("@item:inlistbox report the real operating system", "Default"), i18n("GNU/Linux"), i18n("GNU/Linux 64-bit"), i18n("Windows"), i18n("Mac OS X"), i18n("Android"), i18n("Apple iOS")]
+            model: [i18nc("@item:inlistbox report the real operating system", "Default"), i18nc("@item:inlistbox", "GNU/Linux"), i18nc("@item:inlistbox", "GNU/Linux 64-bit"), i18nc("@item:inlistbox", "Windows"), i18nc("@item:inlistbox", "Mac OS X"), i18nc("@item:inlistbox", "Android"), i18nc("@item:inlistbox", "Apple iOS")]
 
             currentIndex: root.setting.reportedOs
             onActivated: root.setting.reportedOs = currentIndex

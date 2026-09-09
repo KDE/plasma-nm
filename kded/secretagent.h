@@ -2,6 +2,7 @@
     SPDX-FileCopyrightText: 2013 Jan Grulich <jgrulich@redhat.com>
     SPDX-FileCopyrightText: 2013 Lukas Tinkl <ltinkl@redhat.com>
     SPDX-FileCopyrightText: 2013 Daniel Nicoletti <dantti12@gmail.com>
+    SPDX-FileCopyrightText: 2026 Tushar Gupta <tushar.197712@gmail.com>
 
     SPDX-License-Identifier: LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL
 */
@@ -16,7 +17,14 @@
 
 #include "plasma_nm_kded.h"
 
+#ifdef HAVE_KDEDQML
+class PasswordPrompt;
+class PromptWindow;
+using SecretsPrompt = PasswordPrompt;
+#else
 class PasswordDialog;
+using SecretsPrompt = PasswordDialog;
+#endif
 
 class SecretsRequest
 {
@@ -49,7 +57,7 @@ public:
      */
     bool saveSecretsWithoutReply = false;
     QDBusMessage message;
-    PasswordDialog *dialog = nullptr;
+    SecretsPrompt *dialog = nullptr;
     bool storageJobsStarted = false;
     int storageJobsRunning = 0;
     QVariantMap storedSecrets;
@@ -79,6 +87,7 @@ private Q_SLOTS:
     void killDialogs();
 
 private:
+    void closePrompt();
     void processNext();
     /**
      * @brief processGetSecrets requests
@@ -101,7 +110,10 @@ private:
     bool hasSecrets(const NMVariantMapMap &connection) const;
     void sendSecrets(const NMVariantMapMap &secrets, const QDBusMessage &message) const;
 
-    mutable PasswordDialog *m_dialog;
+    mutable SecretsPrompt *m_dialog;
+#ifdef HAVE_KDEDQML
+    PromptWindow *m_promptWindow = nullptr;
+#endif
     QList<QSharedPointer<SecretsRequest>> m_calls;
 
     void importSecretsFromPlainTextFiles();

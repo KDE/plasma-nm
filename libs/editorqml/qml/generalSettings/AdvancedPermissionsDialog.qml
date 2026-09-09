@@ -15,7 +15,7 @@ QQC2.Dialog {
 
     modal: true
 
-    title: i18n("Allowed Users")
+    title: i18nc("@title:window", "Allowed Users")
 
     standardButtons: QQC2.Dialog.Ok | QQC2.Dialog.Cancel
 

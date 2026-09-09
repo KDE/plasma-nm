@@ -28,8 +28,7 @@ ColumnLayout {
     readonly property bool usesPsk: root.setting.authMethod === root.authPsk
     readonly property bool usesCredentials: root.usesEap || root.usesPsk
     readonly property bool usesCertificate: root.setting.authMethod === root.authPrivateKey || root.setting.authMethod === root.authSshAgent
-    readonly property bool pskStored: root.setting.userPasswordOption === PlasmaNMQ.PasswordField.PasswordOption.StoreForUser
-        || root.setting.userPasswordOption === PlasmaNMQ.PasswordField.PasswordOption.StoreForAllUsers
+    readonly property bool pskStored: root.setting.userPasswordOption === PlasmaNMQ.PasswordField.PasswordOption.StoreForUser || root.setting.userPasswordOption === PlasmaNMQ.PasswordField.PasswordOption.StoreForAllUsers
     readonly property bool pskTooShort: root.usesPsk && root.pskStored && root.setting.userPassword.length < 20
 
     spacing: Kirigami.Units.largeSpacing
@@ -86,9 +85,9 @@ ColumnLayout {
             Layout.fillWidth: true
 
             model: {
-                const items = [i18n("Certificate/private key"), i18n("Certificate/ssh-agent"), i18n("Smartcard"), i18n("EAP"), i18n("EAP-TTLS"), i18n("Pre-shared key")];
+                const items = [i18nc("@item:inlistbox", "Certificate/private key"), i18nc("@item:inlistbox", "Certificate/ssh-agent"), i18nc("@item:inlistbox", "Smartcard"), i18nc("@item:inlistbox", "EAP"), i18nc("@item:inlistbox", "EAP-TTLS"), i18nc("@item:inlistbox", "Pre-shared key")];
                 if (root.setting.authMethod === root.authUnknown) {
-                    items.push(i18n("Unknown (%1)", root.setting.unknownMethod));
+                    items.push(i18nc("@item:inlistbox", "Unknown (%1)", root.setting.unknownMethod));
                 }
                 return items;
             }

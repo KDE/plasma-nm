@@ -23,7 +23,7 @@ ColumnLayout {
         Layout.fillWidth: true
 
         QQC2.ComboBox {
-            Kirigami.FormData.label: i18n("Method:")
+            Kirigami.FormData.label: i18nc("@label", "Method:")
             Layout.fillWidth: true
 
             model: [i18nc("@item:inlistbox IPv4 method", "Automatic"), i18nc("@item:inlistbox IPv4 method", "Automatic (Only addresses)"), i18nc("@item:inlistbox IPv4 method", "Link-Local"), i18nc("@item:inlistbox like in use Manual configuration", "Manual"), i18nc("@item:inlistbox IPv4 method", "Shared to other computers"), i18nc("@item:inlistbox like in this setting is Disabled", "Disabled")]
@@ -126,7 +126,7 @@ ColumnLayout {
             QQC2.ToolTip.text: i18n("Use this field to specify the DHCP client ID which is a string sent to the DHCP server to identify the local machine that the DHCP server may use to customize the DHCP lease and options.")
         }
         QQC2.SpinBox {
-            Kirigami.FormData.label: i18n("Route Metric:")
+            Kirigami.FormData.label: i18nc("@label", "Route Metric:")
             Layout.fillWidth: true
 
             from: -1
@@ -159,7 +159,7 @@ ColumnLayout {
     Kirigami.Heading {
         Layout.fillWidth: true
 
-        text: i18n("Addresses")
+        text: i18nc("@title:group", "Addresses")
         level: 2
         font.weight: Font.Bold
 
@@ -278,7 +278,7 @@ ColumnLayout {
 
             QQC2.Button {
                 Layout.fillWidth: true
-                text: i18n("Add")
+                text: i18nc("@action:button Add an entry", "Add")
                 icon.name: "list-add"
 
                 onClicked: root.setting.addressModel.addRoute()
@@ -286,7 +286,7 @@ ColumnLayout {
 
             QQC2.Button {
                 Layout.fillWidth: true
-                text: i18n("Remove")
+                text: i18nc("@action:button Remove an entry", "Remove")
                 icon.name: "list-remove"
 
                 enabled: addressSelection.hasSelection

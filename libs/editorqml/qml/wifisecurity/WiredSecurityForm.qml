@@ -36,7 +36,7 @@ Kirigami.FormLayout {
 
         enabled: use8021xCheck.checked
 
-        model: [i18n("TLS"), i18n("PWD"), i18n("FAST"), i18n("Tunneled TLS (TTLS)"), i18n("Protected EAP (PEAP)")]
+        model: [i18nc("@item:inlistbox", "TLS"), i18nc("@item:inlistbox", "PWD"), i18nc("@item:inlistbox", "FAST"), i18nc("@item:inlistbox", "Tunneled TLS (TTLS)"), i18nc("@item:inlistbox", "Protected EAP (PEAP)")]
 
         readonly property var methods: [Security8021xSetting.EapMethodTls, Security8021xSetting.EapMethodPwd, Security8021xSetting.EapMethodFast, Security8021xSetting.EapMethodTtls, Security8021xSetting.EapMethodPeap]
 

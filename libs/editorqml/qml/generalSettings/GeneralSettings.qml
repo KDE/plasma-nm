@@ -128,7 +128,7 @@ Kirigami.FormLayout {
         Kirigami.FormData.label: i18n("Metered:")
         Layout.fillWidth: true
 
-        model: [i18nc("@item metered mode", "Automatic"), i18n("Yes"), i18n("No")]
+        model: [i18nc("@item metered mode", "Automatic"), i18nc("@item:inlistbox", "Yes"), i18nc("@item:inlistbox", "No")]
 
         currentIndex: root.setting.metered
         onActivated: root.setting.metered = currentIndex

@@ -83,7 +83,7 @@ Kirigami.Dialog {
                 QQC2.ToolTip.visible: hovered
                 QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
 
-                model: [i18n("Pre-shared Key (PSK)"), i18n("Certificates (TLS)")]
+                model: [i18nc("@item:inlistbox", "Pre-shared Key (PSK)"), i18nc("@item:inlistbox", "Certificates (TLS)")]
 
                 currentIndex: dialog.setting.machineAuthType
                 onActivated: dialog.setting.machineAuthType = currentIndex

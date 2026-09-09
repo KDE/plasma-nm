@@ -48,6 +48,23 @@ target_link_libraries(kded_networkmanagement
     Qt6Keychain::Qt6Keychain
 )
 
+if(BUILD_EDITORQML)
+    target_link_libraries(kded_networkmanagement plasmanm_kdedqml)
+    target_compile_definitions(kded_networkmanagement PRIVATE HAVE_KDEDQML)
+else()
+    target_sources(kded_networkmanagement PRIVATE
+        passworddialog.cpp
+        passworddialog.h
+        pindialog.cpp
+        pindialog.h
+    )
+
+    ki18n_wrap_ui(kded_networkmanagement
+        passworddialog.ui
+        pinwidget.ui
+    )
+endif()
+
 install(TARGETS kded_networkmanagement DESTINATION ${KDE_INSTALL_PLUGINDIR}/kf6/kded)
 
 install(FILES networkmanagement.notifyrc DESTINATION ${KDE_INSTALL_KNOTIFYRCDIR})

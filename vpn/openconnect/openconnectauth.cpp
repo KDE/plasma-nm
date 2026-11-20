@@ -662,12 +662,10 @@ void OpenconnectAuthWidget::openWebEngine(const char *loginUri, QSemaphore *wait
 
     webEngineView->setPage(page);
     webEngineView->load(QUrl(loginUri, QUrl::TolerantMode));
-    // QWebEngineView sizeHint fails to size window correctly based on contents
-    // when QLayout::setSizeConstraint(QLayout::SetFixedSize) is set. Using same
-    // size as webkitgtk is set to in GNOME/NetworkManager-openconnect.
-    webEngineView->setFixedSize(640, 480);
+    webEngineView->setMinimumSize(640, 480);
 
     d->ui.loginBoxLayout->addWidget(webEngineView);
+    d->ui.verticalLayout->setStretchFactor(d->ui.loginBox, 1);
 }
 
 void OpenconnectAuthWidget::addFormInfo(const QString &iconName, const QString &message)

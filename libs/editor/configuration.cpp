@@ -147,6 +147,7 @@ QString Configuration::hotspotPassword() const
                 pwd += QString::number(QRandomGenerator::global()->bounded(base16), base16).toUpper();
             }
             grp.writeEntry(QStringLiteral("HotspotPassword"), pwd, KConfigBase::Notify);
+            grp.sync();
         }
         return pwd;
     }
@@ -161,6 +162,7 @@ void Configuration::setHotspotPassword(const QString &password)
 
     if (grp.isValid()) {
         grp.writeEntry(QStringLiteral("HotspotPassword"), password, KConfigBase::Notify);
+        grp.sync();
     }
 }
 

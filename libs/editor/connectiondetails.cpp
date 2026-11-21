@@ -87,7 +87,7 @@ getConnectionDetails(const NetworkManager::Connection::Ptr &connection, const Ne
         QList<std::pair<QString, QString>> details;
         NetworkManager::WiredDevice::Ptr wiredDevice = device.objectCast<NetworkManager::WiredDevice>();
         if (wiredDevice) {
-            if (isConnectionActive) {
+            if (isConnectionActive && wiredDevice->bitRate() > 0) {
                 details.append({i18n("Connection speed"), UiUtils::connectionSpeed(wiredDevice->bitRate())});
             }
             details.append({i18n("MAC Address"), wiredDevice->hardwareAddress()});
@@ -151,7 +151,7 @@ getConnectionDetails(const NetworkManager::Connection::Ptr &connection, const Ne
         }
 
         if (wirelessDevice) {
-            if (isConnectionActive) {
+            if (isConnectionActive && wirelessDevice->bitRate() > 0) {
                 details.append({i18n("Connection Speed"), UiUtils::connectionSpeed(wirelessDevice->bitRate())});
             }
 

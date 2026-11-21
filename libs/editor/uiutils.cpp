@@ -431,11 +431,11 @@ QString UiUtils::connectionSpeed(double bitrate)
 {
     QString out;
     if (bitrate < 1000) {
-        out = i18nc("connection speed", "%1 Bit/s", bitrate);
+        out = i18nc("connection speed", "%1 kBit/s", bitrate);
     } else if (bitrate < 1000000) {
-        out = i18nc("connection speed", "%1 MBit/s", bitrate / 1000);
+        out = i18nc("connection speed", "%1 MBit/s", qRound(bitrate / 1000));
     } else {
-        out = i18nc("connection speed", "%1 GBit/s", bitrate / 1000000);
+        out = ki18nc("connection speed", "%1 GBit/s").subs(bitrate / 1000000, 0, 'g', 3).toString();
     }
     return out;
 }

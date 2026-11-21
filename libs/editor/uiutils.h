@@ -100,7 +100,7 @@ public:
 
     /**
      * @return localized string showing a human-readable connection speed. 1000 is used as base.
-     * @param bitrate bitrate of the connection per second
+     * @param bitrate bitrate of the connection in kbit/s
      */
     static QString connectionSpeed(double bitrate);
 

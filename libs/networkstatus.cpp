@@ -107,7 +107,10 @@ void NetworkStatus::activeConnectionsChanged()
     for (const NetworkManager::ActiveConnection::Ptr &active : NetworkManager::activeConnections()) {
         connect(active.data(), &NetworkManager::ActiveConnection::default4Changed, this, &NetworkStatus::defaultChanged, Qt::UniqueConnection);
         connect(active.data(), &NetworkManager::ActiveConnection::default6Changed, this, &NetworkStatus::defaultChanged, Qt::UniqueConnection);
-        connect(active.data(), &NetworkManager::ActiveConnection::stateChanged, this, &NetworkStatus::changeActiveConnections);
+        connect(active.data(), &NetworkManager::ActiveConnection::stateChanged, this, &NetworkStatus::changeActiveConnections, Qt::UniqueConnection);
+        if (const auto vpnConnection = active.objectCast<NetworkManager::VpnConnection>()) {
+            connect(vpnConnection.data(), &NetworkManager::VpnConnection::stateChanged, this, &NetworkStatus::changeActiveConnections, Qt::UniqueConnection);
+        }
     }
 
     changeActiveConnections();

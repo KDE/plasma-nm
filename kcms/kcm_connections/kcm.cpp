@@ -632,6 +632,7 @@ KCMNetworkmanagement::ImportResult KCMNetworkmanagement::importVpnFile(const QSt
         if (error) {
             qCDebug(PLASMA_NM_KCM_LOG) << "Could not import WireGuard connection" << error->message;
         } else {
+            g_object_set(nm_connection_get_setting_connection(conn), NM_SETTING_CONNECTION_AUTOCONNECT, FALSE, nullptr);
             m_handler->addConnection(conn);
             return ImportResult::pass();
         }

@@ -1336,6 +1336,7 @@ KCMNetworkManagementQml::ImportResult KCMNetworkManagementQml::importVpnFile(con
         NMConnection *conn = nm_conn_wireguard_import(filename.toUtf8().constData(), &error);
 
         if (conn) {
+            g_object_set(nm_connection_get_setting_connection(conn), NM_SETTING_CONNECTION_AUTOCONNECT, FALSE, nullptr);
             m_handler->addConnection(conn);
             return ImportResult::pass();
         }

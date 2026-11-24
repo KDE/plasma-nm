@@ -81,8 +81,19 @@ void VlanWidget::fillConnections()
     m_ui->parent->clear();
 
     for (const NetworkManager::Connection::Ptr &con : NetworkManager::listConnections()) {
-        if (!con->settings()->isSlave() && con->settings()->connectionType() == NetworkManager::ConnectionSettings::Wired)
+        if (con->settings()->isSlave()) {
+            continue;
+        }
+        switch (con->settings()->connectionType()) {
+        case NetworkManager::ConnectionSettings::Wired:
+        case NetworkManager::ConnectionSettings::Bond:
+        case NetworkManager::ConnectionSettings::Bridge:
+        case NetworkManager::ConnectionSettings::Team:
             m_ui->parent->addItem(con->name(), con->uuid());
+            break;
+        default:
+            break;
+        }
     }
 }
 

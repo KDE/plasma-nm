@@ -7,6 +7,7 @@
 import QtQuick
 import QtQuick.Controls as QQC2
 import QtQuick.Layouts
+import QtQuick.Templates as T
 import org.kde.kirigami as Kirigami
 
 Kirigami.Dialog {
@@ -17,70 +18,111 @@ Kirigami.Dialog {
     parent: QQC2.Overlay.overlay
 
     header: null
+    leftPadding: Kirigami.Units.gridUnit
+    rightPadding: Kirigami.Units.gridUnit
 
     standardButtons: Kirigami.Dialog.Ok | Kirigami.Dialog.Cancel
 
     preferredWidth: Kirigami.Units.gridUnit * 30
     preferredHeight: Kirigami.Units.gridUnit * 18
 
-    Kirigami.FormLayout {
-        anchors.fill: parent
-        anchors.margins: Kirigami.Units.largeSpacing
+    Kirigami.Form {
+        id: form
 
-        wideMode: true
+        Connections {
+            target: form.Window
 
-        Item {
-            Kirigami.FormData.isSection: true
-            Kirigami.FormData.label: i18n("Authentication")
+            function onActiveFocusItemChanged(): void {
+                const focusedItem = form.Window.activeFocusItem;
+                let entry = focusedItem;
+                let ancestor = focusedItem?.parent;
+                while (ancestor && ancestor !== form) {
+                    if (ancestor instanceof Kirigami.FormEntry) {
+                        entry = ancestor;
+                    }
+                    ancestor = ancestor.parent;
+                }
+                if (!ancestor) {
+                    return;
+                }
+
+                // Keep a pressed control under the pointer until release.
+                const focusReason = (focusedItem as T.Control)?.focusReason ?? (focusedItem as T.TextField)?.focusReason;
+                if (focusReason === Qt.MouseFocusReason) {
+                    return;
+                }
+
+                const scrollView = dialog.contentItem as QQC2.ScrollView;
+                const view = scrollView.contentItem as Flickable;
+                const item = entry.height <= view.height ? entry : focusedItem;
+                const top = item.mapToItem(view.contentItem, 0, 0).y;
+                const bottom = top + item.height;
+                if (top < view.contentY) {
+                    view.contentY = top;
+                } else if (bottom > view.contentY + view.height) {
+                    view.contentY = bottom - view.height;
+                }
+            }
         }
 
-        QQC2.CheckBox {
-            Layout.fillWidth: true
+        Kirigami.FormGroup {
+            title: i18n("Authentication")
 
-            text: i18n("Use a One-Time Password")
+            Kirigami.FormEntry {
+                contentItem: QQC2.CheckBox {
+                    Layout.fillWidth: true
 
-            QQC2.ToolTip.text: i18n("Ask for a one-time password every time this connection is activated.")
-            QQC2.ToolTip.visible: hovered
-            QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
+                    text: i18n("Use a One-Time Password")
 
-            checked: dialog.setting.useOtp
-            onToggled: dialog.setting.useOtp = checked
+                    QQC2.ToolTip.text: i18n("Ask for a one-time password every time this connection is activated.")
+                    QQC2.ToolTip.visible: hovered
+                    QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
+
+                    checked: dialog.setting.useOtp
+                    onToggled: dialog.setting.useOtp = checked
+                }
+            }
+
+            Kirigami.FormEntry {
+                contentItem: QQC2.CheckBox {
+                    Layout.fillWidth: true
+
+                    text: i18n("2FA")
+
+                    QQC2.ToolTip.text: i18n("Use two-factor authentication. This supersedes the one-time password.")
+                    QQC2.ToolTip.visible: hovered
+                    QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
+
+                    checked: dialog.setting.useTwoFactorAuth
+                    onToggled: dialog.setting.useTwoFactorAuth = checked
+                }
+            }
+
+            Kirigami.FormEntry {
+                title: i18n("Realm:")
+                contentItem: QQC2.TextField {
+                    Layout.fillWidth: true
+
+                    text: dialog.setting.realm
+                    onTextEdited: dialog.setting.realm = text
+                }
+            }
         }
 
-        QQC2.CheckBox {
-            Layout.fillWidth: true
+        Kirigami.FormGroup {
+            title: i18n("Security")
 
-            text: i18n("2FA")
+            Kirigami.FormEntry {
+                title: i18n("Trusted certificate:")
+                contentItem: QQC2.TextField {
+                    Layout.fillWidth: true
 
-            QQC2.ToolTip.text: i18n("Use two-factor authentication. This supersedes the one-time password.")
-            QQC2.ToolTip.visible: hovered
-            QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
+                    placeholderText: "0123456789abcdef0123456789abcdef0123456789abcdef0123456789"
 
-            checked: dialog.setting.useTwoFactorAuth
-            onToggled: dialog.setting.useTwoFactorAuth = checked
-        }
-
-        QQC2.TextField {
-            Kirigami.FormData.label: i18n("Realm:")
-            Layout.fillWidth: true
-
-            text: dialog.setting.realm
-            onTextEdited: dialog.setting.realm = text
-        }
-
-        Item {
-            Kirigami.FormData.isSection: true
-            Kirigami.FormData.label: i18n("Security")
-        }
-
-        QQC2.TextField {
-            Kirigami.FormData.label: i18n("Trusted certificate:")
-            Layout.fillWidth: true
-
-            placeholderText: "0123456789abcdef0123456789abcdef0123456789abcdef0123456789"
-
-            text: dialog.setting.trustedCert
-            onTextEdited: dialog.setting.trustedCert = text
+                    text: dialog.setting.trustedCert
+                    onTextEdited: dialog.setting.trustedCert = text
+                }
+            }
         }
     }
 }

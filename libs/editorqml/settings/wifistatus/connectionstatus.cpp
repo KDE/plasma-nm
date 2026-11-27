@@ -6,7 +6,6 @@
 
 #include "connectionstatus.h"
 #include "connectiondetails.h"
-#include "connectiondetailsmodel.h"
 
 #include <NetworkManagerQt/AccessPoint>
 #include <NetworkManagerQt/ActiveConnection>
@@ -20,7 +19,6 @@
 
 ConnectionStatus::ConnectionStatus(QObject *parent)
     : QObject(parent)
-    , m_detailsModel(new ConnectionDetailsModel(this))
 {
 }
 
@@ -45,14 +43,14 @@ void ConnectionStatus::setConnectionUuid(const QString &uuid)
     }
 }
 
-ConnectionDetailsModel *ConnectionStatus::detailsModel() const
+QVariantList ConnectionStatus::sections() const
 {
-    return m_detailsModel;
+    return m_sections;
 }
 
 bool ConnectionStatus::hasDetails() const
 {
-    return m_detailsModel->rowCount() > 0;
+    return !m_sections.isEmpty();
 }
 
 void ConnectionStatus::updateStatusWidget()
@@ -151,7 +149,15 @@ QList<ConnectionDetails::ConnectionDetailSection> ConnectionStatus::getConnectio
 
 void ConnectionStatus::updateConnectionDetails()
 {
-    m_detailsModel->setDetailsList(getConnectionDetails());
+    m_sections.clear();
+    const auto details = getConnectionDetails();
+    for (const auto &section : details) {
+        QVariantList rows;
+        for (const auto &[label, value] : section.details) {
+            rows.append(QVariantMap{{QStringLiteral("label"), label}, {QStringLiteral("value"), value}});
+        }
+        m_sections.append(QVariantMap{{QStringLiteral("title"), section.title}, {QStringLiteral("details"), rows}});
+    }
     Q_EMIT detailsChanged();
 }
 

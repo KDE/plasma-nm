@@ -11,9 +11,9 @@
 
 #include <NetworkManagerQt/Connection>
 #include <NetworkManagerQt/Device>
+#include <QVariantList>
 #include <qqmlregistration.h>
 
-class ConnectionDetailsModel;
 namespace ConnectionDetails
 {
 struct ConnectionDetailSection;
@@ -25,14 +25,14 @@ class PLASMANM_EDITORQML_EXPORT ConnectionStatus : public QObject
     QML_UNCREATABLE("")
     QML_ELEMENT
 
-    Q_PROPERTY(ConnectionDetailsModel *detailsModel READ detailsModel CONSTANT)
+    Q_PROPERTY(QVariantList sections READ sections NOTIFY detailsChanged)
     Q_PROPERTY(bool hasDetails READ hasDetails NOTIFY detailsChanged)
 
 public:
     explicit ConnectionStatus(QObject *parent = nullptr);
     ~ConnectionStatus() override;
 
-    ConnectionDetailsModel *detailsModel() const;
+    QVariantList sections() const;
     bool hasDetails() const;
 
     void setConnectionAndDevice(const NetworkManager::Connection::Ptr &connection, const NetworkManager::Device::Ptr &device, const QString &accessPointPath);
@@ -52,7 +52,7 @@ private:
     NetworkManager::Device::Ptr m_device;
     QString m_accessPointPath;
 
-    ConnectionDetailsModel *m_detailsModel = nullptr;
+    QVariantList m_sections;
 };
 
 #endif // PLASMA_NM_CONNECTION_STATUS_WIDGET_H

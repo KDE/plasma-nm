@@ -537,4 +537,4 @@ void OpenconnectSetting::setTokenSecretOption(OpenconnectSetting::PasswordOption
     Q_EMIT validChanged();
 }
 
-#include "moc_openconnect.cpp"
+#include "moc_openconnectsetting.cpp"

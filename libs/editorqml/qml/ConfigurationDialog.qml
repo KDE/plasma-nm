@@ -24,35 +24,50 @@ QQC2.ApplicationWindow {
     minimumWidth: Kirigami.Units.gridUnit * 15
     width: Kirigami.Units.gridUnit * 25
 
+    onActiveFocusItemChanged: {
+        const item = root.activeFocusItem;
+        if (item && (item === unlockModem || item === manageVirtualConnections || item === systemConnectionsByDefault)) {
+            const position = item.mapToItem(page.flickable.contentItem, 0, 0);
+            page.ensureVisible(item, position.x - item.x, position.y - item.y);
+        }
+    }
+
     KCMUtils.SimpleKCM {
         id: page
 
         anchors.fill: parent
+        leftPadding: Kirigami.Units.gridUnit
+        rightPadding: Kirigami.Units.gridUnit
 
-        Kirigami.FormLayout {
-            Kirigami.Separator {
-                Kirigami.FormData.label: i18n("General")
-                Kirigami.FormData.isSection: true
-            }
+        Kirigami.Form {
+            Kirigami.FormGroup {
+                title: i18n("General")
 
-            QQC2.CheckBox {
-                id: unlockModem
-                Layout.fillWidth: true
-                KeyNavigation.down: manageVirtualConnections
-                text: i18n("Ask for PIN on modem detection")
-            }
+                Kirigami.FormEntry {
+                    contentItem: QQC2.CheckBox {
+                        id: unlockModem
+                        Layout.fillWidth: true
+                        KeyNavigation.down: manageVirtualConnections
+                        text: i18n("Ask for PIN on modem detection")
+                    }
+                }
 
-            QQC2.CheckBox {
-                id: manageVirtualConnections
-                Layout.fillWidth: true
-                KeyNavigation.down: systemConnectionsByDefault
-                text: i18n("Show virtual connections")
-            }
+                Kirigami.FormEntry {
+                    contentItem: QQC2.CheckBox {
+                        id: manageVirtualConnections
+                        Layout.fillWidth: true
+                        KeyNavigation.down: systemConnectionsByDefault
+                        text: i18n("Show virtual connections")
+                    }
+                }
 
-            QQC2.CheckBox {
-                id: systemConnectionsByDefault
-                Layout.fillWidth: true
-                text: i18n("Create new connections as system connections")
+                Kirigami.FormEntry {
+                    contentItem: QQC2.CheckBox {
+                        id: systemConnectionsByDefault
+                        Layout.fillWidth: true
+                        text: i18n("Create new connections as system connections")
+                    }
+                }
             }
         }
     }

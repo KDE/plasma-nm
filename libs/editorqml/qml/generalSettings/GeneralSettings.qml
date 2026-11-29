@@ -10,35 +10,155 @@ import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
 import org.kde.plasma.networkmanagement.editorqml
 
-Kirigami.FormLayout {
+EditorScrollView {
     id: root
 
     required property GeneralSetting setting
 
-    RowLayout {
-        Layout.fillWidth: true
+    contentHeight: form.implicitHeight
 
-        QQC2.CheckBox {
-            id: autoconnect
+    Kirigami.Form {
+        id: form
 
-            text: i18n("Connect automatically with priority")
-            checked: root.setting.autoconnect
-            enabled: !root.setting.isVpnConnection
+        width: root.availableWidth
 
-            onToggled: root.setting.autoconnect = checked
-        }
+        Kirigami.FormGroup {
+            Kirigami.FormEntry {
+                contentItem: RowLayout {
+                    Layout.fillWidth: true
 
-        QQC2.SpinBox {
-            Layout.fillWidth: true
+                    QQC2.CheckBox {
+                        id: autoconnect
 
-            from: -100
-            to: 100
-            editable: true
+                        text: i18n("Connect automatically with priority")
+                        checked: root.setting.autoconnect
+                        enabled: !root.setting.isVpnConnection
 
-            enabled: autoconnect.checked && autoconnect.enabled
-            value: root.setting.autoconnectPriority
+                        onToggled: root.setting.autoconnect = checked
+                    }
 
-            onValueModified: root.setting.autoconnectPriority = value
+                    QQC2.SpinBox {
+                        Layout.fillWidth: true
+
+                        from: -100
+                        to: 100
+                        editable: true
+
+                        enabled: autoconnect.checked && autoconnect.enabled
+                        value: root.setting.autoconnectPriority
+
+                        onValueModified: root.setting.autoconnectPriority = value
+                    }
+                }
+            }
+
+            Kirigami.FormEntry {
+                contentItem: RowLayout {
+                    Layout.fillWidth: true
+
+                    QQC2.CheckBox {
+                        id: allUsers
+
+                        text: i18n("All users may connect to this network")
+                        checked: root.setting.allUsers
+
+                        onToggled: root.setting.allUsers = checked
+                    }
+
+                    QQC2.Button {
+                        Layout.fillWidth: true
+
+                        text: i18n("Advanced…")
+                        icon.name: "preferences-desktop-user"
+
+                        enabled: !allUsers.checked
+
+                        onClicked: {
+                            if (!permsDialogLoader.active) {
+                                permsDialogLoader.active = true;
+                            }
+
+                            permsDialogLoader.item.permissions = root.setting.permissions;
+                            permsDialogLoader.item.open();
+                        }
+                    }
+                }
+            }
+
+            Kirigami.FormEntry {
+                contentItem: RowLayout {
+                    Layout.fillWidth: true
+
+                    QQC2.CheckBox {
+                        id: autoVpn
+
+                        text: i18n("Automatically connect to VPN")
+                        checked: root.setting.autoconnectVpn
+                        enabled: !root.setting.isVpnConnection
+
+                        onToggled: root.setting.autoconnectVpn = checked
+                    }
+
+                    QQC2.ComboBox {
+                        Layout.fillWidth: true
+
+                        enabled: autoVpn.checked && autoVpn.enabled
+
+                        model: root.setting.vpnConnections
+                        textRole: "text"
+                        valueRole: "uuid"
+
+                        currentIndex: indexOfValue(root.setting.vpnUuid)
+
+                        onActivated: root.setting.vpnUuid = currentValue
+                    }
+                }
+            }
+
+            Kirigami.FormEntry {
+                title: i18n("Firewall zone:")
+                contentItem: QQC2.ComboBox {
+                    Layout.fillWidth: true
+
+                    editable: true
+                    model: root.setting.firewallZones
+                    editText: root.setting.firewallZone
+
+                    onEditTextChanged: {
+                        if (editText !== root.setting.firewallZone)
+                            root.setting.firewallZone = editText;
+                    }
+                }
+            }
+
+            Kirigami.FormEntry {
+                title: i18n("Metered:")
+                contentItem: QQC2.ComboBox {
+                    Layout.fillWidth: true
+
+                    model: [i18nc("@item metered mode", "Automatic"), i18nc("@item:inlistbox", "Yes"), i18nc("@item:inlistbox", "No")]
+
+                    currentIndex: root.setting.metered
+                    onActivated: root.setting.metered = currentIndex
+                }
+            }
+
+            Kirigami.FormEntry {
+                title: i18n("DNS over TLS:")
+                contentItem: QQC2.ComboBox {
+                    Layout.fillWidth: true
+
+                    model: [
+                        i18nc("@item DNS over TLS mode", "Default"),
+                        i18nc("@item:inlistbox DNS over TLS mode", "No"),
+                        i18nc("@item:inlistbox DNS over TLS mode", "Opportunistic"),
+                        i18nc("@item:inlistbox DNS over TLS mode", "Strict")
+                    ]
+
+                    currentIndex: root.setting.dnsOverTls + 1
+                    onActivated: root.setting.dnsOverTls = currentIndex - 1
+                }
+            }
         }
     }
 
@@ -49,107 +169,5 @@ Kirigami.FormLayout {
         sourceComponent: AdvancedPermissionsDialog {
             onAccepted: root.setting.permissions = permissions
         }
-    }
-
-    RowLayout {
-        Layout.fillWidth: true
-
-        QQC2.CheckBox {
-            id: allUsers
-
-            text: i18n("All users may connect to this network")
-            checked: root.setting.allUsers
-
-            onToggled: root.setting.allUsers = checked
-        }
-
-        QQC2.Button {
-            Layout.fillWidth: true
-
-            text: i18n("Advanced…")
-            icon.name: "preferences-desktop-user"
-
-            enabled: !allUsers.checked
-
-            onClicked: {
-                if (!permsDialogLoader.active) {
-                    permsDialogLoader.active = true;
-                }
-
-                permsDialogLoader.item.permissions = root.setting.permissions;
-                permsDialogLoader.item.open();
-            }
-        }
-    }
-
-    RowLayout {
-        Layout.fillWidth: true
-
-        QQC2.CheckBox {
-            id: autoVpn
-
-            text: i18n("Automatically connect to VPN")
-            checked: root.setting.autoconnectVpn
-            enabled: !root.setting.isVpnConnection
-
-            onToggled: root.setting.autoconnectVpn = checked
-        }
-
-        QQC2.ComboBox {
-            Layout.fillWidth: true
-
-            enabled: autoVpn.checked && autoVpn.enabled
-
-            model: root.setting.vpnConnections
-            textRole: "text"
-            valueRole: "uuid"
-
-            currentIndex: indexOfValue(root.setting.vpnUuid)
-
-            onActivated: root.setting.vpnUuid = currentValue
-        }
-    }
-
-    QQC2.ComboBox {
-        Kirigami.FormData.label: i18n("Firewall zone:")
-        Layout.fillWidth: true
-
-        editable: true
-        model: root.setting.firewallZones
-        editText: root.setting.firewallZone
-
-        onEditTextChanged: {
-            if (editText !== root.setting.firewallZone)
-                root.setting.firewallZone = editText;
-        }
-    }
-
-    QQC2.ComboBox {
-        Kirigami.FormData.label: i18n("Metered:")
-        Layout.fillWidth: true
-
-        model: [i18nc("@item metered mode", "Automatic"), i18nc("@item:inlistbox", "Yes"), i18nc("@item:inlistbox", "No")]
-
-        currentIndex: root.setting.metered
-        onActivated: root.setting.metered = currentIndex
-    }
-
-    QQC2.ComboBox {
-        Kirigami.FormData.label: i18n("DNS over TLS:")
-        Layout.fillWidth: true
-
-        model: [
-            i18nc("@item DNS over TLS mode", "Default"),
-            i18nc("@item:inlistbox DNS over TLS mode", "No"),
-            i18nc("@item:inlistbox DNS over TLS mode", "Opportunistic"),
-            i18nc("@item:inlistbox DNS over TLS mode", "Strict")
-        ]
-
-        currentIndex: root.setting.dnsOverTls + 1
-        onActivated: root.setting.dnsOverTls = currentIndex - 1
-    }
-
-    Item {
-        Layout.fillHeight: true
     }
 }

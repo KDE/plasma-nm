@@ -49,6 +49,8 @@ Kirigami.Dialog {
     }
 
     ColumnLayout {
+        id: editorLayout
+
         spacing: Kirigami.Units.largeSpacing
 
         Component {
@@ -76,6 +78,8 @@ Kirigami.Dialog {
         }
 
         RowLayout {
+            id: nameRow
+
             Layout.fillWidth: true
 
             spacing: Kirigami.Units.smallSpacing
@@ -95,7 +99,19 @@ Kirigami.Dialog {
         Loader {
             Layout.fillWidth: true
 
-            Layout.preferredHeight: Kirigami.Units.gridUnit * 24
+            // These editors scroll within their tabs. Keep the Loader inside
+            // the dialog viewport so focused controls can be revealed there.
+            Layout.preferredHeight: {
+                const preferred = Kirigami.Units.gridUnit * 24;
+                if (kcm.connectionType !== PlasmaNM.Enums.Wireless && kcm.connectionType !== PlasmaNM.Enums.Wired) {
+                    return preferred;
+                }
+                const available = Math.min(dialog.maximumHeight, dialog.absoluteMaximumHeight)
+                    - dialog.header.height - dialog.footer.height
+                    - 2 * (dialog.topPadding + dialog.bottomPadding)
+                    - 2 * dialog.spacing - nameRow.implicitHeight - editorLayout.spacing;
+                return Math.min(preferred, Math.max(0, available));
+            }
 
             sourceComponent: {
                 switch (kcm.connectionType) {

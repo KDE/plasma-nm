@@ -153,6 +153,7 @@ set(QML_SRCS
   qml/PasswordPromptDialog.qml
 
   qml/AddConnectionDialog.qml
+  qml/EditorScrollView.qml
   qml/wifistatus/ConnectionStatusForm.qml
 
   qml/generalSettings/GeneralSettings.qml

@@ -70,14 +70,15 @@ Item {
                             Kirigami.FormEntry {
                                 id: entry
 
-                                required property var modelData
+                                required property string label
+                                required property string value
 
-                                title: modelData.label + ":"
+                                title: entry.label + ":"
                                 contentItem: QQC2.Label {
                                     Layout.fillWidth: true
                                     Layout.preferredWidth: Kirigami.Units.gridUnit * 18
 
-                                    text: entry.modelData.value
+                                    text: entry.value
                                     textFormat: Text.PlainText
                                     wrapMode: Text.Wrap
                                 }

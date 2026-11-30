@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-26 01:06+0000\n"
-"PO-Revision-Date: 2026-08-28 06:44+0200\n"
+"PO-Revision-Date: 2026-11-29 15:54+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
 "Translator: Andrej Mernik <andrejm@ubuntu.si>\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: strongswanauth.cpp:62
 #, kde-format
@@ -33,11 +33,10 @@ msgid "Private Key Password:"
 msgstr "Geslo zasebnega ključa:"
 
 #: strongswanauth.cpp:66
-#, fuzzy, kde-format
-#| msgid "Private key:"
+#, kde-format
 msgctxt "@label:textbox password label for the pre-shared key"
 msgid "Pre-shared key:"
-msgstr "Zasebni ključ:"
+msgstr "Vnaprej deljeni ključ:"
 
 #: strongswanauth.cpp:68
 #, kde-format
@@ -132,10 +131,9 @@ msgstr "EAP-TTLS"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbMethod)
 #: strongswanprop.ui:129
-#, fuzzy, kde-format
-#| msgid "Private key:"
+#, kde-format
 msgid "Pre-shared key"
-msgstr "Zasebni ključ:"
+msgstr "Vnaprej deljeni ključ"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: strongswanprop.ui:166
@@ -228,16 +226,15 @@ msgid "A list of proposals for ESP separated by \";\""
 msgstr "Seznam predlogov za ESP, ločen z \";\""
 
 #: strongswanwidget.cpp:52
-#, fuzzy, kde-format
-#| msgid "Private key:"
+#, kde-format
 msgid "Pre-shared key:"
-msgstr "Zasebni ključ:"
+msgstr "Vnaprej deljeni ključ:"
 
 #: strongswanwidget.cpp:177
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Unknown (%1)"
-msgstr ""
+msgstr "Neznano (%1)"
 
 #~ msgid "Store"
 #~ msgstr "Shrani"

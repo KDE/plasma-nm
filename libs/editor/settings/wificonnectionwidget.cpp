@@ -244,7 +244,7 @@ void WifiConnectionWidget::bandChanged(int band)
 
 void WifiConnectionWidget::fillChannels(NetworkManager::WirelessSetting::FrequencyBand band)
 {
-    QList<QPair<int, int>> channels;
+    QList<std::pair<int, int>> channels;
 
     if (band == NetworkManager::WirelessSetting::A) {
         channels = NetworkManager::getAFreqs();
@@ -255,9 +255,9 @@ void WifiConnectionWidget::fillChannels(NetworkManager::WirelessSetting::Frequen
         return;
     }
 
-    QListIterator<QPair<int, int>> i(channels);
+    QListIterator<std::pair<int, int>> i(channels);
     while (i.hasNext()) {
-        QPair<int, int> channel = i.next();
+        std::pair<int, int> channel = i.next();
         m_ui->channel->addItem(i18n("%1 (%2 MHz)", channel.first, channel.second), channel.first);
     }
 }

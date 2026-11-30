@@ -87,7 +87,7 @@ public:
     bool userQuit;
     bool formGroupChanged;
     int cancelPipes[2];
-    QList<QPair<QString, int>> serverLog;
+    QList<std::pair<QString, int>> serverLog;
     int passwordFormIndex;
     QByteArray tokenMode;
     Token token;
@@ -479,7 +479,7 @@ void OpenconnectAuthWidget::updateLog(const QString &message, const int &level)
 {
     Q_D(OpenconnectAuthWidget);
 
-    QPair<QString, int> pair;
+    std::pair<QString, int> pair;
     pair.first = message;
     if (pair.first.endsWith(QLatin1String("\n"))) {
         pair.first.chop(1);
@@ -512,10 +512,10 @@ void OpenconnectAuthWidget::logLevelChanged(int newLevel)
 {
     Q_D(OpenconnectAuthWidget);
     d->ui.serverLog->clear();
-    QList<QPair<QString, int>>::const_iterator i;
+    QList<std::pair<QString, int>>::const_iterator i;
 
     for (i = d->serverLog.constBegin(); i != d->serverLog.constEnd(); ++i) {
-        QPair<QString, int> pair = *i;
+        std::pair<QString, int> pair = *i;
         if (pair.second <= newLevel) {
             d->ui.serverLog->append(pair.first);
         }
@@ -931,9 +931,9 @@ void OpenconnectAuthWidget::workerFinished(const int &ret)
 
     if (ret < 0) {
         QString message;
-        QList<QPair<QString, int>>::const_iterator i;
+        QList<std::pair<QString, int>>::const_iterator i;
         for (i = d->serverLog.constEnd() - 1; i >= d->serverLog.constBegin(); --i) {
-            QPair<QString, int> pair = *i;
+            std::pair<QString, int> pair = *i;
             if (pair.second <= OpenconnectAuthWidgetPrivate::Error) {
                 message = pair.first;
                 break;

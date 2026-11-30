@@ -120,7 +120,7 @@ private Q_SLOTS:
 private:
     bool m_delayModelUpdates = false;
     NetworkItemsList m_list;
-    QQueue<QPair<ModelChangeType, NetworkModelItem *>> m_updateQueue;
+    QQueue<std::pair<ModelChangeType, NetworkModelItem *>> m_updateQueue;
 
     void addActiveConnection(const NetworkManager::ActiveConnection::Ptr &activeConnection);
     void addAvailableConnection(const QString &connection, const NetworkManager::Device::Ptr &device);

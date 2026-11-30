@@ -188,7 +188,7 @@ void NetworkModel::updateDelayModelUpdates()
 void NetworkModel::flushUpdateQueue()
 {
     while (!m_updateQueue.isEmpty()) {
-        QPair<NetworkModel::ModelChangeType, NetworkModelItem *> update = m_updateQueue.dequeue();
+        std::pair<NetworkModel::ModelChangeType, NetworkModelItem *> update = m_updateQueue.dequeue();
         if (update.first == ItemAdded) {
             insertItem(update.second);
         } else if (update.first == ItemRemoved) {
@@ -681,7 +681,7 @@ void NetworkModel::setDeviceStatisticsRefreshRateMs(const QString &devicePath, u
 void NetworkModel::insertItem(NetworkModelItem *item)
 {
     if (m_delayModelUpdates) {
-        m_updateQueue.enqueue(QPair<NetworkModel::ModelChangeType, NetworkModelItem *>(NetworkModel::ItemAdded, item));
+        m_updateQueue.enqueue(std::pair<NetworkModel::ModelChangeType, NetworkModelItem *>(NetworkModel::ItemAdded, item));
         return;
     }
 
@@ -695,7 +695,7 @@ void NetworkModel::insertItem(NetworkModelItem *item)
 void NetworkModel::removeItem(NetworkModelItem *item)
 {
     if (m_delayModelUpdates) {
-        m_updateQueue.enqueue(QPair<NetworkModel::ModelChangeType, NetworkModelItem *>(NetworkModel::ItemRemoved, item));
+        m_updateQueue.enqueue(std::pair<NetworkModel::ModelChangeType, NetworkModelItem *>(NetworkModel::ItemRemoved, item));
         return;
     }
 
@@ -712,7 +712,7 @@ void NetworkModel::removeItem(NetworkModelItem *item)
 void NetworkModel::updateItem(NetworkModelItem *item)
 {
     if (m_delayModelUpdates) {
-        m_updateQueue.enqueue(QPair<NetworkModel::ModelChangeType, NetworkModelItem *>(NetworkModel::ItemPropertyChanged, item));
+        m_updateQueue.enqueue(std::pair<NetworkModel::ModelChangeType, NetworkModelItem *>(NetworkModel::ItemPropertyChanged, item));
         return;
     }
 

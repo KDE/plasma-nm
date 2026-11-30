@@ -490,7 +490,7 @@ NMVariantMapMap WireGuardInterfaceWidget::importConnectionSettings(const QString
                     return result;
 
                 for (const QString &address : valueList) {
-                    const QPair<QHostAddress, int> addressIn = QHostAddress::parseSubnet(address.trimmed());
+                    const std::pair<QHostAddress, int> addressIn = QHostAddress::parseSubnet(address.trimmed());
                     auto addr = new NetworkManager::IpAddress;
                     addr->setIp(addressIn.first);
                     addr->setPrefixLength(addressIn.second);
@@ -537,7 +537,7 @@ NMVariantMapMap WireGuardInterfaceWidget::importConnectionSettings(const QString
                 QList<QHostAddress> ipv6DnsList;
                 if (!addressList.isEmpty()) {
                     for (const QString &address : addressList) {
-                        const QPair<QHostAddress, int> addressIn = QHostAddress::parseSubnet(address.trimmed());
+                        const std::pair<QHostAddress, int> addressIn = QHostAddress::parseSubnet(address.trimmed());
                         if (addressIn.first.protocol() == QAbstractSocket::NetworkLayerProtocol::IPv4Protocol) {
                             ipv4DnsList.append(addressIn.first);
                         } else if (addressIn.first.protocol() == QAbstractSocket::NetworkLayerProtocol::IPv6Protocol) {

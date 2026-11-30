@@ -128,7 +128,7 @@ QStringList WiredSetting::macAddresses() const
 
 QVariantList WiredSetting::speeds() const
 {
-    static const QList<QPair<int, QString>> speeds = {
+    static const QList<std::pair<int, QString>> speeds = {
         {10, i18n("10 Mb/s")},
         {100, i18n("100 Mb/s")},
         {1000, i18n("1 Gb/s")},

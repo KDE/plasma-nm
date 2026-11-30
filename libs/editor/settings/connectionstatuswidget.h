@@ -7,11 +7,11 @@
 #ifndef PLASMA_NM_CONNECTION_STATUS_WIDGET_H
 #define PLASMA_NM_CONNECTION_STATUS_WIDGET_H
 
-#include <QWidget>
 #include <QList>
-#include <QPair>
-#include <QString>
 #include <QPointer>
+#include <QString>
+#include <QWidget>
+#include <utility>
 
 #include <NetworkManagerQt/Connection>
 #include <NetworkManagerQt/Device>

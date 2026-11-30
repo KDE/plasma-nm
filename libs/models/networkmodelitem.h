@@ -19,8 +19,8 @@
 #include <qqmlregistration.h>
 
 #include <QList>
-#include <QPair>
 #include <QString>
+#include <utility>
 
 #include "connectiondetailsmodel.h"
 

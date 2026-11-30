@@ -293,7 +293,7 @@ QVariantList WifiSetting::channels() const
         {QStringLiteral("value"), 0},
     });
 
-    QList<QPair<int, int>> freqs;
+    QList<std::pair<int, int>> freqs;
 
     switch (m_band) {
     case NetworkManager::WirelessSetting::Automatic:

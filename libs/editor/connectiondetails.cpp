@@ -84,7 +84,7 @@ getConnectionDetails(const NetworkManager::Connection::Ptr &connection, const Ne
 
     // Hardware/Connection type specific details
     if (type == NetworkManager::ConnectionSettings::Wired) {
-        QList<QPair<QString, QString>> details;
+        QList<std::pair<QString, QString>> details;
         NetworkManager::WiredDevice::Ptr wiredDevice = device.objectCast<NetworkManager::WiredDevice>();
         if (wiredDevice) {
             if (isConnectionActive) {
@@ -96,7 +96,7 @@ getConnectionDetails(const NetworkManager::Connection::Ptr &connection, const Ne
             sections.append({i18n("Ethernet"), details});
         }
     } else if (type == NetworkManager::ConnectionSettings::Wireless) {
-        QList<QPair<QString, QString>> details;
+        QList<std::pair<QString, QString>> details;
         NetworkManager::WirelessDevice::Ptr wirelessDevice = device.objectCast<NetworkManager::WirelessDevice>();
 
         // Get wireless settings if we have a stored connection
@@ -171,7 +171,7 @@ getConnectionDetails(const NetworkManager::Connection::Ptr &connection, const Ne
             sections.append({i18n("Wi-Fi"), details});
         }
     } else if (type == NetworkManager::ConnectionSettings::Gsm || type == NetworkManager::ConnectionSettings::Cdma) {
-        QList<QPair<QString, QString>> details;
+        QList<std::pair<QString, QString>> details;
         NetworkManager::ModemDevice::Ptr modemDevice = device.objectCast<NetworkManager::ModemDevice>();
         if (modemDevice) {
             ModemManager::ModemDevice::Ptr modem = ModemManager::findModemDevice(modemDevice->udi());
@@ -202,7 +202,7 @@ getConnectionDetails(const NetworkManager::Connection::Ptr &connection, const Ne
             sections.append({i18n("Mobile Broadband"), details});
         }
     } else if (type == NetworkManager::ConnectionSettings::Vpn) {
-        QList<QPair<QString, QString>> details;
+        QList<std::pair<QString, QString>> details;
         // Get VPN plugin type from VPN setting
         NetworkManager::VpnSetting::Ptr vpnSetting = settings->setting(NetworkManager::Setting::Vpn).dynamicCast<NetworkManager::VpnSetting>();
         QString vpnType;
@@ -236,11 +236,11 @@ getConnectionDetails(const NetworkManager::Connection::Ptr &connection, const Ne
     } else if (type == NetworkManager::ConnectionSettings::WireGuard) {
         // From NetworkManager perspective, WireGuard is not a VPN connection,
         // so there are no specific VpnConnection settings to be fetched.
-        QList<QPair<QString, QString>> details;
+        QList<std::pair<QString, QString>> details;
         details.append({i18n("VPN Plugin"), i18n("WireGuard")});
         sections.append({i18n("VPN"), details});
     } else if (type == NetworkManager::ConnectionSettings::Bluetooth) {
-        QList<QPair<QString, QString>> details;
+        QList<std::pair<QString, QString>> details;
         NetworkManager::BluetoothDevice::Ptr bluetoothDevice = device.objectCast<NetworkManager::BluetoothDevice>();
         if (bluetoothDevice) {
             details.append({i18n("Name"), bluetoothDevice->name()});
@@ -255,7 +255,7 @@ getConnectionDetails(const NetworkManager::Connection::Ptr &connection, const Ne
             sections.append({i18n("Bluetooth"), details});
         }
     } else if (type == NetworkManager::ConnectionSettings::Infiniband) {
-        QList<QPair<QString, QString>> details;
+        QList<std::pair<QString, QString>> details;
         NetworkManager::InfinibandDevice::Ptr infinibandDevice = device.objectCast<NetworkManager::InfinibandDevice>();
         details.append({i18n("Type"), i18n("Infiniband")});
         if (infinibandDevice) {
@@ -265,7 +265,7 @@ getConnectionDetails(const NetworkManager::Connection::Ptr &connection, const Ne
             sections.append({i18n("Infiniband"), details});
         }
     } else if (type == NetworkManager::ConnectionSettings::Bond) {
-        QList<QPair<QString, QString>> details;
+        QList<std::pair<QString, QString>> details;
         NetworkManager::BondDevice::Ptr bondDevice = device.objectCast<NetworkManager::BondDevice>();
         details.append({i18n("Type"), i18n("Bond")});
         if (bondDevice) {
@@ -275,7 +275,7 @@ getConnectionDetails(const NetworkManager::Connection::Ptr &connection, const Ne
             sections.append({i18n("Bond"), details});
         }
     } else if (type == NetworkManager::ConnectionSettings::Bridge) {
-        QList<QPair<QString, QString>> details;
+        QList<std::pair<QString, QString>> details;
         NetworkManager::BridgeDevice::Ptr bridgeDevice = device.objectCast<NetworkManager::BridgeDevice>();
         details.append({i18n("Type"), i18n("Bridge")});
         if (bridgeDevice) {
@@ -285,7 +285,7 @@ getConnectionDetails(const NetworkManager::Connection::Ptr &connection, const Ne
             sections.append({i18n("Bridge"), details});
         }
     } else if (type == NetworkManager::ConnectionSettings::Vlan) {
-        QList<QPair<QString, QString>> details;
+        QList<std::pair<QString, QString>> details;
         NetworkManager::VlanDevice::Ptr vlanDevice = device.objectCast<NetworkManager::VlanDevice>();
         details.append({i18n("Type"), i18n("Vlan")});
         if (vlanDevice) {
@@ -296,11 +296,11 @@ getConnectionDetails(const NetworkManager::Connection::Ptr &connection, const Ne
             sections.append({i18n("Vlan"), details});
         }
     } else if (type == NetworkManager::ConnectionSettings::Adsl) {
-        QList<QPair<QString, QString>> details;
+        QList<std::pair<QString, QString>> details;
         details.append({i18n("Type"), i18n("Adsl")});
         sections.append({i18n("Adsl"), details});
     } else if (type == NetworkManager::ConnectionSettings::Team) {
-        QList<QPair<QString, QString>> details;
+        QList<std::pair<QString, QString>> details;
         NetworkManager::TeamDevice::Ptr teamDevice = device.objectCast<NetworkManager::TeamDevice>();
         details.append({i18n("Type"), i18n("Team")});
         if (teamDevice) {
@@ -316,14 +316,14 @@ getConnectionDetails(const NetworkManager::Connection::Ptr &connection, const Ne
         sections.last().details.append({i18n("Device"), device->interfaceName()});
     } else if (device && isConnectionActive && sections.isEmpty()) {
         // WireGuard or other types might not have created a section yet
-        QList<QPair<QString, QString>> details;
+        QList<std::pair<QString, QString>> details;
         details.append({i18n("Device"), device->interfaceName()});
         sections.append({i18n("General"), details});
     }
 
     // Get IPv4 Address and related nameservers + IPv4 default gateway
     if (device && device->ipV4Config().isValid() && isConnectionActive) {
-        QList<QPair<QString, QString>> details;
+        QList<std::pair<QString, QString>> details;
         if (!device->ipV4Config().addresses().isEmpty()) {
             QHostAddress addr = device->ipV4Config().addresses().first().ip();
             if (!addr.isNull() && addr.isGlobal()) {
@@ -355,7 +355,7 @@ getConnectionDetails(const NetworkManager::Connection::Ptr &connection, const Ne
 
     // Get IPv6 Address and related nameservers + IPv6 default gateway
     if (device && device->ipV6Config().isValid() && isConnectionActive) {
-        QList<QPair<QString, QString>> details;
+        QList<std::pair<QString, QString>> details;
         QHostAddress globalAddr;
         QHostAddress ulaAddr;
         const NetworkManager::IpAddresses ipv6Addresses = device->ipV6Config().addresses();

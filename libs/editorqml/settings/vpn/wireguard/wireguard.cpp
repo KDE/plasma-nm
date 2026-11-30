@@ -81,7 +81,7 @@ bool isAllowedIpsList(const QString &value, QStringList &addresses)
     addresses.clear();
     for (const QString &entry : entries) {
         const QString trimmed = entry.trimmed();
-        const QPair<QHostAddress, int> subnet = QHostAddress::parseSubnet(trimmed);
+        const std::pair<QHostAddress, int> subnet = QHostAddress::parseSubnet(trimmed);
 
         if (subnet.first.isNull()) {
             return false;
@@ -186,7 +186,7 @@ NMVariantMapMap WireguardSetting::importConnectionSettings(const QString &fileNa
                 }
 
                 for (const QString &entry : entries) {
-                    const QPair<QHostAddress, int> subnet = QHostAddress::parseSubnet(entry.trimmed());
+                    const std::pair<QHostAddress, int> subnet = QHostAddress::parseSubnet(entry.trimmed());
 
                     NetworkManager::IpAddress address;
                     address.setIp(subnet.first);
@@ -228,7 +228,7 @@ NMVariantMapMap WireguardSetting::importConnectionSettings(const QString &fileNa
 
                 const QStringList entries = value.split(QLatin1Char(','), Qt::SkipEmptyParts);
                 for (const QString &entry : entries) {
-                    const QPair<QHostAddress, int> subnet = QHostAddress::parseSubnet(entry.trimmed());
+                    const std::pair<QHostAddress, int> subnet = QHostAddress::parseSubnet(entry.trimmed());
 
                     if (subnet.first.protocol() == QAbstractSocket::IPv4Protocol) {
                         ipv4Dns.append(subnet.first);

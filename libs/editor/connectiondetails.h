@@ -14,15 +14,15 @@
 #include <NetworkManagerQt/Device>
 
 #include <QList>
-#include <QPair>
 #include <QString>
+#include <utility>
 
 namespace ConnectionDetails
 {
 
 struct ConnectionDetailSection {
     QString title;
-    QList<QPair<QString, QString>> details;
+    QList<std::pair<QString, QString>> details;
 };
 
 /**

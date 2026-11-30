@@ -48,16 +48,32 @@ ColumnLayout {
             }
         }
 
-        Item {
+        PlasmaNMQ.EditorScrollView {
+            id: wiredView
+
+            leftPadding: 0
+            rightPadding: 0
+            contentHeight: wiredForm.implicitHeight
+
             PlasmaNMQ.WiredConnectionSettings {
-                anchors.fill: parent
+                id: wiredForm
+
+                width: wiredView.availableWidth
                 setting: kcm.wiredSetting
             }
         }
 
-        Item {
+        PlasmaNMQ.EditorScrollView {
+            id: securityView
+
+            leftPadding: 0
+            rightPadding: 0
+            contentHeight: securityForm.implicitHeight
+
             PlasmaNMQ.WiredSecurityForm {
-                anchors.fill: parent
+                id: securityForm
+
+                width: securityView.availableWidth
                 setting8021x: kcm.security8021xSetting
 
                 use8021x: kcm.wiredSecurityEnabled

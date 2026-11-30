@@ -55,9 +55,17 @@ ColumnLayout {
             }
         }
 
-        Item {
+        PlasmaNMQ.EditorScrollView {
+            id: securityView
+
+            leftPadding: 0
+            rightPadding: 0
+            contentHeight: securityForm.implicitHeight
+
             PlasmaNMQ.WifiSecurityForm {
-                anchors.fill: parent
+                id: securityForm
+
+                width: securityView.availableWidth
                 wifiSetting: kcm.wifiSecurity
                 setting8021x: kcm.wifiSecurity.setting8021x
             }

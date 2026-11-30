@@ -93,7 +93,10 @@ EditorScrollView {
                     delegate: QQC2.ItemDelegate {
                         id: bssidDelegate
 
-                        required property var modelData
+                        required property string bssid
+                        required property int signal
+                        required property int frequency
+                        required property int channel
 
                         width: ListView.view ? ListView.view.width : implicitWidth
 
@@ -101,16 +104,16 @@ EditorScrollView {
                             spacing: Kirigami.Units.smallSpacing
 
                             QQC2.Label {
-                                text: i18nc("@item BSSID (MAC address) followed by signal strength", "%1 (%2%)", bssidDelegate.modelData.bssid, bssidDelegate.modelData.signal)
+                                text: i18nc("@item BSSID (MAC address) followed by signal strength", "%1 (%2%)", bssidDelegate.bssid, bssidDelegate.signal)
                             }
 
                             QQC2.Label {
-                                text: i18n("Frequency: %1 MHz", bssidDelegate.modelData.frequency)
+                                text: i18n("Frequency: %1 MHz", bssidDelegate.frequency)
                                 font: Kirigami.Theme.smallFont
                             }
 
                             QQC2.Label {
-                                text: i18n("Channel: %1", bssidDelegate.modelData.channel)
+                                text: i18n("Channel: %1", bssidDelegate.channel)
                                 font: Kirigami.Theme.smallFont
                             }
                         }

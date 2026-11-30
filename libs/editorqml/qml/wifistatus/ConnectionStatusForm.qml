@@ -60,12 +60,11 @@ Item {
                     Kirigami.FormGroup {
                         id: section
 
-                        required property var modelData
-
-                        title: modelData.title
+                        required title
+                        required property var details
 
                         Repeater {
-                            model: section.modelData.details
+                            model: section.details
 
                             Kirigami.FormEntry {
                                 id: entry

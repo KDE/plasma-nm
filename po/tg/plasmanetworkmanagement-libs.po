@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:06+0000\n"
+"POT-Creation-Date: 2026-12-01 01:02+0000\n"
 "PO-Revision-Date: 2020-08-27 11:36+0500\n"
 "Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>\n"
 "Language-Team: English <kde-i18n-doc@kde.org>\n"
@@ -333,8 +333,6 @@ msgstr ""
 #. i18n: ectx: property (text), item, widget (KComboBox, metered)
 #: cellular/cellularmodemdetails.cpp:435
 #: editor/settings/ui/connectionwidget.ui:169
-#: editorqml/qml/generalSettings/GeneralSettings.qml:131
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:303
 #, kde-format
 msgid "Yes"
 msgstr ""
@@ -342,9 +340,6 @@ msgstr ""
 #. i18n: ectx: property (text), item, widget (KComboBox, metered)
 #: cellular/cellularmodemdetails.cpp:437
 #: editor/settings/ui/connectionwidget.ui:174
-#: editorqml/qml/generalSettings/GeneralSettings.qml:131
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:166
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:303
 #, kde-format
 msgid "No"
 msgstr ""
@@ -1007,7 +1002,6 @@ msgstr ""
 
 #. i18n: ectx: property (text), item, widget (KComboBox, privacyCombo)
 #: editor/settings/ipv4widget.cpp:440 editor/settings/ui/ipv6.ui:191
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:525
 #, kde-format
 msgid "Default"
 msgstr ""
@@ -1095,8 +1089,6 @@ msgstr ""
 
 #. i18n: ectx: property (text), item, widget (KComboBox, auth)
 #: editor/settings/ui/802-1x.ui:58
-#: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
-#: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
 #, kde-format
 msgid "TLS"
 msgstr ""
@@ -1104,7 +1096,6 @@ msgstr ""
 #. i18n: ectx: property (text), item, widget (KComboBox, auth)
 #. i18n: ectx: property (text), item, widget (KComboBox, securityCombo)
 #: editor/settings/ui/802-1x.ui:63 editor/settings/ui/wifisecurity.ui:70
-#: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WifiSecurityForm.qml:26
 #, kde-format
 msgid "LEAP"
@@ -1112,32 +1103,24 @@ msgstr ""
 
 #. i18n: ectx: property (text), item, widget (KComboBox, auth)
 #: editor/settings/ui/802-1x.ui:68
-#: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
-#: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
 #, kde-format
 msgid "PWD"
 msgstr ""
 
 #. i18n: ectx: property (text), item, widget (KComboBox, auth)
 #: editor/settings/ui/802-1x.ui:73
-#: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
-#: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
 #, kde-format
 msgid "FAST"
 msgstr ""
 
 #. i18n: ectx: property (text), item, widget (KComboBox, auth)
 #: editor/settings/ui/802-1x.ui:78
-#: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
-#: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
 #, kde-format
 msgid "Tunneled TLS (TTLS)"
 msgstr ""
 
 #. i18n: ectx: property (text), item, widget (KComboBox, auth)
 #: editor/settings/ui/802-1x.ui:83
-#: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
-#: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
 #, kde-format
 msgid "Protected EAP (PEAP)"
 msgstr ""
@@ -1157,7 +1140,7 @@ msgstr ""
 #: editorqml/qml/vpn/l2tp/L2tp.qml:59 editorqml/qml/vpn/openvpn/Openvpn.qml:201
 #: editorqml/qml/vpn/sstp/Sstp.qml:43
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:265
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:150
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:149
 #: editorqml/qml/vpn/vpnc/VpncAuth.qml:26
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapFast.qml:173
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapLeap.qml:25
@@ -1197,7 +1180,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: editor/settings/ui/802-1x.ui:121
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:72
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:71
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapTls.qml:23
 #, kde-format
 msgid "Identity:"
@@ -1285,7 +1268,7 @@ msgstr ""
 #. i18n: ectx: property (text), widget (QLabel, privateKeyLabel)
 #: editor/settings/ui/802-1x.ui:247
 #: editor/settings/ui/wireguardinterfacewidget.ui:41
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:121
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:120
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapTls.qml:152
 #, kde-format
 msgid "Private key:"
@@ -1418,14 +1401,12 @@ msgstr ""
 
 #. i18n: ectx: property (text), item, widget (KComboBox, peapVersion)
 #: editor/settings/ui/802-1x.ui:636
-#: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:133
 #, kde-format
 msgid "Version 0"
 msgstr ""
 
 #. i18n: ectx: property (text), item, widget (KComboBox, peapVersion)
 #: editor/settings/ui/802-1x.ui:641
-#: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:133
 #, kde-format
 msgid "Version 1"
 msgstr ""
@@ -1699,7 +1680,6 @@ msgstr ""
 #. i18n: ectx: property (text), widget (QLabel, advancedSectionLabel)
 #: editor/settings/ui/gsm.ui:84 editor/settings/ui/wificonnectionwidget.ui:112
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:208
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:90
 #, kde-format
 msgid "Advanced"
 msgstr ""
@@ -1827,9 +1807,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: editor/settings/ui/ipv4.ui:152 editor/settings/ui/ipv6.ui:49
-#: editorqml/qml/ipv4/IPv4Settings.qml:26
-#: editorqml/qml/ipv6/IPv6Settings.qml:26
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:85
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:84
 #, kde-format
 msgid "Method:"
 msgstr ""
@@ -1861,8 +1839,6 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, labelRouteMetric)
 #: editor/settings/ui/ipv4.ui:234 editor/settings/ui/ipv6.ui:376
-#: editorqml/qml/ipv4/IPv4Settings.qml:129
-#: editorqml/qml/ipv6/IPv6Settings.qml:132
 #, kde-format
 msgid "Route Metric:"
 msgstr ""
@@ -1955,22 +1931,12 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, btnAdd)
 #: editor/settings/ui/ipv4.ui:345 editor/settings/ui/ipv6.ui:107
-#: editorqml/qml/ipv4/IPv4Settings.qml:281
-#: editorqml/qml/ipv4/SearchDomainList.qml:85
-#: editorqml/qml/ipv6/IPv6Settings.qml:293
-#: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:91
-#: editorqml/qml/wifisecurity/DnsList.qml:91
 #, kde-format
 msgid "Add"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, btnRemove)
 #: editor/settings/ui/ipv4.ui:355 editor/settings/ui/ipv6.ui:97
-#: editorqml/qml/ipv4/IPv4Settings.qml:289
-#: editorqml/qml/ipv4/SearchDomainList.qml:99
-#: editorqml/qml/ipv6/IPv6Settings.qml:301
-#: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:105
-#: editorqml/qml/wifisecurity/DnsList.qml:105
 #, kde-format
 msgid "Remove"
 msgstr ""
@@ -2059,7 +2025,7 @@ msgid "Ignored"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, labelPrivacy)
-#: editor/settings/ui/ipv6.ui:338 editorqml/qml/ipv6/IPv6Settings.qml:115
+#: editor/settings/ui/ipv6.ui:338
 #, kde-format
 msgid "Privacy:"
 msgstr ""
@@ -2071,7 +2037,7 @@ msgstr ""
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:57
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:51 editorqml/qml/vpn/ssh/Ssh.qml:136
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:81
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:81
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:80
 #, kde-format
 msgid "Authentication"
 msgstr ""
@@ -2080,7 +2046,6 @@ msgstr ""
 #: editor/settings/ui/ppp.ui:38 editorqml/qml/vpn/l2tp/L2tpPpp.qml:109
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:91
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:120
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:89
 #, kde-format
 msgid "EAP"
 msgstr ""
@@ -2223,7 +2188,6 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, connectionSectionLabel)
 #: editor/settings/ui/wificonnectionwidget.ui:23
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:27
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "A network device is connecting to a network and there is no other "
@@ -2257,21 +2221,18 @@ msgstr ""
 
 #. i18n: ectx: property (text), item, widget (KComboBox, modeComboBox)
 #: editor/settings/ui/wificonnectionwidget.ui:94
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
 #, kde-format
 msgid "Infrastructure"
 msgstr ""
 
 #. i18n: ectx: property (text), item, widget (KComboBox, modeComboBox)
 #: editor/settings/ui/wificonnectionwidget.ui:99
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
 #, kde-format
 msgid "Ad-hoc"
 msgstr ""
 
 #. i18n: ectx: property (text), item, widget (KComboBox, modeComboBox)
 #: editor/settings/ui/wificonnectionwidget.ui:104
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
 #, kde-format
 msgid "Access Point"
 msgstr ""
@@ -2316,14 +2277,12 @@ msgstr ""
 
 #. i18n: ectx: property (text), item, widget (KComboBox, band)
 #: editor/settings/ui/wificonnectionwidget.ui:192
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
 #, kde-format
 msgid "A (5 GHz)"
 msgstr ""
 
 #. i18n: ectx: property (text), item, widget (KComboBox, band)
 #: editor/settings/ui/wificonnectionwidget.ui:197
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
 #, kde-format
 msgid "B/G (2.4 GHz)"
 msgstr ""
@@ -2532,14 +2491,12 @@ msgstr ""
 
 #. i18n: ectx: property (text), item, widget (KComboBox, wepAuth)
 #: editor/settings/ui/wifisecurity.ui:194
-#: editorqml/qml/wifisecurity/authentication/WepKey.qml:44
 #, kde-format
 msgid "Open System"
 msgstr ""
 
 #. i18n: ectx: property (text), item, widget (KComboBox, wepAuth)
 #: editor/settings/ui/wifisecurity.ui:199
-#: editorqml/qml/wifisecurity/authentication/WepKey.qml:44
 #, kde-format
 msgid "Shared Key"
 msgstr ""
@@ -3960,23 +3917,23 @@ msgstr ""
 msgid "Change the visibility of the password"
 msgstr ""
 
-#: editor/widgets/passwordfield.cpp:41 editorqml/qml/PasswordField.qml:125
+#: editor/widgets/passwordfield.cpp:41 editorqml/qml/PasswordField.qml:127
 #, kde-format
 msgid "Store password for this user only (encrypted)"
 msgstr ""
 
-#: editor/widgets/passwordfield.cpp:43 editorqml/qml/PasswordField.qml:125
+#: editor/widgets/passwordfield.cpp:43 editorqml/qml/PasswordField.qml:127
 #, kde-format
 msgid "Store password for all users (not encrypted)"
 msgstr ""
 
 #: editor/widgets/passwordfield.cpp:45 editor/widgets/passwordfield.cpp:91
-#: editorqml/qml/PasswordField.qml:125
+#: editorqml/qml/PasswordField.qml:127
 #, kde-format
 msgid "Ask for this password every time"
 msgstr ""
 
-#: editor/widgets/passwordfield.cpp:106 editorqml/qml/PasswordField.qml:128
+#: editor/widgets/passwordfield.cpp:106 editorqml/qml/PasswordField.qml:130
 #, kde-format
 msgid "This password is not required"
 msgstr ""
@@ -4027,7 +3984,7 @@ msgid "Users allowed to activate the connection"
 msgstr ""
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, RoutesIp4Config)
-#: editor/widgets/ui/ipv4routes.ui:20 editorqml/qml/ipv4/IPv4Routes.qml:18
+#: editor/widgets/ui/ipv4routes.ui:20
 #, kde-format
 msgid "Edit IPv4 Routes"
 msgstr ""
@@ -4079,7 +4036,7 @@ msgid "Ignore automatically obtained routes"
 msgstr ""
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, RoutesIp6Config)
-#: editor/widgets/ui/ipv6routes.ui:20 editorqml/qml/ipv6/IPv6Routes.qml:18
+#: editor/widgets/ui/ipv6routes.ui:20
 #, kde-format
 msgid "Edit IPv6 Routes"
 msgstr ""
@@ -4217,6 +4174,7 @@ msgstr "Амнияти Wi-Fi"
 
 #: editorqml/qml/generalSettings/AdvancedPermissionsDialog.qml:18
 #, kde-format
+msgctxt "@title:window"
 msgid "Allowed Users"
 msgstr ""
 
@@ -4226,8 +4184,21 @@ msgctxt "@item metered mode"
 msgid "Automatic"
 msgstr ""
 
+#: editorqml/qml/generalSettings/GeneralSettings.qml:131
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Yes"
+msgstr ""
+
+#: editorqml/qml/generalSettings/GeneralSettings.qml:131
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "No"
+msgstr ""
+
 #: editorqml/qml/ipv4/IPv4Advance.qml:18
 #, kde-format
+msgctxt "@title:window"
 msgid "Advanced IPv4 Settings"
 msgstr ""
 
@@ -4268,6 +4239,12 @@ msgid ""
 "0 disables the check, -1 lets NetworkManager decide."
 msgstr ""
 
+#: editorqml/qml/ipv4/IPv4Routes.qml:18
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit IPv4 Routes"
+msgstr ""
+
 #: editorqml/qml/ipv4/IPv4Routes.qml:125
 #: editorqml/qml/ipv4/IPv4Settings.qml:254
 #, kde-format
@@ -4301,6 +4278,13 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button Remove a selected row"
 msgid "Remove"
+msgstr ""
+
+#: editorqml/qml/ipv4/IPv4Settings.qml:26
+#: editorqml/qml/ipv6/IPv6Settings.qml:26
+#, kde-format
+msgctxt "@label"
+msgid "Method:"
 msgstr ""
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:29
@@ -4356,6 +4340,13 @@ msgid ""
 "customize the DHCP lease and options."
 msgstr ""
 
+#: editorqml/qml/ipv4/IPv4Settings.qml:129
+#: editorqml/qml/ipv6/IPv6Settings.qml:132
+#, kde-format
+msgctxt "@label"
+msgid "Route Metric:"
+msgstr ""
+
 #: editorqml/qml/ipv4/IPv4Settings.qml:155
 #: editorqml/qml/ipv6/IPv6Settings.qml:158
 #, kde-format
@@ -4372,8 +4363,29 @@ msgstr ""
 #, fuzzy, kde-format
 #| msgctxt "Header text for IPv4 address"
 #| msgid "Address"
+msgctxt "@title:group"
 msgid "Addresses"
 msgstr "Нишонӣ"
+
+#: editorqml/qml/ipv4/IPv4Settings.qml:281
+#: editorqml/qml/ipv4/SearchDomainList.qml:85
+#: editorqml/qml/ipv6/IPv6Settings.qml:293
+#: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:91
+#: editorqml/qml/wifisecurity/DnsList.qml:91
+#, kde-format
+msgctxt "@action:button Add an entry"
+msgid "Add"
+msgstr ""
+
+#: editorqml/qml/ipv4/IPv4Settings.qml:289
+#: editorqml/qml/ipv4/SearchDomainList.qml:99
+#: editorqml/qml/ipv6/IPv6Settings.qml:301
+#: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:105
+#: editorqml/qml/wifisecurity/DnsList.qml:105
+#, kde-format
+msgctxt "@action:button Remove an entry"
+msgid "Remove"
+msgstr ""
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:310
 #, kde-format
@@ -4408,6 +4420,7 @@ msgstr ""
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:113
 #: editorqml/qml/wifisecurity/DnsList.qml:113
 #, kde-format
+msgctxt "@action:button Move an entry up"
 msgid "Move Up"
 msgstr ""
 
@@ -4415,7 +4428,14 @@ msgstr ""
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:126
 #: editorqml/qml/wifisecurity/DnsList.qml:126
 #, kde-format
+msgctxt "@action:button Move an entry down"
 msgid "Move Down"
+msgstr ""
+
+#: editorqml/qml/ipv6/IPv6Routes.qml:18
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit IPv6 Routes"
 msgstr ""
 
 #: editorqml/qml/ipv6/IPv6Routes.qml:129
@@ -4459,6 +4479,12 @@ msgstr ""
 #, kde-format
 msgctxt "@item:inlistbox like in this setting is Ignored"
 msgid "Ignored"
+msgstr ""
+
+#: editorqml/qml/ipv6/IPv6Settings.qml:115
+#, kde-format
+msgctxt "@label"
+msgid "Privacy:"
 msgstr ""
 
 #: editorqml/qml/ipv6/IPv6Settings.qml:120
@@ -4506,12 +4532,12 @@ msgid ""
 "if IPv6 configuration fails but IPv4 configuration succeeds"
 msgstr ""
 
-#: editorqml/qml/PasswordField.qml:106
+#: editorqml/qml/PasswordField.qml:107
 #, kde-format
 msgid "Always asked"
 msgstr ""
 
-#: editorqml/qml/PasswordField.qml:108
+#: editorqml/qml/PasswordField.qml:109
 #, kde-format
 msgid "Not required"
 msgstr ""
@@ -4560,7 +4586,7 @@ msgstr ""
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:31
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:35 editorqml/qml/vpn/pptp/Pptp.qml:24
 #: editorqml/qml/vpn/ssh/Ssh.qml:34 editorqml/qml/vpn/sstp/Sstp.qml:30
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:46
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:45
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:25
 #, fuzzy, kde-format
 #| msgctxt "Header text for IPv4 gateway"
@@ -4691,12 +4717,10 @@ msgstr ""
 
 #: editorqml/qml/vpn/iodine/Iodine.qml:74
 #: editorqml/qml/vpn/iodine/Iodine.qml:75
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:166
 #: editorqml/qml/vpn/wireguard/Wireguard.qml:80
 #: editorqml/qml/vpn/wireguard/Wireguard.qml:81
 #: editorqml/qml/vpn/wireguard/Wireguard.qml:107
 #: editorqml/qml/vpn/wireguard/Wireguard.qml:108
-#: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:133
 #, kde-format
 msgid "Automatic"
 msgstr ""
@@ -4736,14 +4760,18 @@ msgstr "Фаъол шуд"
 #: editorqml/qml/vpn/l2tp/L2tp.qml:49 editorqml/qml/vpn/openvpn/Openvpn.qml:54
 #: editorqml/qml/vpn/ssh/Ssh.qml:143
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "Password"
 msgstr ""
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:49 editorqml/qml/vpn/l2tp/L2tpIpsec.qml:86
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:54
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "The VPN connection is active"
+#| msgid "Activated"
+msgctxt "@item:inlistbox"
 msgid "Certificates (TLS)"
-msgstr ""
+msgstr "Фаъол шуд"
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:92 editorqml/qml/vpn/pptp/Pptp.qml:66
 #: editorqml/qml/vpn/sstp/Sstp.qml:51
@@ -4816,7 +4844,7 @@ msgid "L2TP VPN"
 msgstr ""
 
 #: editorqml/qml/vpn/l2tp/L2tpAuth.qml:25
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:165
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:164
 #: editorqml/qml/vpn/vpnc/VpncAuth.qml:50
 #, kde-format
 msgid "User Password:"
@@ -4857,6 +4885,7 @@ msgstr ""
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:86
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "Pre-shared Key (PSK)"
 msgstr ""
 
@@ -4940,7 +4969,7 @@ msgid ""
 msgstr ""
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:291
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:206
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:205
 #, kde-format
 msgid "Enforce UDP encapsulation"
 msgstr ""
@@ -4953,7 +4982,7 @@ msgid ""
 msgstr ""
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:304
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:215
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:214
 #, kde-format
 msgid "Use IP compression"
 msgstr ""
@@ -5044,6 +5073,7 @@ msgstr ""
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:121
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:148
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "128 bit"
 msgstr ""
 
@@ -5051,6 +5081,7 @@ msgstr ""
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:121
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:148
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "40 bit"
 msgstr ""
 
@@ -5230,37 +5261,44 @@ msgstr ""
 #, fuzzy, kde-format
 #| msgctxt "There is no active network connection"
 #| msgid "Disconnected"
+msgctxt "@item:inlistbox"
 msgid "Cisco AnyConnect"
 msgstr "Пайваст ҷудо шуд"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "Juniper Network Connect"
 msgstr ""
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "PAN Global Protect"
 msgstr ""
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
 #, fuzzy, kde-format
 #| msgid "Connection name:"
+msgctxt "@item:inlistbox"
 msgid "Pulse Connect Secure"
 msgstr "Номи пайваст:"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "F5 BIG-IP SSL VPN"
 msgstr ""
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "Fortinet SSL VPN"
 msgstr ""
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "Array SSL VPN"
 msgstr ""
 
@@ -5316,31 +5354,37 @@ msgstr ""
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "GNU/Linux"
 msgstr ""
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "GNU/Linux 64-bit"
 msgstr ""
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "Windows"
 msgstr ""
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "Mac OS X"
 msgstr ""
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "Android"
 msgstr ""
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "Apple iOS"
 msgstr ""
 
@@ -5410,26 +5454,31 @@ msgstr ""
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "RSA SecurID — read from ~/.stokenrc"
 msgstr ""
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "RSA SecurID — manually entered"
 msgstr ""
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "TOTP — manually entered"
 msgstr ""
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "HOTP — manually entered"
 msgstr ""
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "Yubikey"
 msgstr ""
 
@@ -5465,11 +5514,13 @@ msgstr ""
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:54
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "Static Key"
 msgstr ""
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:54
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "Password with Certificates (TLS)"
 msgstr ""
 
@@ -5517,24 +5568,13 @@ msgid ""
 msgstr ""
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:166
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:330
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:331
+#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:303
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:525
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:617
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:650
-#: editorqml/qml/wifisecurity/WifiSecurityForm.qml:24
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "None"
-msgstr ""
-
-#: editorqml/qml/vpn/openvpn/Openvpn.qml:166
-#, kde-format
-msgid "0"
-msgstr ""
-
-#: editorqml/qml/vpn/openvpn/Openvpn.qml:166
-#, kde-format
-msgid "1"
 msgstr ""
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:173 editorqml/qml/vpn/ssh/Ssh.qml:59
@@ -5603,28 +5643,6 @@ msgstr ""
 msgid "Compression:"
 msgstr ""
 
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:166
-#, kde-format
-msgid "LZO"
-msgstr ""
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:166
-#, kde-format
-msgid "LZ4"
-msgstr ""
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:166
-#, kde-format
-msgid "LZ4 v2"
-msgstr ""
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:166
-#, fuzzy, kde-format
-#| msgctxt "Networking is inactive and all devices are disabled"
-#| msgid "Inactive"
-msgid "Adaptive"
-msgstr "Ғайрифаъол"
-
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:175
 #, kde-format
 msgid "Use asymetric compression"
@@ -5639,16 +5657,6 @@ msgstr "Павасти \"%1\"-и нав"
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:195
 #, kde-format
 msgid "Set virtual device type:"
-msgstr ""
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:204
-#, kde-format
-msgid "TUN"
-msgstr ""
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:204
-#, kde-format
-msgid "TAP"
 msgstr ""
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:216
@@ -5677,11 +5685,6 @@ msgstr ""
 msgid "Specify Path MTU discovery:"
 msgstr ""
 
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:303
-#, kde-format
-msgid "Maybe"
-msgstr ""
-
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:311
 #, kde-format
 msgid "Randomize remote hosts"
@@ -5700,6 +5703,13 @@ msgstr ""
 #| msgid "Connecting"
 msgid "Connect timeout:"
 msgstr "Дар ҳоли пайвастшавӣ"
+
+#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:330
+#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:331
+#: editorqml/qml/wifisecurity/WifiSecurityForm.qml:24
+#, kde-format
+msgid "None"
+msgstr ""
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:330
 #, kde-format
@@ -5729,16 +5739,6 @@ msgstr ""
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:389
 #, kde-format
 msgid "Specify exit or restart ping:"
-msgstr ""
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:398
-#, kde-format
-msgid "ping-exit"
-msgstr ""
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:398
-#, kde-format
-msgid "ping-restart"
 msgstr ""
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:416
@@ -5785,42 +5785,8 @@ msgstr "Фаъол шуд"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:525
 #, kde-format
-msgid "MD-4"
-msgstr ""
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:525
-#, kde-format
-msgid "MD-5"
-msgstr ""
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:525
-#, kde-format
-msgid "SHA-1"
-msgstr ""
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:525
-#, kde-format
-msgid "SHA-224"
-msgstr ""
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:525
-#, kde-format
-msgid "SHA-256"
-msgstr ""
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:525
-#, kde-format
-msgid "SHA-384"
-msgstr ""
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:525
-#, kde-format
-msgid "SHA-512"
-msgstr ""
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:525
-#, kde-format
-msgid "RIPEMD-160"
+msgctxt "@item:inlistbox"
+msgid "Default"
 msgstr ""
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:544
@@ -5875,19 +5841,6 @@ msgstr ""
 msgid "Remote peer certificate TLS type:"
 msgstr ""
 
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:588
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:607
-#, fuzzy, kde-format
-#| msgid "DNS Servers:"
-msgid "Server"
-msgstr "Серверҳои DNS:"
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:588
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:607
-#, kde-format
-msgid "Client"
-msgstr ""
-
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:595
 #, kde-format
 msgid "Verify peer (server) certificate nsCertType designation"
@@ -5898,34 +5851,22 @@ msgstr ""
 msgid "Remote peer certificate nsCert designation:"
 msgstr ""
 
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:617
-#, kde-format
-msgid "TLS-Auth"
-msgstr ""
+#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:607
+#, fuzzy, kde-format
+#| msgid "DNS Servers:"
+msgctxt "@item:inlistbox"
+msgid "Server"
+msgstr "Серверҳои DNS:"
 
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:617
+#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:607
 #, kde-format
-msgid "TLS-Crypt"
-msgstr ""
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:617
-#, kde-format
-msgid "TLS-Crypt v2"
+msgctxt "@item:inlistbox"
+msgid "Client"
 msgstr ""
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:624
 #, kde-format
 msgid "Key File:"
-msgstr ""
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:650
-#, kde-format
-msgid "Server (0)"
-msgstr ""
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:650
-#, kde-format
-msgid "Client (1)"
 msgstr ""
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:657
@@ -5967,17 +5908,8 @@ msgstr ""
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:758
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "Not Required"
-msgstr ""
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:758
-#, kde-format
-msgid "HTTP"
-msgstr ""
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:758
-#, kde-format
-msgid "SOCKS"
 msgstr ""
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:767
@@ -6094,6 +6026,7 @@ msgstr ""
 
 #: editorqml/qml/vpn/ssh/Ssh.qml:143
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "SSH Agent"
 msgstr ""
 
@@ -6101,6 +6034,7 @@ msgstr ""
 #, fuzzy, kde-format
 #| msgctxt "The VPN connection is active"
 #| msgid "Activated"
+msgctxt "@item:inlistbox"
 msgid "Key authentication"
 msgstr "Фаъол шуд"
 
@@ -6191,99 +6125,115 @@ msgstr ""
 msgid "SSTP VPN"
 msgstr ""
 
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:42
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:41
 #, fuzzy, kde-format
 #| msgctxt "Header text for IPv4 gateway"
 #| msgid "Gateway"
 msgid "Gateway"
 msgstr "Нишонии шабакаи дарича"
 
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:54
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:101
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:53
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:100
 #, fuzzy, kde-format
 #| msgctxt "The VPN connection is active"
 #| msgid "Activated"
 msgid "Certificate:"
 msgstr "Фаъол шуд"
 
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:89
-#, kde-format
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:88
+#, fuzzy, kde-format
+#| msgctxt "The VPN connection is active"
+#| msgid "Activated"
+msgctxt "@item:inlistbox"
 msgid "Certificate/private key"
-msgstr ""
+msgstr "Фаъол шуд"
 
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:89
-#, kde-format
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:88
+#, fuzzy, kde-format
+#| msgctxt "The VPN connection is active"
+#| msgid "Activated"
+msgctxt "@item:inlistbox"
 msgid "Certificate/ssh-agent"
-msgstr ""
+msgstr "Фаъол шуд"
 
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:89
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:88
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "Smartcard"
 msgstr ""
 
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:89
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:88
 #, kde-format
+msgctxt "@item:inlistbox"
+msgid "EAP"
+msgstr ""
+
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:88
+#, kde-format
+msgctxt "@item:inlistbox"
 msgid "EAP-TTLS"
 msgstr ""
 
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:89
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:88
 #, kde-format
+msgctxt "@item:inlistbox"
 msgid "Pre-shared key"
 msgstr ""
 
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:91
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:90
 #, fuzzy, kde-format
 #| msgctxt "global connection state"
 #| msgid "Unknown"
+msgctxt "@item:inlistbox"
 msgid "Unknown (%1)"
 msgstr "Номаълум"
 
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:145
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:144
 #, kde-format
 msgid "The PIN is asked for when the connection is activated."
 msgstr ""
 
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:165
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:164
 #, kde-format
 msgid "Pre-shared key:"
 msgstr ""
 
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:183
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:182
 #, kde-format
 msgid "The pre-shared key must be at least 20 characters long."
 msgstr ""
 
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:191
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:190
 #, kde-format
 msgid "Options"
 msgstr ""
 
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:197
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:196
 #, kde-format
 msgid "Request an inner IP address"
 msgstr ""
 
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:224
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:223
 #, kde-format
 msgid "Enable Custom Cipher Proposals"
 msgstr ""
 
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:231
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:230
 #, kde-format
 msgid "IKE:"
 msgstr ""
 
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:236
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:235
 #, kde-format
 msgid "A list of proposals for IKE separated by \";\""
 msgstr ""
 
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:245
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:244
 #, kde-format
 msgid "ESP:"
 msgstr ""
 
-#: editorqml/qml/vpn/strongswan/Strongswan.qml:250
+#: editorqml/qml/vpn/strongswan/Strongswan.qml:249
 #, kde-format
 msgid "A list of proposals for ESP separated by \";\""
 msgstr ""
@@ -6643,21 +6593,50 @@ msgctxt "@title:tab numbered WireGuard peer"
 msgid "Peer %1"
 msgstr ""
 
-#: editorqml/qml/vpn/wireguard/WireguardPeers.qml:75
-#, kde-format
-msgid "This interface has no peers, so it cannot connect to anything yet."
-msgstr ""
-
-#: editorqml/qml/vpn/wireguard/WireguardPeers.qml:175
+#: editorqml/qml/vpn/wireguard/WireguardPeers.qml:172
 #, kde-format
 msgctxt "@action:button"
 msgid "Add new Peer"
 msgstr ""
 
-#: editorqml/qml/vpn/wireguard/WireguardPeers.qml:185
+#: editorqml/qml/vpn/wireguard/WireguardPeers.qml:182
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove this Peer"
+msgstr ""
+
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:27
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "A network device is connecting to a network and there is no other "
+#| "available network connection"
+#| msgid "Connecting"
+msgctxt "@title:group"
+msgid "Connection"
+msgstr "Дар ҳоли пайвастшавӣ"
+
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Infrastructure"
+msgstr ""
+
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Ad-hoc"
+msgstr ""
+
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Access Point"
+msgstr ""
+
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:90
+#, kde-format
+msgctxt "@title:group"
+msgid "Advanced"
 msgstr ""
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:115
@@ -6680,6 +6659,18 @@ msgstr ""
 #, kde-format
 msgctxt "@item wireless band"
 msgid "Automatic"
+msgstr ""
+
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "A (5 GHz)"
+msgstr ""
+
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "B/G (2.4 GHz)"
 msgstr ""
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:229
@@ -6750,6 +6741,24 @@ msgstr ""
 msgid "*.der *.pem *.crt *.cer"
 msgstr ""
 
+#: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:133
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Automatic"
+msgstr ""
+
+#: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:133
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Version 0"
+msgstr ""
+
+#: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:133
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Version 1"
+msgstr ""
+
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:175
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapTls.qml:170
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapTls.qml:176
@@ -6768,6 +6777,47 @@ msgstr ""
 msgid "Keys (*.der *.pem *.p12 *.key)"
 msgstr ""
 
+#: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
+#: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "TLS"
+msgstr ""
+
+#: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
+#: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "PWD"
+msgstr ""
+
+#: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
+#: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "FAST"
+msgstr ""
+
+#: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
+#: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Tunneled TLS (TTLS)"
+msgstr ""
+
+#: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
+#: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Protected EAP (PEAP)"
+msgstr ""
+
+#: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "LEAP"
+msgstr ""
+
 #: editorqml/qml/wifisecurity/authentication/Owe.qml:30
 #, kde-format
 msgid ""
@@ -6780,9 +6830,22 @@ msgstr ""
 msgid "Key index:"
 msgstr ""
 
+#: editorqml/qml/wifisecurity/authentication/WepKey.qml:44
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Open System"
+msgstr ""
+
+#: editorqml/qml/wifisecurity/authentication/WepKey.qml:44
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Shared Key"
+msgstr ""
+
 #: editorqml/qml/wifisecurity/DnsList.qml:15
 #, fuzzy, kde-format
 #| msgid "DNS Servers:"
+msgctxt "@title:window"
 msgid "DNS Servers"
 msgstr "Серверҳои DNS:"
 
@@ -7488,6 +7551,12 @@ msgstr ""
 #, kde-format
 msgid "Download"
 msgstr ""
+
+#, fuzzy
+#~| msgctxt "Networking is inactive and all devices are disabled"
+#~| msgid "Inactive"
+#~ msgid "Adaptive"
+#~ msgstr "Ғайрифаъол"
 
 #, fuzzy
 #~| msgctxt "infiniband transport mode"

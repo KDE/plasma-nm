@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-11 00:47+0000\n"
+"POT-Creation-Date: 2026-12-01 01:02+0000\n"
 "PO-Revision-Date: 2024-12-15 17:37+0530\n"
 "Last-Translator: Kali <EMAIL@ADDRESS>\n"
 "Language-Team: Hindi <fedora-trans-hi@redhat.com>\n"
@@ -17,7 +17,421 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n!=1);\n"
 
-#: bluetoothmonitor.cpp:67
+#: ../kdedqml/mobilewizard.cpp:37
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "My country is not listed"
+msgstr ""
+
+#: ../kdedqml/mobilewizard.cpp:65
+#, fuzzy, kde-format
+#| msgid "No Network Connection"
+msgctxt "Mobile Connection Wizard"
+msgid "New Mobile Broadband Connection"
+msgstr "कोई नेटवर्क कनेक्शन नहीं है"
+
+#: ../kdedqml/mobilewizard.cpp:70
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "My plan is not listed…"
+msgstr ""
+
+#: ../kdedqml/mobilewizard.cpp:246
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Installed GSM device"
+msgstr ""
+
+#: ../kdedqml/mobilewizard.cpp:251
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Installed CDMA device"
+msgstr ""
+
+#: ../kdedqml/mobilewizard.cpp:332
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Any GSM device"
+msgstr ""
+
+#: ../kdedqml/mobilewizard.cpp:333
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Any CDMA device"
+msgstr ""
+
+#: ../kdedqml/mobilewizard.cpp:578
+#, fuzzy, kde-format
+#| msgid "Unknown Error"
+msgctxt "Mobile Connection Wizard"
+msgid "Unknown Provider"
+msgstr "अज्ञात त्रुटि"
+
+#: ../kdedqml/mobilewizard.cpp:586
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Default"
+msgstr ""
+
+#: ../kdedqml/mobilewizard.cpp:646
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "APN: %1"
+msgstr ""
+
+#: ../kdedqml/passwordprompt.cpp:54
+#, fuzzy, kde-format
+#| msgctxt "@info:status 'secrets' means the authentication needed for a VPN"
+#| msgid "No secrets were requested"
+msgctxt "@info:status"
+msgid "No secrets were requested"
+msgstr "किसी रहस्य का अनुरोध नहीं किया गया"
+
+#: ../kdedqml/passwordprompt.cpp:62 passworddialog.cpp:90
+#, kde-format
+msgctxt "@info:status 'secrets' means the authentication needed for a VPN"
+msgid "No secrets were requested"
+msgstr "किसी रहस्य का अनुरोध नहीं किया गया"
+
+#: ../kdedqml/passwordprompt.cpp:74 passworddialog.cpp:99
+#, fuzzy, kde-format
+#| msgid ""
+#| "Incorrect password for the wireless network \"%1\". Please try again."
+msgid "Incorrect password for the Wi-Fi network \"%1\". Please try again."
+msgstr "वायरलेस नेटवर्क \"%1\" के लिए गलत पासवर्ड। कृपया पुनः प्रयास करें।"
+
+#: ../kdedqml/passwordprompt.cpp:75 passworddialog.cpp:101
+#, fuzzy, kde-format
+#| msgid "Enter the password for the wireless network \"%1\":"
+msgid "Enter the password for the Wi-Fi network \"%1\":"
+msgstr "वायरलेस नेटवर्क \"%1\" के लिए पासवर्ड दर्ज करें:"
+
+#: ../kdedqml/passwordprompt.cpp:77 passworddialog.cpp:105
+#, kde-format
+msgid "Incorrect password for the connection \"%1\". Please try again."
+msgstr "कनेक्शन \"%1\" के लिए पासवर्ड ग़लत है। कृपया पुनः प्रयास करें।"
+
+#: ../kdedqml/passwordprompt.cpp:78 passworddialog.cpp:107
+#, kde-format
+msgid "Enter the password for the connection \"%1\":"
+msgstr "कनेक्शन \"%1\" के लिए पासवर्ड दर्ज करें:"
+
+#: ../kdedqml/passwordprompt.cpp:83 passworddialog.cpp:114
+#, fuzzy, kde-format
+#| msgid "Password:"
+msgctxt "@title:dialog The placeholder is the type of connection, e.g. 'Wi-Fi'"
+msgid "%1 Password"
+msgstr "पासवर्ड:"
+
+#: ../kdedqml/passwordprompt.cpp:94 passworddialog.cpp:121
+#, kde-format
+msgctxt "@info:status"
+msgid "VPN settings are missing"
+msgstr "VPN सेटिंग्स गायब हैं"
+
+#: ../kdedqml/passwordprompt.cpp:103
+#, kde-format
+msgid "Cannot ask for the secrets of a %1 connection."
+msgstr ""
+
+#: ../kdedqml/passwordprompt.cpp:107 passworddialog.cpp:135
+#, kde-format
+msgid "Provide the secrets for the VPN connection \"%1\":"
+msgstr "VPN कनेक्शन \"%1\" के लिए गुप्त जानकारी प्रदान करें:"
+
+#: ../kdedqml/passwordprompt.cpp:108 passworddialog.cpp:136
+#, kde-format
+msgid "VPN secrets (%1) dialog"
+msgstr "VPN गुप्त जानकारी (%1) संवाद"
+
+#: ../kdedqml/qml/MobileWizard.qml:53
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Set up a Mobile Broadband Connection"
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:53
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Choose your Provider's Country"
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:53
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Choose your Provider"
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:53
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Choose your Billing Plan"
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:53
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Confirm Mobile Broadband Settings"
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:72
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid ""
+"This assistant helps you easily set up a mobile broadband connection to a "
+"cellular (3G) network."
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:80
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "You will need the following information:"
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:84
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Your broadband provider's name"
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:84
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Your broadband billing plan name"
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:84
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "(in some cases) Your broadband billing plan APN (Access Point Name)"
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:113
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Create a connection for this mobile broadband device:"
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:137
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Country List:"
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:176
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Select your provider from a list:"
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:216
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "I cannot find my provider and I wish to enter it manually:"
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:245
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Select your plan:"
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:260
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Selected plan APN (Access Point Name):"
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:289
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid ""
+"Warning: Selecting an incorrect plan may result in billing issues for your "
+"broadband account or may prevent connectivity.\n"
+"\n"
+"If you are unsure of your plan please ask your provider for your plan's APN."
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:306
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid ""
+"Your mobile broadband connection is configured with the following settings:"
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:313
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Your Provider:"
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:329
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Your Plan:"
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:363
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:373
+#, kde-format
+msgctxt "@action:button Go to the previous wizard page"
+msgid "Back"
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:380
+#, kde-format
+msgctxt "@action:button"
+msgid "Finish"
+msgstr ""
+
+#: ../kdedqml/qml/MobileWizard.qml:380
+#, kde-format
+msgctxt "@action:button Go to the next wizard page"
+msgid "Next"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, labelPass)
+#: ../kdedqml/qml/PasswordPrompt.qml:90 passworddialog.ui:92
+#, kde-format
+msgid "Password:"
+msgstr "पासवर्ड:"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:42 pindialog.cpp:99
+#, kde-format
+msgid "SIM PIN"
+msgstr "सिम पिन"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:44 pindialog.cpp:101
+#, kde-format
+msgid "SIM PIN2"
+msgstr "सिम पिन2"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:46 pindialog.cpp:103
+#, kde-format
+msgid "Service provider PIN"
+msgstr "सेवा प्रदाता पिन"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:48 pindialog.cpp:105
+#, kde-format
+msgid "Network PIN"
+msgstr "नेटवर्क पिन"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:50 ../kdedqml/SimUnlockPrompt.cpp:74
+#: pindialog.cpp:107
+#, kde-format
+msgid "PIN"
+msgstr "नत्थी करना"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:52 pindialog.cpp:109
+#, kde-format
+msgid "Corporate PIN"
+msgstr "कॉर्पोरेट पिन"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:54 pindialog.cpp:111
+#, kde-format
+msgid "PH-FSIM PIN"
+msgstr "पीएच-एफएसआईएम पिन"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:56 pindialog.cpp:113
+#, kde-format
+msgid "Network Subset PIN"
+msgstr "नेटवर्क सबसेट पिन"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:59 pindialog.cpp:68
+#, kde-format
+msgid "SIM PUK"
+msgstr "सिम नॉक"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:61 pindialog.cpp:70
+#, kde-format
+msgid "SIM PUK2"
+msgstr "सिम PUK2"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:63 pindialog.cpp:72
+#, kde-format
+msgid "Service provider PUK"
+msgstr "सेवा प्रदाता PUK"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:65 pindialog.cpp:74
+#, kde-format
+msgid "Network PUK"
+msgstr "नेटवर्क पीयूके"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:67 pindialog.cpp:76
+#, kde-format
+msgid "Corporate PUK"
+msgstr "कॉर्पोरेट पीयूके"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:69 pindialog.cpp:78
+#, kde-format
+msgid "PH-FSIM PUK"
+msgstr "पीएच-एफएसआईएम पीयूके"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:71 pindialog.cpp:80
+#, kde-format
+msgid "Network Subset PUK"
+msgstr "नेटवर्क सबसेट PUK"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:131 pindialog.cpp:84 pindialog.cpp:116
+#, kde-format
+msgid "%1 Unlock Required"
+msgstr "%1 अनलॉक आवश्यक"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:136 pindialog.cpp:85 pindialog.cpp:117
+#, kde-format
+msgid ""
+"The mobile broadband device '%1' requires a %2 code before it can be used."
+msgstr "मोबाइल ब्रॉडबैंड डिवाइस '%1' को उपयोग करने से पहले %2 कोड की आवश्यकता होती है।"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:141 ../kdedqml/SimUnlockPrompt.cpp:146
+#: pindialog.cpp:86 pindialog.cpp:118
+#, kde-format
+msgid "%1 code:"
+msgstr "%1 कोड:"
+
+#. i18n: ectx: property (text), widget (QLabel, pinLabel)
+#: ../kdedqml/SimUnlockPrompt.cpp:146 pindialog.cpp:87 pinwidget.ui:153
+#, kde-format
+msgid "New PIN code:"
+msgstr "नया पिन कोड:"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:151 pindialog.cpp:88
+#, kde-format
+msgid "Re-enter new PIN code:"
+msgstr "नया पिन कोड पुनः दर्ज करें:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkShowPass)
+#: ../kdedqml/SimUnlockPrompt.cpp:156 pindialog.cpp:89 pinwidget.ui:193
+#, kde-format
+msgid "Show PIN/PUK code"
+msgstr "पिन/पीयूके कोड दिखाएं"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:156 pindialog.cpp:119
+#, kde-format
+msgid "Show PIN code"
+msgstr "पिन कोड दिखाएं"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:229 pindialog.cpp:208
+#, kde-format
+msgid "The two PIN codes do not match"
+msgstr "दोनों पिन कोड मेल नहीं खाते"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:234 pindialog.cpp:213
+#, kde-format
+msgid "PUK code too short. It should be 8 digits."
+msgstr "PUK कोड बहुत छोटा है। यह 8 अंकों का होना चाहिए।"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:240 pindialog.cpp:203
+#, kde-format
+msgid "PIN code too short. It should be at least 4 digits."
+msgstr "पिन कोड बहुत छोटा है। यह कम से कम 4 अंकों का होना चाहिए।"
+
+#: bluetoothmonitor.cpp:77
 #, kde-format
 msgid "Only 'dun' and 'nap' services are supported."
 msgstr "केवल 'डन' और 'नैप' सेवाएं ही समर्थित हैं।"
@@ -50,17 +464,21 @@ msgid ""
 msgstr ""
 "ऐसा प्रतीत होता है कि यह डिवाइस नेटवर्क से कनेक्ट है, लेकिन इंटरनेट तक पहुंचने में असमर्थ है।"
 
-#: modemmonitor.cpp:182
-#, kde-format
-msgctxt "Text in GSM PIN/PUK unlock error dialog"
-msgid "Error unlocking modem: %1"
-msgstr "मॉडेम अनलॉक करते समय त्रुटि: %1"
-
-#: modemmonitor.cpp:183
-#, kde-format
-msgctxt "Title for GSM PIN/PUK unlock error dialog"
+#: modemmonitor.cpp:224
+#, fuzzy, kde-format
+#| msgctxt "Title for GSM PIN/PUK unlock error dialog"
+#| msgid "PIN/PUK unlock error"
+msgctxt "@title Notification for a SIM that could not be unlocked"
 msgid "PIN/PUK unlock error"
 msgstr "पिन/पीयूके अनलॉक त्रुटि"
+
+#: modemmonitor.cpp:225
+#, fuzzy, kde-format
+#| msgctxt "Text in GSM PIN/PUK unlock error dialog"
+#| msgid "Error unlocking modem: %1"
+msgctxt "@info"
+msgid "Error unlocking modem: %1"
+msgstr "मॉडेम अनलॉक करते समय त्रुटि: %1"
 
 #: notification.cpp:98
 #, kde-format
@@ -547,58 +965,6 @@ msgstr "अब आप किसी नेटवर्क से कनेक्�
 msgid "Authenticate %1"
 msgstr "%1 प्रमाणित करें"
 
-#: passworddialog.cpp:90
-#, kde-format
-msgctxt "@info:status 'secrets' means the authentication needed for a VPN"
-msgid "No secrets were requested"
-msgstr "किसी रहस्य का अनुरोध नहीं किया गया"
-
-#: passworddialog.cpp:99
-#, fuzzy, kde-format
-#| msgid ""
-#| "Incorrect password for the wireless network \"%1\". Please try again."
-msgid "Incorrect password for the Wi-Fi network \"%1\". Please try again."
-msgstr "वायरलेस नेटवर्क \"%1\" के लिए गलत पासवर्ड। कृपया पुनः प्रयास करें।"
-
-#: passworddialog.cpp:101
-#, fuzzy, kde-format
-#| msgid "Enter the password for the wireless network \"%1\":"
-msgid "Enter the password for the Wi-Fi network \"%1\":"
-msgstr "वायरलेस नेटवर्क \"%1\" के लिए पासवर्ड दर्ज करें:"
-
-#: passworddialog.cpp:105
-#, kde-format
-msgid "Incorrect password for the connection \"%1\". Please try again."
-msgstr "कनेक्शन \"%1\" के लिए पासवर्ड ग़लत है। कृपया पुनः प्रयास करें।"
-
-#: passworddialog.cpp:107
-#, kde-format
-msgid "Enter the password for the connection \"%1\":"
-msgstr "कनेक्शन \"%1\" के लिए पासवर्ड दर्ज करें:"
-
-#: passworddialog.cpp:114
-#, fuzzy, kde-format
-#| msgid "Password:"
-msgctxt "@title:dialog The placeholder is the type of connection, e.g. 'Wi-Fi'"
-msgid "%1 Password"
-msgstr "पासवर्ड:"
-
-#: passworddialog.cpp:121
-#, kde-format
-msgctxt "@info:status"
-msgid "VPN settings are missing"
-msgstr "VPN सेटिंग्स गायब हैं"
-
-#: passworddialog.cpp:135
-#, kde-format
-msgid "Provide the secrets for the VPN connection \"%1\":"
-msgstr "VPN कनेक्शन \"%1\" के लिए गुप्त जानकारी प्रदान करें:"
-
-#: passworddialog.cpp:136
-#, kde-format
-msgid "VPN secrets (%1) dialog"
-msgstr "VPN गुप्त जानकारी (%1) संवाद"
-
 #. i18n: ectx: property (windowTitle), widget (QWidget, PasswordDialog)
 #: passworddialog.ui:26
 #, fuzzy, kde-format
@@ -609,144 +975,10 @@ msgstr "VPN गुप्त जानकारी (%1) संवाद"
 msgid "Connection Password"
 msgstr "कनेक्शन हटा दिया गया"
 
-#. i18n: ectx: property (text), widget (QLabel, labelPass)
-#: passworddialog.ui:92
-#, kde-format
-msgid "Password:"
-msgstr "पासवर्ड:"
-
-#: pindialog.cpp:68
-#, kde-format
-msgid "SIM PUK"
-msgstr "सिम नॉक"
-
-#: pindialog.cpp:70
-#, kde-format
-msgid "SIM PUK2"
-msgstr "सिम PUK2"
-
-#: pindialog.cpp:72
-#, kde-format
-msgid "Service provider PUK"
-msgstr "सेवा प्रदाता PUK"
-
-#: pindialog.cpp:74
-#, kde-format
-msgid "Network PUK"
-msgstr "नेटवर्क पीयूके"
-
-#: pindialog.cpp:76
-#, kde-format
-msgid "Corporate PUK"
-msgstr "कॉर्पोरेट पीयूके"
-
-#: pindialog.cpp:78
-#, kde-format
-msgid "PH-FSIM PUK"
-msgstr "पीएच-एफएसआईएम पीयूके"
-
-#: pindialog.cpp:80
-#, kde-format
-msgid "Network Subset PUK"
-msgstr "नेटवर्क सबसेट PUK"
-
 #: pindialog.cpp:83 pindialog.cpp:115
 #, kde-format
 msgid "%1 unlock required"
 msgstr "%1 अनलॉक आवश्यक"
-
-#: pindialog.cpp:84 pindialog.cpp:116
-#, kde-format
-msgid "%1 Unlock Required"
-msgstr "%1 अनलॉक आवश्यक"
-
-#: pindialog.cpp:85 pindialog.cpp:117
-#, kde-format
-msgid ""
-"The mobile broadband device '%1' requires a %2 code before it can be used."
-msgstr "मोबाइल ब्रॉडबैंड डिवाइस '%1' को उपयोग करने से पहले %2 कोड की आवश्यकता होती है।"
-
-#: pindialog.cpp:86 pindialog.cpp:118
-#, kde-format
-msgid "%1 code:"
-msgstr "%1 कोड:"
-
-#. i18n: ectx: property (text), widget (QLabel, pinLabel)
-#: pindialog.cpp:87 pinwidget.ui:153
-#, kde-format
-msgid "New PIN code:"
-msgstr "नया पिन कोड:"
-
-#: pindialog.cpp:88
-#, kde-format
-msgid "Re-enter new PIN code:"
-msgstr "नया पिन कोड पुनः दर्ज करें:"
-
-#. i18n: ectx: property (text), widget (QCheckBox, chkShowPass)
-#: pindialog.cpp:89 pinwidget.ui:193
-#, kde-format
-msgid "Show PIN/PUK code"
-msgstr "पिन/पीयूके कोड दिखाएं"
-
-#: pindialog.cpp:99
-#, kde-format
-msgid "SIM PIN"
-msgstr "सिम पिन"
-
-#: pindialog.cpp:101
-#, kde-format
-msgid "SIM PIN2"
-msgstr "सिम पिन2"
-
-#: pindialog.cpp:103
-#, kde-format
-msgid "Service provider PIN"
-msgstr "सेवा प्रदाता पिन"
-
-#: pindialog.cpp:105
-#, kde-format
-msgid "Network PIN"
-msgstr "नेटवर्क पिन"
-
-#: pindialog.cpp:107
-#, kde-format
-msgid "PIN"
-msgstr "नत्थी करना"
-
-#: pindialog.cpp:109
-#, kde-format
-msgid "Corporate PIN"
-msgstr "कॉर्पोरेट पिन"
-
-#: pindialog.cpp:111
-#, kde-format
-msgid "PH-FSIM PIN"
-msgstr "पीएच-एफएसआईएम पिन"
-
-#: pindialog.cpp:113
-#, kde-format
-msgid "Network Subset PIN"
-msgstr "नेटवर्क सबसेट पिन"
-
-#: pindialog.cpp:119
-#, kde-format
-msgid "Show PIN code"
-msgstr "पिन कोड दिखाएं"
-
-#: pindialog.cpp:203
-#, kde-format
-msgid "PIN code too short. It should be at least 4 digits."
-msgstr "पिन कोड बहुत छोटा है। यह कम से कम 4 अंकों का होना चाहिए।"
-
-#: pindialog.cpp:208
-#, kde-format
-msgid "The two PIN codes do not match"
-msgstr "दोनों पिन कोड मेल नहीं खाते"
-
-#: pindialog.cpp:213
-#, kde-format
-msgid "PUK code too short. It should be 8 digits."
-msgstr "PUK कोड बहुत छोटा है। यह 8 अंकों का होना चाहिए।"
 
 #: pindialog.cpp:218
 #, kde-format
@@ -781,7 +1013,7 @@ msgstr "पीयूके कोड:"
 msgid "Re-enter PIN code:"
 msgstr "पिन कोड पुनः दर्ज करें:"
 
-#: secretagent.cpp:426
+#: secretagent.cpp:448
 #, kde-format
 msgid "Authentication to %1 failed. Wrong password?"
 msgstr "%1 का प्रमाणीकरण विफल हुआ. पासवर्ड ग़लत है?"

@@ -34,7 +34,7 @@ msgstr "私钥密码："
 #, kde-format
 msgctxt "@label:textbox password label for the pre-shared key"
 msgid "Pre-shared key:"
-msgstr ""
+msgstr "预共享密钥："
 
 #: strongswanauth.cpp:68
 #, kde-format
@@ -129,7 +129,7 @@ msgstr "EAP-TTLS"
 #: strongswanprop.ui:129
 #, kde-format
 msgid "Pre-shared key"
-msgstr ""
+msgstr "预共享密钥"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: strongswanprop.ui:166
@@ -224,10 +224,10 @@ msgstr "ESP 建议列表，以半角分号“;”区隔"
 #: strongswanwidget.cpp:52
 #, kde-format
 msgid "Pre-shared key:"
-msgstr ""
+msgstr "预共享密钥："
 
 #: strongswanwidget.cpp:177
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Unknown (%1)"
-msgstr ""
+msgstr "未知 (%1)"

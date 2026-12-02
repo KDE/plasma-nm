@@ -34,6 +34,7 @@ PasswordField::PasswordField(QWidget *parent, Qt::WindowFlags f)
         connect(m_toggleEchoModeAction, &QAction::triggered, this, &PasswordField::toggleEchoMode);
     }
 
+    setFocusProxy(m_passwordField);
     m_layout->addWidget(m_passwordField);
 
     m_passwordOptionsMenu->setSizeAdjustPolicy(QComboBox::AdjustToContentsOnFirstShow);

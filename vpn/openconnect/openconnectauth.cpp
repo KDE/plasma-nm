@@ -706,7 +706,7 @@ void OpenconnectAuthWidget::processAuthForm(struct oc_auth_form *form)
     struct oc_form_opt *opt;
     auto layout = new QFormLayout();
     QSizePolicy policy(QSizePolicy::Expanding, QSizePolicy::Fixed);
-    bool focusSet = false;
+    PasswordField *firstEmptyField = nullptr;
     for (opt = form->opts; opt; opt = opt->next) {
         if (opt->type == OC_FORM_OPT_HIDDEN || IGNORE_OPT(opt)) {
             continue;
@@ -723,9 +723,8 @@ void OpenconnectAuthWidget::processAuthForm(struct oc_auth_form *form)
             if (opt->type == OC_FORM_OPT_PASSWORD) {
                 le->setPasswordModeEnabled(true);
             }
-            if (!focusSet && le->text().isEmpty()) {
-                le->setFocus(Qt::OtherFocusReason);
-                focusSet = true;
+            if (!firstEmptyField && value.isEmpty()) {
+                firstEmptyField = le;
             }
             widget = qobject_cast<QWidget *>(le);
         } else if (opt->type == OC_FORM_OPT_SELECT) {
@@ -789,6 +788,15 @@ void OpenconnectAuthWidget::processAuthForm(struct oc_auth_form *form)
     box->setProperty("openconnect_form", (quintptr)form);
 
     connect(box, &QDialogButtonBox::accepted, this, &OpenconnectAuthWidget::formLoginClicked);
+
+    if (firstEmptyField) {
+        QMetaObject::invokeMethod(
+            firstEmptyField,
+            [firstEmptyField] {
+                firstEmptyField->setFocus();
+            },
+            Qt::QueuedConnection);
+    }
 }
 
 void OpenconnectAuthWidget::validatePeerCert(const QString &fingerprint, const QString &peerCert, const QString &reason, bool *accepted)

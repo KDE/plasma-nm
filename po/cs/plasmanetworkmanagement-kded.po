@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-11 00:47+0000\n"
-"PO-Revision-Date: 2026-09-18 11:10+0200\n"
+"PO-Revision-Date: 2026-12-01 13:56+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Lokalize 26.08.3\n"
 "X-Language: cs_CZ\n"
 "X-Source-Language: en_US\n"
 
@@ -94,7 +94,7 @@ msgstr "Nastavení IP vypršelo"
 msgctxt ""
 "@info:status Notification when the device failed due to NoSecretsReason"
 msgid "No secrets were provided"
-msgstr "Nebyly poskytnuty ověřovací údaje"
+msgstr "Nebyly poskytnuty přihlašovací údaje"
 
 #: notification.cpp:110
 #, kde-format
@@ -526,7 +526,7 @@ msgstr "Spuštění služby poskytující připojení VPN '%1' selhalo."
 #: notification.cpp:473
 #, kde-format
 msgid "Necessary secrets for the VPN connection '%1' were not provided."
-msgstr "Požadovaná hesla pro VPN připojení '%1' nebyla zadána."
+msgstr "Požadované přihlašovací údaje pro VPN připojení '%1' nebyly zadány."
 
 #: notification.cpp:476
 #, kde-format
@@ -557,7 +557,7 @@ msgstr "Ověřit přístup %1"
 #, kde-format
 msgctxt "@info:status 'secrets' means the authentication needed for a VPN"
 msgid "No secrets were requested"
-msgstr "Nebyla poskytnuta žádná hesla"
+msgstr "Nebyly požadovány žádné přihlašovací údaje"
 
 #: passworddialog.cpp:99
 #, kde-format
@@ -599,7 +599,7 @@ msgstr "Zadejte přihlašovací údaje pro připojení VPN \"%1\":"
 #: passworddialog.cpp:136
 #, kde-format
 msgid "VPN secrets (%1) dialog"
-msgstr "Dialog hesla pro VPN (%1)"
+msgstr "Dialogové okno přihlašovacích údajů VPN (%1)"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, PasswordDialog)
 #: passworddialog.ui:26
@@ -784,7 +784,7 @@ msgstr "Znovu zadat kód PIN:"
 #: secretagent.cpp:426
 #, kde-format
 msgid "Authentication to %1 failed. Wrong password?"
-msgstr "Ověření totožnosti s %1 selhalo. Je heslo správné?"
+msgstr "Ověření u %1 selhalo. Nesprávné heslo?"
 
 #~ msgid "%1 password dialog"
 #~ msgstr "%1 dialog hesla"

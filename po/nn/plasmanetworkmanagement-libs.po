@@ -7911,19 +7911,3 @@ msgstr "Last opp"
 #, kde-format
 msgid "Download"
 msgstr "Last ned"
-
-#, fuzzy
-#~| msgctxt "Networking is inactive and all devices are disabled"
-#~| msgid "Inactive"
-#~ msgid "Adaptive"
-#~ msgstr "Inaktivt"
-
-#, fuzzy
-#~| msgid "PAP"
-#~ msgid "TAP"
-#~ msgstr "PAP"
-
-#, fuzzy
-#~| msgid "1 (default)"
-#~ msgid "Server (0)"
-#~ msgstr "1 (standard)"

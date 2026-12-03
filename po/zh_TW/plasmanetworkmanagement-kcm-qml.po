@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-31 00:53+0000\n"
-"PO-Revision-Date: 2026-10-01 04:12+0900\n"
+"PO-Revision-Date: 2026-12-02 19:12+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Lokalize 26.11.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 
 #: kcm.cpp:1010
 #, kde-format
@@ -28,11 +28,10 @@ msgid "my_shared_connection"
 msgstr "my_shared_connection"
 
 #: kcm.cpp:1110
-#, fuzzy, kde-format
-#| msgid "VPN connections (%1)"
+#, kde-format
 msgctxt "@title"
 msgid "New %1 connection"
-msgstr "VPN 連線（%1）"
+msgstr "新增 %1 連線"
 
 #: kcm.cpp:1158
 #, kde-format
@@ -64,12 +63,12 @@ msgstr "所有檔案 (*)"
 #: kcm.cpp:1254
 #, kde-format
 msgid "This VPN type cannot be exported."
-msgstr ""
+msgstr "此 VPN 類型無法匯出。"
 
 #: kcm.cpp:1275 kcm.cpp:1282
 #, kde-format
 msgid "The connection is no longer available."
-msgstr ""
+msgstr "連線不再可用。"
 
 #: kcm.cpp:1310
 #, kde-format
@@ -79,7 +78,7 @@ msgstr "未提供檔案"
 #: kcm.cpp:1343 kcm.cpp:1352
 #, kde-format
 msgid "Could not read the WireGuard configuration"
-msgstr ""
+msgstr "無法讀取 WireGuard 配置檔案"
 
 #: kcm.cpp:1391
 #, kde-format

@@ -1092,6 +1092,7 @@ Action=Popup
 
 [Event/FailedToUnlockModem]
 Name=Failed to Unlock Modem
+Name[ar]=فشل فك قفل المودم
 Name[ca]=Ha fallat en desbloquejar el mòdem
 Name[cs]=Nepodařilo se odemknout modem
 Name[es]=No se ha podido desbloquear el módem
@@ -1100,6 +1101,7 @@ Name[ka]=მოდემის განბლოკვა ჩავარდა
 Name[nl]=Modem ontgrendelen is mislukt
 Name[pt_BR]=Falha ao desbloquear o modem
 Name[ru]=Не удалось разблокировать модем
+Name[sl]=Odklepanje modema ni uspelo
 Name[tr]=Modemin Kilidi Açılamadı
 Name[uk]=Не вдалося розблокувати модем
 Name[zh_TW]=解鎖數據機失敗

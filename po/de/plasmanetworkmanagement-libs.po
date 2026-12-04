@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: plasmanetworkmanagement-libs\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 01:02+0000\n"
-"PO-Revision-Date: 2026-10-06 20:44+0200\n"
+"PO-Revision-Date: 2026-11-11 22:48+0100\n"
 "Last-Translator: Alois Spitzbart <spitz234@hotmail.com>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.11.70\n"
+"X-Generator: Lokalize 26.08.1\n"
 
 #: cellular/cellularmodem.cpp:148
 #, kde-format
@@ -1050,7 +1050,7 @@ msgstr "Gateway"
 #: editor/settings/security802-1x.cpp:542
 #, kde-format
 msgid "Alternative Subject Matches"
-msgstr "Alternative Betreff-Übereinstimmungen"
+msgstr "Alternative Inhaber-Übereinstimmungen"
 
 #: editor/settings/security802-1x.cpp:544
 #, kde-format
@@ -1233,7 +1233,7 @@ msgstr "CA-Zertifikat:"
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapTtls.qml:26
 #, kde-format
 msgid "Subject match:"
-msgstr "Betreff-Übereinstimmung:"
+msgstr "Inhaber-Übereinstimmung:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_28)
 #: editor/settings/ui/802-1x.ui:199
@@ -1244,7 +1244,7 @@ msgstr "Betreff-Übereinstimmung:"
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapTtls.qml:48
 #, kde-format
 msgid "Alternative subject matches:"
-msgstr "Alternative Betreff-Übereinstimmungen:"
+msgstr "Alternative Inhaber-Übereinstimmungen:"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnTlsAltSubjectMatches)
 #. i18n: ectx: property (text), widget (QPushButton, btnTlsConnectToServers)
@@ -4812,7 +4812,7 @@ msgstr "Gateway:"
 #: editorqml/qml/vpn/fortisslvpn/Fortisslvpn.qml:33
 #, kde-format
 msgid "SSLVPN server IP or name."
-msgstr ""
+msgstr "IP oder Name des SSLVPN-Servers."
 
 #: editorqml/qml/vpn/fortisslvpn/Fortisslvpn.qml:47
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:78
@@ -4827,6 +4827,8 @@ msgstr "Benutzername:"
 msgid ""
 "Set the name used for authenticating the local system to the peer to <name>."
 msgstr ""
+"Ändern Sie den Namen des lokalen Rechners für die Authentisierung bei der "
+"Gegenstelle zu <name>."
 
 #: editorqml/qml/vpn/fortisslvpn/Fortisslvpn.qml:77
 #: editorqml/qml/vpn/l2tp/L2tp.qml:106 editorqml/qml/vpn/l2tp/L2tpIpsec.qml:93
@@ -5226,13 +5228,13 @@ msgstr ""
 #, kde-format
 msgctxt "separator between hours and minutes"
 msgid ":"
-msgstr ""
+msgstr ":"
 
 #: editorqml/qml/vpn/l2tp/L2tpLifetimeField.qml:54
 #, kde-format
 msgctxt "separator between minutes and seconds"
 msgid ":"
-msgstr ""
+msgstr ":"
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:66
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:58
@@ -5375,7 +5377,7 @@ msgstr "Andere Einstellungen"
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:244
 #, kde-format
 msgid "Multilink PPP MRRU:"
-msgstr ""
+msgstr "Multilink-PPP-MRRU:"
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:246
 #, kde-format
@@ -5390,7 +5392,7 @@ msgstr "MRU:"
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:27
 #, kde-format
 msgid "IP or hostname of the IPsec gateway."
-msgstr ""
+msgstr "IP oder Rechnername des IPsec-Gateways."
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:36
 #: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:26
@@ -5462,7 +5464,7 @@ msgstr ""
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:43
 #, kde-format
 msgid "VPN Protocol:"
-msgstr ""
+msgstr "VPN-Protokoll:"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:46
 #, kde-format
@@ -5516,10 +5518,9 @@ msgid "Array SSL VPN"
 msgstr "SSH-VPN"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:75
-#, fuzzy, kde-format
-#| msgid "Proxy"
+#, kde-format
 msgid "Proxy:"
-msgstr "Proxy"
+msgstr "Proxy:"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:78
 #, kde-format
@@ -5527,20 +5528,19 @@ msgid "Proxy to reach the gateway through, as a URL."
 msgstr ""
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:87
-#, fuzzy, kde-format
-#| msgid "User Key:"
+#, kde-format
 msgid "User Agent:"
-msgstr "Benutzerschlüssel:"
+msgstr "Programmkennung:"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:95
 #, kde-format
 msgid "CSD Wrapper Script:"
-msgstr ""
+msgstr "CSD-Wrapperskript:"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:117
 #, kde-format
 msgid "Allow Cisco Secure Desktop trojan"
-msgstr ""
+msgstr "Cisco Secure Desktop Trojaner erlauben"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:119
 #, kde-format
@@ -5550,10 +5550,9 @@ msgid ""
 msgstr ""
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:128
-#, fuzzy, kde-format
-#| msgid "Report Bug"
+#, kde-format
 msgid "Reported OS:"
-msgstr "Problem melden"
+msgstr "Angegebenes BS:"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:131
 #, kde-format
@@ -5563,8 +5562,7 @@ msgid ""
 msgstr ""
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item:inlistbox report the real operating system"
 msgid "Default"
 msgstr "Standard"
@@ -5608,64 +5606,58 @@ msgstr ""
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:142
 #, kde-format
 msgid "Reported Version:"
-msgstr ""
+msgstr "Angegebene Version:"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:152
-#, fuzzy, kde-format
-#| msgid "VPNC Authentication"
+#, kde-format
 msgid "Certificate Authentication"
-msgstr "VPNC-Authentifizierung"
+msgstr "Authentifizierung über Zertifikate"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:175
-#, fuzzy, kde-format
-#| msgid "Private Key:"
+#, kde-format
 msgid "Machine Private Key:"
-msgstr "Privater Schlüssel:"
+msgstr "Privater Schlüssel der Maschine:"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:211
-#, fuzzy, kde-format
-#| msgid "Private Key:"
+#, kde-format
 msgid "User Private Key:"
-msgstr "Privater Schlüssel:"
+msgstr "Privater Schlüssel des Benutzers:"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:231
 #, kde-format
 msgid "Use FSID for key passphrase"
-msgstr ""
+msgstr "FSID für Schlüssel-Passphrase verwenden"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:240
 #, kde-format
 msgid "Prevent user from manually accepting invalid certificates"
 msgstr ""
+"Den Benutzer daran hindern, ungültige Zertifikate manuell zu akzeptieren"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:255
-#, fuzzy, kde-format
-#| msgid "Authentication"
+#, kde-format
 msgctxt "@action:button"
 msgid "Token Authentication…"
-msgstr "Authentifizierung"
+msgstr "Authentifizierung über Token …"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:25
 #, kde-format
 msgctxt "@title:window"
 msgid "OpenConnect OTP Tokens"
-msgstr ""
+msgstr "OpenConnect-OTP-Token"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:62
-#, fuzzy, kde-format
-#| msgid "Machine Authentication"
+#, kde-format
 msgid "Software Token Authentication"
-msgstr "Maschinen-Authentifizierung"
+msgstr "Authentifizierung über Software-Token"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:67
-#, fuzzy, kde-format
-#| msgid "Mode:"
+#, kde-format
 msgid "Token Mode:"
-msgstr "Modus:"
+msgstr "Token-Modus:"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
-#, fuzzy, kde-format
-#| msgid "Disabled"
+#, kde-format
 msgctxt "@item:inlistbox no software token"
 msgid "Disabled"
 msgstr "Deaktiviert"
@@ -5703,25 +5695,24 @@ msgstr ""
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:82
 #, kde-format
 msgid "Token Secret:"
-msgstr ""
+msgstr "Token-Geheimnis:"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectWebAuth.qml:25
-#, fuzzy, kde-format
-#| msgid "Security Type"
+#, kde-format
 msgctxt "@title:window"
 msgid "Security Key"
-msgstr "Sicherheitsmodus"
+msgstr "Sicherheitsschlüssel"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectWebAuth.qml:48
 #, kde-format
 msgctxt "@action:button"
 msgid "Retry"
-msgstr ""
+msgstr "Erneut versuchen"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectWebAuth.qml:139
 #, kde-format
 msgid "Confirm PIN:"
-msgstr ""
+msgstr "PIN bestätigen:"
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:38
 #, kde-format
@@ -5984,7 +5975,7 @@ msgstr "Daten-Chiffren:"
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:481
 #, kde-format
 msgid "Data Ciphers Fallback:"
-msgstr ""
+msgstr "Daten-Ausweichchiffren:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:491
 #, kde-format
@@ -6021,7 +6012,7 @@ msgstr "Kennung des Zertifikats nicht überprüfen"
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:548
 #, kde-format
 msgid "Verify whole subject exactly"
-msgstr ""
+msgstr "Gesamte Inhaberbezeichnung exakt überprüfen"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:548
 #, kde-format
@@ -6037,11 +6028,13 @@ msgstr "Namen anhand des Präfixes überprüfen"
 #, kde-format
 msgid "Verify subject partially (legacy mode, strongly discouraged)"
 msgstr ""
+"Inhaberbezeichnung teilweise überprüfen (veralteter Modus, ausdrücklich "
+"nicht empfohlen)"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:562
 #, kde-format
 msgid "Subject Match:"
-msgstr "Betreff-Übereinstimmung:"
+msgstr "Inhaber-Übereinstimmung:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:567
 #, kde-format
@@ -6172,7 +6165,7 @@ msgstr "Proxy-Passwort:"
 #: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:36
 #, kde-format
 msgid "OpenVPN VPN"
-msgstr ""
+msgstr "OpenVPN VPN"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:48
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:52
@@ -6454,7 +6447,7 @@ msgstr "Eine Liste von Vorschlägen für ESP, getrennt durch „;“"
 #: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:29
 #, kde-format
 msgid "strongSwan VPN"
-msgstr ""
+msgstr "strongSwan VPN"
 
 #: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:34
 #, kde-format
@@ -6723,37 +6716,31 @@ msgstr "Gruppenpasswort:"
 
 #: editorqml/qml/vpn/wireguard/Wireguard.qml:18
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:26
-#, fuzzy, kde-format
-#| msgid "Store password for this user only (encrypted)"
+#, kde-format
 msgid "Store secret for this user only (encrypted)"
-msgstr "Passwort nur für diesen Benutzer speichern (verschlüsselt)"
+msgstr "Geheimnis nur für diesen Benutzer speichern (verschlüsselt)"
 
 #: editorqml/qml/vpn/wireguard/Wireguard.qml:19
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:26
-#, fuzzy, kde-format
-#| msgid "Store password for all users (not encrypted)"
+#, kde-format
 msgid "Store secret for all users (not encrypted)"
-msgstr "Passwort für alle Benutzer speichern (unverschlüsselt)"
+msgstr "Geheimnis für alle Benutzer speichern (unverschlüsselt)"
 
 #: editorqml/qml/vpn/wireguard/Wireguard.qml:20
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:26
-#, fuzzy, kde-format
-#| msgid "This password is not required"
+#, kde-format
 msgid "This secret is not required"
-msgstr "Dieses Passwort wird nicht benötigt"
+msgstr "Dieses Geheimnis wird nicht benötigt"
 
 #: editorqml/qml/vpn/wireguard/Wireguard.qml:36
-#, fuzzy, kde-format
-#| msgid "Name"
+#, kde-format
 msgid "Name:"
-msgstr "Name"
+msgstr "Name:"
 
 #: editorqml/qml/vpn/wireguard/Wireguard.qml:39
-#, fuzzy, kde-format
-#| msgid "The name of the Wi-Fi network to connect to"
+#, kde-format
 msgid "Name of the network interface this connection creates."
-msgstr ""
-"Der Name des WLAN-Netzwerks, mit dem Sie eine Verbindung herstellen möchten"
+msgstr "Name der Netzwerkschnittstelle, die die Verbindung erstellt."
 
 #: editorqml/qml/vpn/wireguard/Wireguard.qml:51
 #, kde-format
@@ -6761,8 +6748,7 @@ msgid "The private key of this interface, as a base64 string."
 msgstr ""
 
 #: editorqml/qml/vpn/wireguard/Wireguard.qml:71
-#, fuzzy, kde-format
-#| msgid "Listen port:"
+#, kde-format
 msgid "Listen Port:"
 msgstr "Zu überwachender Port:"
 
@@ -6787,29 +6773,25 @@ msgid "Turn this off to route the tunnel yourself."
 msgstr ""
 
 #: editorqml/qml/vpn/wireguard/Wireguard.qml:136
-#, fuzzy, kde-format
-#| msgid "Peers…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Peers…"
 msgstr "Gegenstellen …"
 
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:29
-#, fuzzy, kde-format
-#| msgid "Peer 1"
+#, kde-format
 msgctxt "@title:tab numbered WireGuard peer"
 msgid "Peer %1"
-msgstr "Gegenstelle 1"
+msgstr "Gegenstelle %1"
 
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:172
-#, fuzzy, kde-format
-#| msgid "Add new Peer"
+#, kde-format
 msgctxt "@action:button"
 msgid "Add new Peer"
 msgstr "Neue Gegenstelle hinzufügen"
 
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:182
-#, fuzzy, kde-format
-#| msgid "Remove this Peer"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove this Peer"
 msgstr "Diese Gegenstelle entfernen"
@@ -6904,7 +6886,7 @@ msgstr "%1 Bytes"
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:15
 #, kde-format
 msgid "Alternative subject matches"
-msgstr "Alternative Betreff-Übereinstimmungen"
+msgstr "Alternative Inhaber-Übereinstimmungen"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapFast.qml:98
 #, kde-format
@@ -7220,76 +7202,75 @@ msgstr "Präfix"
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:74
 #, kde-format
 msgid "Choose a Passkey"
-msgstr ""
+msgstr "Passkey auswählen"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:76
 #, kde-format
 msgid "Use your security key with %1"
-msgstr ""
+msgstr "Verwenden Sie Ihren Sicherheitsschlüssel mit %1"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:80
-#, fuzzy, kde-format
-#| msgid "Not required"
+#, kde-format
 msgid "PIN Required"
-msgstr "Nicht erforderlich"
+msgstr "PIN erforderlich"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:82
-#, fuzzy, kde-format
-#| msgid "Not required"
+#, kde-format
 msgid "New PIN Required"
-msgstr "Nicht erforderlich"
+msgstr "Neue PIN erforderlich"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:84
-#, fuzzy, kde-format
-#| msgid "Not required"
+#, kde-format
 msgid "Change PIN Required"
-msgstr "Nicht erforderlich"
+msgstr "PIN-Änderung erforderlich"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:87
 #, kde-format
 msgid "Something went wrong"
-msgstr ""
+msgstr "Leider ist ein Fehler aufgetreten"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:103
 #, kde-format
 msgid "Which passkey do you want to use for %1?"
-msgstr ""
+msgstr "Welchen Passkey möchten Sie für %1 verwenden?"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:105
 #, kde-format
 msgid "Touch your security key again to complete the request."
 msgstr ""
+"Um die Anfrage abzuschließen, berühren Sie erneut Ihren Sicherheitsschlüssel."
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:109
 #, kde-format
 msgid "Enter the PIN for your security key"
-msgstr ""
+msgstr "Geben Sie die PIN für Ihren Sicherheitsschlüssel ein"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:111
 #, kde-format
 msgid "Set new PIN for your security key"
-msgstr ""
+msgstr "Legen Sie eine neue PIN für Ihren Sicherheitsschlüssel fest"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:113
 #, kde-format
 msgid "Change PIN for your security key"
-msgstr ""
+msgstr "Ändern Sie die PIN für Ihren Sicherheitsschlüssel"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:123
 #, kde-format
 msgid "Request Timeout"
-msgstr ""
+msgstr "Zeitüberschreitung der Anfrage"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:125
-#, fuzzy, kde-format
-#| msgid "Not required"
+#, kde-format
 msgid "Key not registered"
-msgstr "Nicht erforderlich"
+msgstr "Schlüssel nicht registriert"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:127
 #, kde-format
 msgid "You already registered this device. Try again with device"
 msgstr ""
+"Sie haben dieses Gerät bereits registriert. Versuchen Sie es erneut mit dem "
+"Gerät"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:129
 #, kde-format
@@ -7297,6 +7278,9 @@ msgid ""
 "The security key is locked because the wrong PIN was entered too many times. "
 "To unlock it, remove and reinsert it."
 msgstr ""
+"Der Sicherheitsschlüssel ist gesperrt, weil zu oft eine falsche PIN "
+"eingegeben wurde. Um ihn zu entsperren, entfernen Sie den Schlüssel und "
+"stecken Sie ihn erneut ein."
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:131
 #, kde-format
@@ -7304,27 +7288,32 @@ msgid ""
 "The security key is locked because the wrong PIN was entered too many times. "
 "You'll need to reset the security key."
 msgstr ""
+"Der Sicherheitsschlüssel ist gesperrt, weil zu oft eine falsche PIN "
+"eingegeben wurde. Sie müssen den Sicherheitsschlüssel zurücksetzen."
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:133
 #, kde-format
 msgid ""
 "Authenticator removed during verification. Please reinsert and try again"
 msgstr ""
+"Authentifikator wurde während der Überprüfung entfernt. Bitte erneut "
+"einstecken und noch einmal versuchen."
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:135
 #, kde-format
 msgid "Authenticator doesn't have resident key support"
-msgstr ""
+msgstr "Authentifikator unterstützt keine abgelegten Schlüssel"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:137
 #, kde-format
 msgid "Authenticator missing user verification"
-msgstr ""
+msgstr "Authentifikator hat keine Benutzerüberprüfung"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:139
 #, kde-format
 msgid "Authenticator missing Large Blob support"
 msgstr ""
+"Authentifikator unterstützt keine großen Binärdatenobjekte (Large Blob)"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:141
 #, kde-format
@@ -7332,77 +7321,77 @@ msgid ""
 "The security token does not support the server’s required authentication "
 "method."
 msgstr ""
+"Das Sicherheitstoken unterstützt die vom Server benötigte "
+"Authentifizierungsmethode nicht."
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:143
 #, kde-format
 msgid "Storage Full"
-msgstr ""
+msgstr "Speicher voll"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:145
 #, kde-format
 msgid "User consent denied"
-msgstr ""
+msgstr "Benutzereinwilligung verweigert"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:147
 #, kde-format
 msgid "User Cancelled Request"
-msgstr ""
+msgstr "Anfrage durch den Benutzer abgebrochen"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:176
 #, kde-format
 msgid "Internal User Verification Locked"
-msgstr ""
+msgstr "Interne Benutzerverifikation gesperrt"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:178
 #, kde-format
 msgid "Wrong PIN. %1 attempt remaining."
 msgid_plural "Wrong PIN. %1 attempts remaining."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Falsche PIN. %1 Versuch verbleibend."
+msgstr[1] "Falsche PIN. %1 Versuche verbleibend."
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:180
 #, kde-format
 msgid "Too Short. %1 attempt remaining."
 msgid_plural "Too Short. %1 attempts remaining."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Zu kurz. %1 Versuch verbleibend."
+msgstr[1] "Zu kurz. %1 Versuche verbleibend."
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:182
 #, kde-format
 msgid "Invalid Characters. %1 attempt remaining."
 msgid_plural "Invalid Characters. %1 attempts remaining."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Ungültige Zeichen. %1 Versuch verbleibend."
+msgstr[1] "Ungültige Zeichen. %1 Versuche verbleibend."
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:184
 #, kde-format
 msgid "Same as current PIN. %1 attempt remaining."
 msgid_plural "Same as current PIN. %1 attempts remaining."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Identisch zur aktuellen PIN. %1 Versuch verbleibend."
+msgstr[1] "Identisch zur aktuellen PIN. %1 Versuche verbleibend."
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:197
 #, kde-format
 msgctxt "@action:button submit the entered PIN"
 msgid "Next"
-msgstr ""
+msgstr "Weiter"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:197
 #, kde-format
 msgctxt "@action:button"
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:217
 #, kde-format
 msgctxt "@action:button"
 msgid "Close"
-msgstr ""
+msgstr "Schließen"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:217
-#, fuzzy, kde-format
-#| msgctxt "@action:button Cancel connecting to network"
-#| msgid "Cancel"
+#, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
 msgstr "Abbrechen"

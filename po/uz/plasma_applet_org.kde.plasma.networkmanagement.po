@@ -1,0 +1,279 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_org.kde.plasma.networkmanagement\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-24 08:19+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ConnectionItem.qml:64
+#, kde-format
+msgid "Connect"
+msgstr "Ulaniş"
+
+#: ConnectionItem.qml:64
+#, kde-format
+msgid "Disconnect"
+msgstr "Uziş"
+
+#: ConnectionItem.qml:92
+#, kde-format
+msgctxt "Share Wi-Fi network's password or QR code"
+msgid "Share"
+msgstr "Ulaşiş"
+
+#: ConnectionItem.qml:98
+#, kde-format
+msgid "Configure…"
+msgstr "Sozlaş…"
+
+#: ConnectionItem.qml:104
+#, kde-format
+msgctxt "@action:inmenu forget network connection"
+msgid "Forget…"
+msgstr "Esda saqlamaslik…"
+
+#: ConnectionItem.qml:144
+#, kde-format
+msgid "Speed"
+msgstr "Tezlik"
+
+#: ConnectionItem.qml:149
+#, kde-format
+msgid "Details"
+msgstr "Tafsilotlar"
+
+#: ConnectionItem.qml:196
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Current download speed is %1 kibibytes per second; current upload speed is "
+"%2 kibibytes per second"
+msgstr ""
+"Joriy yuklab oliş tezligi soniyasiga %1 KiB; yuklaş tezligi soniyasiga %2 KiB"
+
+#: ConnectionItem.qml:317
+#, kde-format
+msgctxt "Download and upload rates in some unit per second"
+msgid "↓ %1/s, ↑ %2/s"
+msgstr "↓ %1/s, ↑ %2/s"
+
+#: ConnectionListPage.qml:33
+#, kde-format
+msgid "You need to log in to this network"
+msgstr "Uşbu tarmoqqa kirişingiz kerak"
+
+#: ConnectionListPage.qml:37
+#, kde-format
+msgctxt "@action:button"
+msgid "Log in"
+msgstr "Kiriş"
+
+#: ConnectionListPage.qml:129
+#, kde-format
+msgid "Airplane mode is enabled"
+msgstr "Samolyot rejimi yoqilgan"
+
+#: ConnectionListPage.qml:133
+#, kde-format
+msgid "Wi-Fi and mobile data are deactivated"
+msgstr "Wi-Fi va mobil internet öçirilgan"
+
+#: ConnectionListPage.qml:135
+#, kde-format
+msgid "Wi-Fi is deactivated"
+msgstr "Wi-Fi öçirilgan"
+
+#: ConnectionListPage.qml:138
+#, kde-format
+msgid "Looking for Wi-Fi networks"
+msgstr "Wi-Fi tarmoqlari qidirilmoqda"
+
+#: ConnectionListPage.qml:141
+#, kde-format
+msgid "Mobile data is deactivated"
+msgstr "Mobil internet öçirilgan"
+
+#: ConnectionListPage.qml:144
+#, kde-format
+msgid "No matches"
+msgstr "Mos keluvçilar topilmadi"
+
+#: ConnectionListPage.qml:147
+#, kde-format
+msgid "No available connections"
+msgstr "Mavjud ulanişlar yöq"
+
+#: ConnectionListPage.qml:156
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Turn off airplane mode to search for networks"
+msgstr "Tarmoqlarni qidiriş uçun samolyot rejimini öçiring"
+
+#: ConnectionListPage.qml:160
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Turn on Wi-Fi or mobile data to search for networks"
+msgstr "Tarmoqlarni qidiriş uçun Wi-Fi yoki mobil internetni yoqing"
+
+#: ConnectionListPage.qml:162
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Turn on Wi-Fi to search for networks"
+msgstr "Tarmoqlarni qidiriş uçun Wi-Fi-ni yoqing"
+
+#: ConnectionListPage.qml:165
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Turn on mobile data to search for networks"
+msgstr "Tarmoqlarni qidiriş uçun mobil internetni yoqing"
+
+#: DetailsText.qml:40
+#, kde-format
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#: main.qml:39
+#, kde-format
+msgid "Networks"
+msgstr "Tarmoqlar"
+
+#: main.qml:48
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Middle-click to turn off Airplane Mode"
+msgstr "Samolyot rejimini öçiriş uçun örta tugmani bosing"
+
+#: main.qml:50
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Middle-click to turn on Airplane Mode"
+msgstr "Samolyot rejimini yoqiş uçun örta tugmani bosing"
+
+#: main.qml:78 Toolbar.qml:83
+#, kde-format
+msgid "Enable Wi-Fi"
+msgstr "Wi-Fi-ni yoqiş"
+
+#: main.qml:89
+#, kde-format
+msgid "Enable Mobile Data"
+msgstr "Mobil internetni yoqiş"
+
+#: main.qml:101
+#, kde-format
+msgid "Enable Airplane Mode"
+msgstr "Samolyot rejimini yoqiş"
+
+#: main.qml:113
+#, kde-format
+msgid "Open Network Login Page…"
+msgstr "Tarmoqqa kiriş sahifasini oçiş…"
+
+#: main.qml:123
+#, kde-format
+msgid "&Configure Network Connections…"
+msgstr "&Tarmoq ulanişlarini sozlaş…"
+
+#: PopupDialog.qml:58
+#, kde-format
+msgctxt "@action:button"
+msgid "Return to Network Connections"
+msgstr "Tarmoq ulanişlariga qaytiş"
+
+#: ShareNetworkQrCodePage.qml:33
+#, kde-format
+msgid "Scan this QR code with another device to connect to the \"%1\" network."
+msgstr ""
+"\"%1\" tarmoğiga ulaniş uçun uşbu QR kodni boşqa qurilma bilan skanerlang."
+
+#: ShareNetworkQrCodePage.qml:108
+#, kde-format
+msgid "Wi-Fi password:"
+msgstr "Wi-Fi paroli:"
+
+#: Toolbar.qml:137
+#, kde-format
+msgid "Enable mobile data"
+msgstr "Mobil internetni yoqiş"
+
+#: Toolbar.qml:160
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Disable airplane mode<nl/><nl/>This will enable Wi-Fi and Bluetooth"
+msgstr "Samolyot rejimini öçiriş<nl/><nl/>Bu Wi-Fi va Bluetooth-ni yoqadi"
+
+#: Toolbar.qml:161
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Enable airplane mode<nl/><nl/>This will disable Wi-Fi and Bluetooth"
+msgstr "Samolyot rejimini yoqiş<nl/><nl/>Bu Wi-Fi va Bluetooth-ni öçiradi"
+
+#: Toolbar.qml:189
+#, kde-format
+msgid "Hotspot"
+msgstr "Hotspot (ulaniş nuqtasi)"
+
+#: Toolbar.qml:206
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Cannot create a hotspot because Wi-Fi is disabled."
+msgstr "Wi-Fi öçirilganligi sababli kiriş nuqtasini (hotspot) yaratib bölmadi."
+
+#: Toolbar.qml:208
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Cannot create a hotspot because all wireless radios are in use. Disconnect "
+"from the current Wi-Fi network or connect another wireless radio."
+msgstr ""
+"Barça simsiz modullar bandligi sababli kiriş nuqtasini (hotspot) yaratib "
+"bölmadi. Joriy Wi-Fi tarmoğidan uziling yoki boşqa simsiz modulni ulang."
+
+#: Toolbar.qml:210
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Disable Hotspot"
+msgstr "Kiriş nuqtasini (Hotspot) öçiriş"
+
+#: Toolbar.qml:212
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Create Hotspot"
+msgstr "Kiriş nuqtasi (Hotspot) yaratiş"
+
+#: Toolbar.qml:240
+#, kde-format
+msgctxt "@action:button"
+msgid "Scan Wi-Fi QR Code"
+msgstr "Wi-Fi QR kodini skanerlaş"
+
+#: Toolbar.qml:246
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Scan QR Code to connect to a Wi-Fi network"
+msgstr "Wi-Fi tarmoğiga ulaniş uçun QR kodni skanerlang"
+
+#: Toolbar.qml:248
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Install QRCA Barcode Scanner to scan for a QR Code that connects to a Wi-Fi "
+"network"
+msgstr ""
+"Wi-Fi tarmoğiga ulanuvçi QR kodni skanerlaş uçun QRCA skanerini örnating"
+
+#: Toolbar.qml:267
+#, kde-format
+msgid "Configure network connections…"
+msgstr "Tarmoq ulanişlarini sozlaş…"

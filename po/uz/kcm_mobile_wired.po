@@ -1,0 +1,107 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_mobile_wired\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-01-29 00:46+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ui/ConnectDialog.qml:57
+#, kde-format
+msgid "Invalid input."
+msgstr "Notöğri kiriş."
+
+#: ui/ConnectionInfo.qml:15
+#, kde-format
+msgctxt "kcm page title"
+msgid "Connection Info for \"%1\""
+msgstr "\"%1\" uçun ulaniş maʼlumoti"
+
+#: ui/ConnectionInfo.qml:22
+#, kde-format
+msgctxt "@title:group"
+msgid "Transfer Rates"
+msgstr "Uzatiş tezligi"
+
+#: ui/ConnectionInfo.qml:38
+#, kde-format
+msgid "Connected, ↓ %1/s, ↑ %2/s"
+msgstr "Ulangan, ↓ %1/s, ↑ %2/s"
+
+#: ui/ConnectionInfo.qml:46
+#, kde-format
+msgctxt "@title:group"
+msgid "Connection Details"
+msgstr "Ulaniş tafsilotlari"
+
+#: ui/main.qml:59
+#, kde-format
+msgctxt "@title:group"
+msgid "Wired Network Connections"
+msgstr "Simli tarmoq ulanişlari"
+
+#: ui/main.qml:117
+#, kde-format
+msgid "No wired connection available."
+msgstr "Simli aloqa mavjud emas."
+
+#: ui/NetworkSettings.qml:16
+#, kde-format
+msgid "Add New Connection"
+msgstr "Yangi ulaniş qöşiş"
+
+#: ui/NetworkSettings.qml:31
+#, kde-format
+msgid "Save"
+msgstr "Saqlaş"
+
+#: ui/NetworkSettings.qml:49
+#, kde-format
+msgctxt "@title:group"
+msgid "IP Settings"
+msgstr "IP sozlamalari"
+
+#: ui/NetworkSettings.qml:55
+#, kde-format
+msgid "Method"
+msgstr "Usul"
+
+#: ui/NetworkSettings.qml:56
+#, kde-format
+msgid "Automatic"
+msgstr "Avtomatik"
+
+#: ui/NetworkSettings.qml:56
+#, kde-format
+msgid "Manual"
+msgstr "Qölda"
+
+#: ui/NetworkSettings.qml:72
+#, kde-format
+msgid "IP Address"
+msgstr "IP manzil"
+
+#: ui/NetworkSettings.qml:90
+#, kde-format
+msgid "Gateway"
+msgstr "Şlyuz"
+
+#: ui/NetworkSettings.qml:108
+#, kde-format
+msgid "Network prefix length"
+msgstr "Tarmoq prefiksi uzunligi"
+
+#: ui/NetworkSettings.qml:127
+#, kde-format
+msgid "DNS"
+msgstr "DNS"

@@ -1,0 +1,235 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasmanetworkmanagement_strongswanui\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-26 01:06+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: strongswanauth.cpp:62
+#, kde-format
+msgctxt "@label:textbox password label for smartcard pin"
+msgid "PIN:"
+msgstr "PIN:"
+
+#: strongswanauth.cpp:64
+#, kde-format
+msgctxt "@label:textbox password label for private key password"
+msgid "Private Key Password:"
+msgstr "Maxfiy kalit paroli:"
+
+#: strongswanauth.cpp:66
+#, kde-format
+msgctxt "@label:textbox password label for the pre-shared key"
+msgid "Pre-shared key:"
+msgstr "Oldindan ulaşilan kalit:"
+
+#: strongswanauth.cpp:68
+#, kde-format
+msgctxt "@label:textbox password label for EAP password"
+msgid "Password:"
+msgstr "Parol:"
+
+#: strongswanauth.cpp:115
+#, kde-format
+msgctxt "@label:textbox error message while saving configuration"
+msgid ""
+"Configuration uses ssh-agent for authentication, but no ssh-agent found "
+"running."
+msgstr ""
+"Sozlama autentifikatsiya uçun ssh-agent-dan foydalanadi, ammo işlayotgan ssh-"
+"agent topilmadi."
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, StrongswanAuth)
+#. i18n: ectx: property (windowTitle), widget (QWidget, StrongswanProp)
+#: strongswanauth.ui:14 strongswanprop.ui:14
+#, kde-format
+msgid "Strong Swan VPN"
+msgstr "Strong Swan VPN"
+
+#. i18n: ectx: property (text), widget (QLabel, passwordLabel)
+#: strongswanauth.ui:32
+#, kde-format
+msgid "Password: "
+msgstr "Parol: "
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: strongswanprop.ui:26
+#, kde-format
+msgid "Gateway"
+msgstr "Şlyuz"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3)
+#: strongswanprop.ui:35
+#, kde-format
+msgid "Gateway:"
+msgstr "Şlyuz:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: strongswanprop.ui:55 strongswanprop.ui:156 strongswanprop.ui:201
+#, kde-format
+msgid "Certificate:"
+msgstr "Sertifikat:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3_1)
+#: strongswanprop.ui:65
+#, kde-format
+msgid "Identity:"
+msgstr "Şaxsni tasdiqlaş:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: strongswanprop.ui:88
+#, kde-format
+msgid "Authentication"
+msgstr "Autentifikatsiya"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbMethod)
+#: strongswanprop.ui:104
+#, kde-format
+msgid "Certificate/private key"
+msgstr "Sertifikat/maxfiy kalit"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbMethod)
+#: strongswanprop.ui:109
+#, kde-format
+msgid "Certificate/ssh-agent"
+msgstr "Sertifikat/ssh-agent"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbMethod)
+#: strongswanprop.ui:114
+#, kde-format
+msgid "Smartcard"
+msgstr "Smart-karta"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbMethod)
+#: strongswanprop.ui:119
+#, kde-format
+msgid "EAP"
+msgstr "EAP"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbMethod)
+#: strongswanprop.ui:124
+#, kde-format
+msgid "EAP-TTLS"
+msgstr "EAP-TTLS"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbMethod)
+#: strongswanprop.ui:129
+#, kde-format
+msgid "Pre-shared key"
+msgstr "Oldindan ulaşilan kalit"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: strongswanprop.ui:166
+#, kde-format
+msgid "Private key:"
+msgstr "Maxfiy kalit:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: strongswanprop.ui:176
+#, kde-format
+msgid "Private Key Password:"
+msgstr "Maxfiy kalit paroli:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_8)
+#: strongswanprop.ui:218
+#, kde-format
+msgid "PIN:"
+msgstr "PIN:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: strongswanprop.ui:246
+#, kde-format
+msgid "Username:"
+msgstr "Foydalanuvçi nomi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: strongswanprop.ui:274 strongswanwidget.cpp:52
+#, kde-format
+msgid "User Password:"
+msgstr "Foydalanuvçi paroli:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_eapttls_info)
+#: strongswanprop.ui:294
+#, kde-format
+msgid "Uses the same Username/Password fields as EAP above."
+msgstr ""
+"Yuqoridagi EAP bilan bir xil Foydalanuvçi nomi/Parol maydonlaridan "
+"foydalanadi."
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
+#: strongswanprop.ui:308
+#, kde-format
+msgid "Options"
+msgstr "Parametrlar"
+
+#. i18n: ectx: property (text), widget (QCheckBox, innerIP)
+#: strongswanprop.ui:317
+#, kde-format
+msgid "Request an inner IP address"
+msgstr "Içki IP manzilni söraş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, udpEncap)
+#: strongswanprop.ui:330
+#, kde-format
+msgid "Enforce UDP encapsulation"
+msgstr "UDP inkapsulyatsiyasini majburlaş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, ipComp)
+#: strongswanprop.ui:337
+#, kde-format
+msgid "Use IP compression"
+msgstr "IP siqilişidan foydalaniş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, proposal)
+#: strongswanprop.ui:347
+#, kde-format
+msgid "Enable Custom Cipher Proposals"
+msgstr "Maxsus şifr takliflarini yoqiş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: strongswanprop.ui:361
+#, kde-format
+msgid "IKE:"
+msgstr "IKE:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, ike)
+#: strongswanprop.ui:368
+#, kde-format
+msgid "A list of proposals for IKE separated by \";\""
+msgstr "\";\" bilan ajratilgan IKE takliflari röyxati"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: strongswanprop.ui:375
+#, kde-format
+msgid "ESP:"
+msgstr "ESP:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, esp)
+#: strongswanprop.ui:382
+#, kde-format
+msgid "A list of proposals for ESP separated by \";\""
+msgstr "\";\" bilan ajratilgan ESP takliflari röyxati"
+
+#: strongswanwidget.cpp:52
+#, kde-format
+msgid "Pre-shared key:"
+msgstr "Oldindan ulaşilan kalit:"
+
+#: strongswanwidget.cpp:177
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Unknown (%1)"
+msgstr "Nomaʼlum (%1)"

@@ -1,0 +1,1015 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasmanetworkmanagement-kded\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-01 01:02+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ../kdedqml/mobilewizard.cpp:37
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "My country is not listed"
+msgstr "Mening mamlakatim röyxatda yöq"
+
+#: ../kdedqml/mobilewizard.cpp:65
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "New Mobile Broadband Connection"
+msgstr "Yangi mobil keng polosali ulaniş"
+
+#: ../kdedqml/mobilewizard.cpp:70
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "My plan is not listed…"
+msgstr "Mening tarifim röyxatda yöq…"
+
+#: ../kdedqml/mobilewizard.cpp:246
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Installed GSM device"
+msgstr "Örnatilgan GSM qurilmasi"
+
+#: ../kdedqml/mobilewizard.cpp:251
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Installed CDMA device"
+msgstr "Örnatilgan CDMA qurilmasi"
+
+#: ../kdedqml/mobilewizard.cpp:332
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Any GSM device"
+msgstr "Istalgan GSM qurilmasi"
+
+#: ../kdedqml/mobilewizard.cpp:333
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Any CDMA device"
+msgstr "Istalgan CDMA qurilmasi"
+
+#: ../kdedqml/mobilewizard.cpp:578
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Unknown Provider"
+msgstr "Nomaʼlum provayder"
+
+#: ../kdedqml/mobilewizard.cpp:586
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Default"
+msgstr "Standart"
+
+#: ../kdedqml/mobilewizard.cpp:646
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "APN: %1"
+msgstr "APN: %1"
+
+#: ../kdedqml/passwordprompt.cpp:54
+#, kde-format
+msgctxt "@info:status"
+msgid "No secrets were requested"
+msgstr "Heç qanday maxfiy maʼlumot söralmadi"
+
+#: ../kdedqml/passwordprompt.cpp:62 passworddialog.cpp:90
+#, kde-format
+msgctxt "@info:status 'secrets' means the authentication needed for a VPN"
+msgid "No secrets were requested"
+msgstr "Maxfiy maʼlumotlar söralmadi"
+
+#: ../kdedqml/passwordprompt.cpp:74 passworddialog.cpp:99
+#, kde-format
+msgid "Incorrect password for the Wi-Fi network \"%1\". Please try again."
+msgstr "\"%1\" Wi-Fi tarmoği uçun parol notöğri. Qayta urinib köring."
+
+#: ../kdedqml/passwordprompt.cpp:75 passworddialog.cpp:101
+#, kde-format
+msgid "Enter the password for the Wi-Fi network \"%1\":"
+msgstr "\"%1\" Wi-Fi tarmoği uçun parolni kiriting:"
+
+#: ../kdedqml/passwordprompt.cpp:77 passworddialog.cpp:105
+#, kde-format
+msgid "Incorrect password for the connection \"%1\". Please try again."
+msgstr "\"%1\" ulanişi uçun parol notöğri. Qayta urinib köring."
+
+#: ../kdedqml/passwordprompt.cpp:78 passworddialog.cpp:107
+#, kde-format
+msgid "Enter the password for the connection \"%1\":"
+msgstr "\"%1\" ulanişi uçun parolni kiriting:"
+
+#: ../kdedqml/passwordprompt.cpp:83 passworddialog.cpp:114
+#, kde-format
+msgctxt "@title:dialog The placeholder is the type of connection, e.g. 'Wi-Fi'"
+msgid "%1 Password"
+msgstr "%1 paroli"
+
+#: ../kdedqml/passwordprompt.cpp:94 passworddialog.cpp:121
+#, kde-format
+msgctxt "@info:status"
+msgid "VPN settings are missing"
+msgstr "VPN sozlamalari yetişmayapti"
+
+#: ../kdedqml/passwordprompt.cpp:103
+#, kde-format
+msgid "Cannot ask for the secrets of a %1 connection."
+msgstr "%1 ulanişi uçun maxfiy maʼlumotlarni sörab bölmaydi."
+
+#: ../kdedqml/passwordprompt.cpp:107 passworddialog.cpp:135
+#, kde-format
+msgid "Provide the secrets for the VPN connection \"%1\":"
+msgstr "\"%1\" VPN ulanişi uçun maxfiy maʼlumotlarni kiriting:"
+
+#: ../kdedqml/passwordprompt.cpp:108 passworddialog.cpp:136
+#, kde-format
+msgid "VPN secrets (%1) dialog"
+msgstr "VPN maxfiy maʼlumotlari (%1) oynasi"
+
+#: ../kdedqml/qml/MobileWizard.qml:53
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Set up a Mobile Broadband Connection"
+msgstr "Mobil keng polosali ulanişni sozlaş"
+
+#: ../kdedqml/qml/MobileWizard.qml:53
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Choose your Provider's Country"
+msgstr "Provayderingiz mamlakatini tanlang"
+
+#: ../kdedqml/qml/MobileWizard.qml:53
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Choose your Provider"
+msgstr "Provayderingizni tanlang"
+
+#: ../kdedqml/qml/MobileWizard.qml:53
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Choose your Billing Plan"
+msgstr "Tarif rejangizni tanlang"
+
+#: ../kdedqml/qml/MobileWizard.qml:53
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Confirm Mobile Broadband Settings"
+msgstr "Mobil keng polosali ulaniş sozlamalarini tasdiqlang"
+
+#: ../kdedqml/qml/MobileWizard.qml:72
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid ""
+"This assistant helps you easily set up a mobile broadband connection to a "
+"cellular (3G) network."
+msgstr ""
+"Uşbu yordamçi sizga uyali (3G) tarmoqqa mobil keng polosali ulanişni "
+"osonlikça sozlaşga yordam beradi."
+
+#: ../kdedqml/qml/MobileWizard.qml:80
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "You will need the following information:"
+msgstr "Sizga quyidagi maʼlumotlar kerak böladi:"
+
+#: ../kdedqml/qml/MobileWizard.qml:84
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Your broadband provider's name"
+msgstr "Keng polosali internet provayderingiz nomi"
+
+#: ../kdedqml/qml/MobileWizard.qml:84
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Your broadband billing plan name"
+msgstr "Keng polosali internet tarif rejangiz nomi"
+
+#: ../kdedqml/qml/MobileWizard.qml:84
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "(in some cases) Your broadband billing plan APN (Access Point Name)"
+msgstr ""
+"(baʼzi hollarda) Keng polosali internet tarif rejangiz APN (kiriş nuqtasi "
+"nomi)"
+
+#: ../kdedqml/qml/MobileWizard.qml:113
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Create a connection for this mobile broadband device:"
+msgstr "Uşbu mobil keng polosali qurilma uçun ulaniş yaratiş:"
+
+#: ../kdedqml/qml/MobileWizard.qml:137
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Country List:"
+msgstr "Mamlakatlar röyxati:"
+
+#: ../kdedqml/qml/MobileWizard.qml:176
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Select your provider from a list:"
+msgstr "Röyxatdan provayderingizni tanlang:"
+
+#: ../kdedqml/qml/MobileWizard.qml:216
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "I cannot find my provider and I wish to enter it manually:"
+msgstr "Provayderimni topa olmadim va uni qölda kiritmoqçiman:"
+
+#: ../kdedqml/qml/MobileWizard.qml:245
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Select your plan:"
+msgstr "Tarifingizni tanlang:"
+
+#: ../kdedqml/qml/MobileWizard.qml:260
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Selected plan APN (Access Point Name):"
+msgstr "Tanlangan tarif APN (kiriş nuqtasi nomi):"
+
+#: ../kdedqml/qml/MobileWizard.qml:289
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid ""
+"Warning: Selecting an incorrect plan may result in billing issues for your "
+"broadband account or may prevent connectivity.\n"
+"\n"
+"If you are unsure of your plan please ask your provider for your plan's APN."
+msgstr ""
+"Ogohlantiriş: Notöğri tarifni tanlaş hisobingizda tölov muammolariga olib "
+"kelişi yoki ulanişga tösqinlik qilişi mumkin.\n"
+"\n"
+"Agar tarifingizga işonçingiz komil bölmasa, iltimos, provayderingizdan "
+"tarifingizning APN ini sörang."
+
+#: ../kdedqml/qml/MobileWizard.qml:306
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid ""
+"Your mobile broadband connection is configured with the following settings:"
+msgstr "Mobil keng polosali ulanişingiz quyidagi sozlamalar bilan moslandi:"
+
+#: ../kdedqml/qml/MobileWizard.qml:313
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Your Provider:"
+msgstr "Provayderingiz:"
+
+#: ../kdedqml/qml/MobileWizard.qml:329
+#, kde-format
+msgctxt "Mobile Connection Wizard"
+msgid "Your Plan:"
+msgstr "Tarifingiz:"
+
+#: ../kdedqml/qml/MobileWizard.qml:363
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: ../kdedqml/qml/MobileWizard.qml:373
+#, kde-format
+msgctxt "@action:button Go to the previous wizard page"
+msgid "Back"
+msgstr "Orqaga"
+
+#: ../kdedqml/qml/MobileWizard.qml:380
+#, kde-format
+msgctxt "@action:button"
+msgid "Finish"
+msgstr "Yakunlaş"
+
+#: ../kdedqml/qml/MobileWizard.qml:380
+#, kde-format
+msgctxt "@action:button Go to the next wizard page"
+msgid "Next"
+msgstr "Keyingi"
+
+#. i18n: ectx: property (text), widget (QLabel, labelPass)
+#: ../kdedqml/qml/PasswordPrompt.qml:90 passworddialog.ui:92
+#, kde-format
+msgid "Password:"
+msgstr "Parol:"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:42 pindialog.cpp:99
+#, kde-format
+msgid "SIM PIN"
+msgstr "SIM PIN"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:44 pindialog.cpp:101
+#, kde-format
+msgid "SIM PIN2"
+msgstr "SIM PIN2"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:46 pindialog.cpp:103
+#, kde-format
+msgid "Service provider PIN"
+msgstr "Xizmat körsatuvçi PIN kodi"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:48 pindialog.cpp:105
+#, kde-format
+msgid "Network PIN"
+msgstr "Tarmoq PIN kodi"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:50 ../kdedqml/SimUnlockPrompt.cpp:74
+#: pindialog.cpp:107
+#, kde-format
+msgid "PIN"
+msgstr "PIN"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:52 pindialog.cpp:109
+#, kde-format
+msgid "Corporate PIN"
+msgstr "Korporativ PIN"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:54 pindialog.cpp:111
+#, kde-format
+msgid "PH-FSIM PIN"
+msgstr "PH-FSIM PIN"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:56 pindialog.cpp:113
+#, kde-format
+msgid "Network Subset PIN"
+msgstr "Tarmoq qism-töplami PIN kodi"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:59 pindialog.cpp:68
+#, kde-format
+msgid "SIM PUK"
+msgstr "SIM PUK"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:61 pindialog.cpp:70
+#, kde-format
+msgid "SIM PUK2"
+msgstr "SIM PUK2"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:63 pindialog.cpp:72
+#, kde-format
+msgid "Service provider PUK"
+msgstr "Xizmat körsatuvçi PUK kodi"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:65 pindialog.cpp:74
+#, kde-format
+msgid "Network PUK"
+msgstr "Tarmoq PUK kodi"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:67 pindialog.cpp:76
+#, kde-format
+msgid "Corporate PUK"
+msgstr "Korporativ PUK"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:69 pindialog.cpp:78
+#, kde-format
+msgid "PH-FSIM PUK"
+msgstr "PH-FSIM PUK"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:71 pindialog.cpp:80
+#, kde-format
+msgid "Network Subset PUK"
+msgstr "Tarmoq qism-töplami PUK kodi"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:131 pindialog.cpp:84 pindialog.cpp:116
+#, kde-format
+msgid "%1 Unlock Required"
+msgstr "%1 qulfdan çiqariş talab qilinadi"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:136 pindialog.cpp:85 pindialog.cpp:117
+#, kde-format
+msgid ""
+"The mobile broadband device '%1' requires a %2 code before it can be used."
+msgstr ""
+"'%1' mobil aloqa qurilmasidan foydalanişdan oldin %2 kodi talab qilinadi."
+
+#: ../kdedqml/SimUnlockPrompt.cpp:141 ../kdedqml/SimUnlockPrompt.cpp:146
+#: pindialog.cpp:86 pindialog.cpp:118
+#, kde-format
+msgid "%1 code:"
+msgstr "%1 kodi:"
+
+#. i18n: ectx: property (text), widget (QLabel, pinLabel)
+#: ../kdedqml/SimUnlockPrompt.cpp:146 pindialog.cpp:87 pinwidget.ui:153
+#, kde-format
+msgid "New PIN code:"
+msgstr "Yangi PIN kod:"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:151 pindialog.cpp:88
+#, kde-format
+msgid "Re-enter new PIN code:"
+msgstr "Yangi PIN kodni qayta kiriting:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkShowPass)
+#: ../kdedqml/SimUnlockPrompt.cpp:156 pindialog.cpp:89 pinwidget.ui:193
+#, kde-format
+msgid "Show PIN/PUK code"
+msgstr "PIN/PUK kodini körsatiş"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:156 pindialog.cpp:119
+#, kde-format
+msgid "Show PIN code"
+msgstr "PIN kodni körsatiş"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:229 pindialog.cpp:208
+#, kde-format
+msgid "The two PIN codes do not match"
+msgstr "Ikki PIN kod bir-biriga mos kelmaydi"
+
+#: ../kdedqml/SimUnlockPrompt.cpp:234 pindialog.cpp:213
+#, kde-format
+msgid "PUK code too short. It should be 8 digits."
+msgstr "PUK kod juda qisqa. U 8 ta raqam bölişi kerak."
+
+#: ../kdedqml/SimUnlockPrompt.cpp:240 pindialog.cpp:203
+#, kde-format
+msgid "PIN code too short. It should be at least 4 digits."
+msgstr "PIN kod juda qisqa. Kamida 4 ta raqam bölişi kerak."
+
+#: bluetoothmonitor.cpp:77
+#, kde-format
+msgid "Only 'dun' and 'nap' services are supported."
+msgstr "Faqat 'dun' va 'nap' xizmatlari qöllab-quvvatlanadi."
+
+#: connectivitymonitor.cpp:61
+#, kde-format
+msgid "Network authentication"
+msgstr "Tarmoq autentifikatsiyasi"
+
+#: connectivitymonitor.cpp:70
+#, kde-format
+msgid "You need to log into this network"
+msgstr "Uşbu tarmoqqa kirişingiz kerak"
+
+#: connectivitymonitor.cpp:72
+#, kde-format
+msgid "Log in"
+msgstr "Kiriş"
+
+#: connectivitymonitor.cpp:97
+#, kde-format
+msgid "Limited Connectivity"
+msgstr "Çeklangan ulaniş"
+
+#: connectivitymonitor.cpp:98
+#, kde-format
+msgid ""
+"This device appears to be connected to a network but is unable to reach the "
+"Internet."
+msgstr ""
+"Uşbu qurilma tarmoqqa ulangan körinadi, lekin internetga kira olmayapti."
+
+#: modemmonitor.cpp:224
+#, kde-format
+msgctxt "@title Notification for a SIM that could not be unlocked"
+msgid "PIN/PUK unlock error"
+msgstr "PIN/PUK qulfdan çiqarişda xatolik"
+
+#: modemmonitor.cpp:225
+#, kde-format
+msgctxt "@info"
+msgid "Error unlocking modem: %1"
+msgstr "Modemni qulfdan çiqarişda xatolik: %1"
+
+#: notification.cpp:98
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to ConfigFailedReason"
+msgid "The device could not be configured"
+msgstr "Qurilmani sozlab bölmadi"
+
+#: notification.cpp:101
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"ConfigUnavailableReason"
+msgid "IP configuration was unavailable"
+msgstr "IP konfiguratsiyasi mavjud emas edi"
+
+#: notification.cpp:104
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to ConfigExpiredReason"
+msgid "IP configuration expired"
+msgstr "IP konfiguratsiyasi muddati tugadi"
+
+#: notification.cpp:107
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to NoSecretsReason"
+msgid "No secrets were provided"
+msgstr "Maxfiy maʼlumotlar taqdim etilmadi"
+
+#: notification.cpp:110
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"AuthSupplicantDisconnectReason"
+msgid "Authorization supplicant disconnected"
+msgstr "Avtorizatsiya sörovçisi uzildi"
+
+#: notification.cpp:114
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"AuthSupplicantConfigFailedReason"
+msgid "Authorization supplicant's configuration failed"
+msgstr "Avtorizatsiya sörovçisi sozlamasi muvaffaqiyatsiz böldi"
+
+#: notification.cpp:117
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"AuthSupplicantFailedReason"
+msgid "Authorization supplicant failed"
+msgstr "Avtorizatsiya sörovçisi muvaffaqiyatsiz böldi"
+
+#: notification.cpp:120
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"AuthSupplicantTimeoutReason"
+msgid "Authorization supplicant timed out"
+msgstr "Avtorizatsiya sörovçisi kutiş vaqti tugadi"
+
+#: notification.cpp:123
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to PppStartFailedReason"
+msgid "PPP failed to start"
+msgstr "PPP işga tuşmadi"
+
+#: notification.cpp:126
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to PppDisconnectReason"
+msgid "PPP disconnected"
+msgstr "PPP uzildi"
+
+#: notification.cpp:129
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to PppFailedReason"
+msgid "PPP failed"
+msgstr "PPP muvaffaqiyatsiz böldi"
+
+#: notification.cpp:132
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to DhcpStartFailedReason"
+msgid "DHCP failed to start"
+msgstr "DHCP işga tuşmadi"
+
+#: notification.cpp:135
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to DhcpErrorReason"
+msgid "A DHCP error occurred"
+msgstr "DHCP xatoligi yuz berdi"
+
+#: notification.cpp:138
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to DhcpFailedReason"
+msgid "DHCP failed "
+msgstr "DHCP muvaffaqiyatsiz böldi "
+
+#: notification.cpp:141
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"SharedStartFailedReason"
+msgid "The shared service failed to start"
+msgstr "Ulaşilgan xizmat işga tuşmadi"
+
+#: notification.cpp:144
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to SharedFailedReason"
+msgid "The shared service failed"
+msgstr "Ulaşilgan xizmat muvaffaqiyatsiz böldi"
+
+#: notification.cpp:147
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"AutoIpStartFailedReason"
+msgid "The auto IP service failed to start"
+msgstr "Avto IP xizmati işga tuşmadi"
+
+#: notification.cpp:150
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to AutoIpErrorReason"
+msgid "The auto IP service reported an error"
+msgstr "Avto IP xizmati xato haqida xabar berdi"
+
+#: notification.cpp:153
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to AutoIpFailedReason"
+msgid "The auto IP service failed"
+msgstr "Avto IP xizmati muvaffaqiyatsiz böldi"
+
+#: notification.cpp:156
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to ModemBusyReason"
+msgid "The modem is busy"
+msgstr "Modem band"
+
+#: notification.cpp:159
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to ModemNoDialToneReason"
+msgid "The modem has no dial tone"
+msgstr "Modemda teriş signali yöq"
+
+#: notification.cpp:162
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to ModemNoCarrierReason"
+msgid "The modem shows no carrier"
+msgstr "Modemda aloqa yöq"
+
+#: notification.cpp:165
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"ModemDialTimeoutReason"
+msgid "The modem dial timed out"
+msgstr "Modem teriş vaqti tugadi"
+
+#: notification.cpp:168
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to ModemDialFailedReason"
+msgid "The modem dial failed"
+msgstr "Modem terişi muvaffaqiyatsiz böldi"
+
+#: notification.cpp:171
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to ModemInitFailedReason"
+msgid "The modem could not be initialized"
+msgstr "Modemni initsializatsiya qilib bölmadi"
+
+#: notification.cpp:174
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"GsmApnSelectFailedReason"
+msgid "The GSM APN could not be selected"
+msgstr "GSM APN-ni tanlab bölmadi"
+
+#: notification.cpp:177
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to GsmNotSearchingReason"
+msgid "The GSM modem is not searching"
+msgstr "GSM modemi qidirmayapti"
+
+#: notification.cpp:180
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"GsmRegistrationDeniedReason"
+msgid "GSM network registration was denied"
+msgstr "GSM tarmoğida röyxatdan ötiş rad etildi"
+
+#: notification.cpp:183
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"GsmRegistrationTimeoutReason"
+msgid "GSM network registration timed out"
+msgstr "GSM tarmoğida röyxatdan ötiş vaqti tugadi"
+
+#: notification.cpp:186
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"GsmRegistrationFailedReason"
+msgid "GSM registration failed"
+msgstr "GSM röyxatdan ötişi muvaffaqiyatsiz böldi"
+
+#: notification.cpp:189
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"GsmPinCheckFailedReason"
+msgid "The GSM PIN check failed"
+msgstr "GSM PIN tekşiruvi muvaffaqiyatsiz böldi"
+
+#: notification.cpp:192
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to FirmwareMissingReason"
+msgid "Device firmware is missing"
+msgstr "Qurilma mikrodasturi yetişmayapti"
+
+#: notification.cpp:195
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to DeviceRemovedReason"
+msgid "The device was removed"
+msgstr "Qurilma olib taşlandi"
+
+#: notification.cpp:198
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to SleepingReason"
+msgid "The networking system is now sleeping"
+msgstr "Tarmoq tizimi hozirda uyqu rejimida"
+
+#: notification.cpp:201
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"ConnectionRemovedReason"
+msgid "The connection was removed"
+msgstr "Ulaniş olib taşlandi"
+
+#: notification.cpp:206
+#, kde-format
+msgctxt "@info:status Notification when the device failed due to CarrierReason"
+msgid "The cable was disconnected"
+msgstr "Kabel uzildi"
+
+#: notification.cpp:212
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to ModemNotFoundReason"
+msgid "The modem could not be found"
+msgstr "Modem topilmadi"
+
+#: notification.cpp:215
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to BluetoothFailedReason"
+msgid "The bluetooth connection failed or timed out"
+msgstr "Bluetooth ulanişi muvaffaqiyatsiz böldi yoki kutiş vaqti tugadi"
+
+#: notification.cpp:218
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to GsmSimNotInserted"
+msgid "GSM Modem's SIM Card not inserted"
+msgstr "GSM modemining SIM-kartasi solinmagan"
+
+#: notification.cpp:221
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to GsmSimPinRequired"
+msgid "GSM Modem's SIM Pin required"
+msgstr "GSM modemining SIM PIN kodi talab qilinadi"
+
+#: notification.cpp:224
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to GsmSimPukRequired"
+msgid "GSM Modem's SIM Puk required"
+msgstr "GSM modemining SIM PUK kodi talab qilinadi"
+
+#: notification.cpp:227
+#, kde-format
+msgctxt "@info:status Notification when the device failed due to GsmSimWrong"
+msgid "GSM Modem's SIM wrong"
+msgstr "GSM modemining SIM-kartasi notöğri"
+
+#: notification.cpp:230
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to InfiniBandMode"
+msgid "InfiniBand device does not support connected mode"
+msgstr "InfiniBand qurilmasi ulangan rejimni qöllab-quvvatlamaydi"
+
+#: notification.cpp:233
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to DependencyFailed"
+msgid "A dependency of the connection failed"
+msgstr "Ulanişning boğliqligi muvaffaqiyatsiz böldi"
+
+#: notification.cpp:236
+#, kde-format
+msgctxt "@info:status Notification when the device failed due to Br2684Failed"
+msgid "Problem with the RFC 2684 Ethernet over ADSL bridge"
+msgstr "RFC 2684 ADSL orqali Ethernet köprigi bilan boğliq muammo"
+
+#: notification.cpp:239
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"ModemManagerUnavailable"
+msgid "ModemManager not running"
+msgstr "ModemManager işlamayapti"
+
+#: notification.cpp:245
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"SecondaryConnectionFailed"
+msgid "A secondary connection of the base connection failed"
+msgstr "Asosiy ulanişning ikkilamçi ulanişi muvaffaqiyatsiz böldi"
+
+#: notification.cpp:248
+#, kde-format
+msgctxt "@info:status Notification when the device failed due to DcbFcoeFailed"
+msgid "DCB or FCoE setup failed"
+msgstr "DCB yoki FCoE sozlaş muvaffaqiyatsiz böldi"
+
+#: notification.cpp:251
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to TeamdControlFailed"
+msgid "teamd control failed"
+msgstr "teamd boşqaruvi muvaffaqiyatsiz böldi"
+
+#: notification.cpp:254
+#, kde-format
+msgctxt "@info:status Notification when the device failed due to ModemFailed"
+msgid "Modem failed or no longer available"
+msgstr "Modem işdan çiqdi yoki endi mavjud emas"
+
+#: notification.cpp:257
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to ModemAvailable"
+msgid "Modem now ready and available"
+msgstr "Modem endi tayyor va mavjud"
+
+#: notification.cpp:260
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to SimPinIncorrect"
+msgid "The SIM PIN was incorrect"
+msgstr "SIM PIN kodi notöğri edi"
+
+#: notification.cpp:263
+#, kde-format
+msgctxt "@info:status Notification when the device failed due to NewActivation"
+msgid "A new connection activation was enqueued"
+msgstr "Yangi ulanişni faollaştiriş navbatga qöyildi"
+
+#: notification.cpp:266
+#, kde-format
+msgctxt "@info:status Notification when the device failed due to ParentChanged"
+msgid "The device's parent changed"
+msgstr "Qurilmaning asosiy elementi özgardi"
+
+#: notification.cpp:269
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to ParentManagedChanged"
+msgid "The device parent's management changed"
+msgstr "Qurilmaning asosiy elementi boşqaruvi özgardi"
+
+#: notification.cpp:349
+#, kde-format
+msgid "Connection '%1' activated."
+msgstr "'%1' ulanişi faollaştirildi."
+
+#: notification.cpp:377
+#, kde-format
+msgid "Connection '%1' deactivated."
+msgstr "'%1' ulanişi faolsizlantirildi."
+
+#: notification.cpp:436
+#, kde-format
+msgid "VPN connection '%1' activated."
+msgstr "'%1' VPN ulanişi faollaştirildi."
+
+#: notification.cpp:439
+#, kde-format
+msgid "VPN connection '%1' failed to activate."
+msgstr "'%1' VPN ulanişini faollaştirib bölmadi."
+
+#: notification.cpp:442 notification.cpp:452
+#, kde-format
+msgid "VPN connection '%1' deactivated."
+msgstr "'%1' VPN ulanişi faolsizlantirildi."
+
+#: notification.cpp:455
+#, kde-format
+msgid ""
+"VPN connection '%1' was deactivated because the device it was using was "
+"disconnected."
+msgstr ""
+"'%1' VPN ulanişi foydalanayotgan qurilma uzilganligi sababli "
+"faolsizlantirildi."
+
+#: notification.cpp:458
+#, kde-format
+msgid "The service providing the VPN connection '%1' was stopped."
+msgstr "'%1' VPN ulanişini taqdim etuvçi xizmat töxtatildi."
+
+#: notification.cpp:461
+#, kde-format
+msgid "The IP config of the VPN connection '%1', was invalid."
+msgstr "'%1' VPN ulanişining IP konfiguratsiyasi yaroqsiz edi."
+
+#: notification.cpp:464
+#, kde-format
+msgid "The connection attempt to the VPN service timed out."
+msgstr "VPN xizmatiga ulanişga uriniş vaqti tugadi."
+
+#: notification.cpp:467
+#, kde-format
+msgid ""
+"A timeout occurred while starting the service providing the VPN connection "
+"'%1'."
+msgstr ""
+"'%1' VPN ulanişini taqdim etuvçi xizmatni işga tuşirişda kutiş vaqti tugadi."
+
+#: notification.cpp:470
+#, kde-format
+msgid "Starting the service providing the VPN connection '%1' failed."
+msgstr ""
+"'%1' VPN ulanişini taqdim etuvçi xizmatni işga tuşiriş muvaffaqiyatsiz böldi."
+
+#: notification.cpp:473
+#, kde-format
+msgid "Necessary secrets for the VPN connection '%1' were not provided."
+msgstr "'%1' VPN ulanişi uçun zarur maxfiy maʼlumotlar taqdim etilmadi."
+
+#: notification.cpp:476
+#, kde-format
+msgid "Authentication to the VPN server failed."
+msgstr "VPN serveriga autentifikatsiya muvaffaqiyatsiz böldi."
+
+#: notification.cpp:479
+#, kde-format
+msgid "The connection was deleted."
+msgstr "Ulaniş öçirildi."
+
+#: notification.cpp:578
+#, kde-format
+msgid "No Network Connection"
+msgstr "Tarmoq ulanişi yöq"
+
+#: notification.cpp:579
+#, kde-format
+msgid "You are no longer connected to a network."
+msgstr "Siz endi tarmoqqa ulanmagansiz."
+
+#: passworddialog.cpp:54
+#, kde-format
+msgid "Authenticate %1"
+msgstr "%1 autentifikatsiyasidan ötiş"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, PasswordDialog)
+#: passworddialog.ui:26
+#, kde-format
+msgid "Connection Password"
+msgstr "Ulaniş paroli"
+
+#: pindialog.cpp:83 pindialog.cpp:115
+#, kde-format
+msgid "%1 unlock required"
+msgstr "%1 qulfdan çiqariş talab qilinadi"
+
+#: pindialog.cpp:218
+#, kde-format
+msgid "Unknown Error"
+msgstr "Nomalum xato"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, PinWidget)
+#. i18n: ectx: property (text), widget (QLabel, title)
+#: pinwidget.ui:14 pinwidget.ui:47
+#, kde-format
+msgid "SIM PIN unlock required"
+msgstr "SIM PIN qulfdan çiqariş talab qilinadi"
+
+#. i18n: ectx: property (text), widget (QLabel, prompt)
+#: pinwidget.ui:76
+#, no-c-format, kde-format
+msgid ""
+"The mobile broadband device '%1' requires a SIM PIN code before it can be "
+"used."
+msgstr ""
+"'%1' mobil aloqa qurilmasidan foydalanişdan oldin SIM PIN kodi talab "
+"qilinadi."
+
+#. i18n: ectx: property (text), widget (QLabel, pukLabel)
+#: pinwidget.ui:133
+#, kde-format
+msgid "PUK code:"
+msgstr "PUK kodi:"
+
+#. i18n: ectx: property (text), widget (QLabel, pin2Label)
+#: pinwidget.ui:173
+#, kde-format
+msgid "Re-enter PIN code:"
+msgstr "PIN kodni qayta kiriting:"
+
+#: secretagent.cpp:448
+#, kde-format
+msgid "Authentication to %1 failed. Wrong password?"
+msgstr "%1 autentifikatsiyasi muvaffaqiyatsiz böldi. Parol notöğrimi?"

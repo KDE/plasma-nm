@@ -1,0 +1,85 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasmanetworkmanagement-kcm-qml\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-31 00:53+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: kcm.cpp:1010
+#, kde-format
+msgid "Failed to get secrets for %1"
+msgstr "%1 uçun maxfiy maʼlumotlarni olib bölmadi"
+
+#: kcm.cpp:1052
+#, kde-format
+msgid "my_shared_connection"
+msgstr "mening_ulaşilgan_ulanişim"
+
+#: kcm.cpp:1110
+#, kde-format
+msgctxt "@title"
+msgid "New %1 connection"
+msgstr "Yangi %1 ulanişi"
+
+#: kcm.cpp:1158
+#, kde-format
+msgid "Do you want to save changes made to the connection '%1'?"
+msgstr "'%1' ulanişiga kiritilgan özgarişlarni saqlamoqçimisiz?"
+
+#: kcm.cpp:1161
+#, kde-format
+msgctxt "@title:window"
+msgid "Save Changes"
+msgstr "Belgi uslubini özgartiriş"
+
+#: kcm.cpp:1190
+#, kde-format
+msgctxt "Suffix appended to duplicated connection name"
+msgid " (Copy)"
+msgstr " (Nusxa)"
+
+#: kcm.cpp:1213
+#, kde-format
+msgid "VPN connections (%1)"
+msgstr "VPN ulanişlari (%1)"
+
+#: kcm.cpp:1213
+#, kde-format
+msgid "All files (*)"
+msgstr "Barça fayllar (*)"
+
+#: kcm.cpp:1254
+#, kde-format
+msgid "This VPN type cannot be exported."
+msgstr "Uşbu VPN turini eksport qilib bölmaydi."
+
+#: kcm.cpp:1275 kcm.cpp:1282
+#, kde-format
+msgid "The connection is no longer available."
+msgstr "Ulaniş endi mavjud emas."
+
+#: kcm.cpp:1310
+#, kde-format
+msgid "No file was provided"
+msgstr "Fayl taqdim etilmadi"
+
+#: kcm.cpp:1343 kcm.cpp:1352
+#, kde-format
+msgid "Could not read the WireGuard configuration"
+msgstr "WireGuard sozlamalarini öqib bölmadi"
+
+#: kcm.cpp:1391
+#, kde-format
+msgid "Unknown VPN type"
+msgstr "Nomaʼlum VPN turi"

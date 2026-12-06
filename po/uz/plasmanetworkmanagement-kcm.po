@@ -1,0 +1,306 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasmanetworkmanagement-kcm\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-13 01:01+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: kcm.cpp:269
+#, kde-format
+msgid "Import the VPN configuration from \"%1\"?"
+msgstr "\"%1\" dan VPN sozlamalari import qilinsinmi?"
+
+#: kcm.cpp:270 ui/main.qml:374
+#, kde-format
+msgctxt "@title:window"
+msgid "Import VPN Configuration"
+msgstr "VPN sozlamasini import qiliş"
+
+#: kcm.cpp:271
+#, kde-format
+msgid "Import"
+msgstr "Import qiliş"
+
+#: kcm.cpp:278 kcm.cpp:350
+#, kde-format
+msgid "Failed to import VPN connection: %1"
+msgstr "VPN ulanişini import qilib bölmadi: %1"
+
+#: kcm.cpp:281 kcm.cpp:353
+#, kde-format
+msgid "Connection imported."
+msgstr "Ulaniş import qilindi."
+
+#: kcm.cpp:422
+#, kde-format
+msgid "my_shared_connection"
+msgstr "mening_ulaşilgan_ulanişim"
+
+#: kcm.cpp:494
+#, kde-format
+msgid "Export VPN Connection"
+msgstr "VPN ulanişini eksport qiliş"
+
+#: kcm.cpp:514
+#, kde-format
+msgid "Do you want to save changes made to the connection '%1'?"
+msgstr "'%1' ulanişiga kiritilgan özgarişlarni saqlamoqçimisiz?"
+
+#: kcm.cpp:515
+#, kde-format
+msgctxt "@title:window"
+msgid "Save Changes"
+msgstr "Belgi uslubini özgartiriş"
+
+#: kcm.cpp:609
+#, kde-format
+msgid "Import VPN Connection"
+msgstr "VPN ulanişini import qiliş"
+
+#: kcm.cpp:611
+#, kde-format
+msgid "VPN connections (%1)"
+msgstr "VPN ulanişlari (%1)"
+
+#: kcm.cpp:614
+#, kde-format
+msgid "No file was provided"
+msgstr "Fayl taqdim etilmadi"
+
+#: kcm.cpp:682
+#, kde-format
+msgid "Unknown VPN type"
+msgstr "Nomaʼlum VPN turi"
+
+#: kcm.cpp:725
+#, kde-format
+msgctxt "Suffix appended to the name of a duplicated connection"
+msgid " (Copy)"
+msgstr " (Nusxa)"
+
+#: qml/AddConnectionDialog.qml:18
+msgctxt "@title:window"
+msgid "Choose a Connection Type"
+msgstr "Ulaniş turini tanlang"
+
+#: qml/ConfigurationDialog.qml:20
+msgctxt "@title:window"
+msgid "Configuration"
+msgstr "Moslaş"
+
+#: qml/ConfigurationDialog.qml:35
+msgid "General"
+msgstr "Umumiy"
+
+#: qml/ConfigurationDialog.qml:43
+msgid "Ask for PIN on modem detection"
+msgstr "Modem aniqlanganda PIN kodni söraş"
+
+#: qml/ConfigurationDialog.qml:50
+msgid "Show virtual connections"
+msgstr "Virtual ulanişlarni körsatiş"
+
+#: qml/ConfigurationDialog.qml:57
+msgid "Create new connections as system connections"
+msgstr "Yangi ulanişlarni tizim ulanişlari sifatida yaratiş"
+
+#: qml/ConfigurationDialog.qml:62
+msgid "Hotspot"
+msgstr "Hotspot (ulaniş nuqtasi)"
+
+#: qml/ConfigurationDialog.qml:70
+msgctxt "@label Hotspot name"
+msgid "Name:"
+msgstr "Nomi:"
+
+#: qml/ConfigurationDialog.qml:76
+msgctxt "@label Hotspot password"
+msgid "Password:"
+msgstr "Parol:"
+
+#: qml/ConfigurationDialog.qml:95
+msgid "Hotspot name must not be empty"
+msgstr "Kiriş nuqtasi nomi böş bölmasligi kerak"
+
+#: qml/ConfigurationDialog.qml:105
+msgid ""
+"Hotspot password must either be empty or consist of anywhere from 8 up to 64 "
+"characters"
+msgstr ""
+"Kiriş nuqtasi paroli böş bölişi yoki 8 dan 64 tagaça belgidan iborat bölişi "
+"kerak"
+
+#: qml/ConfigurationDialog.qml:106
+msgid ""
+"Hotspot password must either be empty or consist of one of the following:"
+"<ul><li>Exactly 5 or 13 any characters</li><li>Exactly 10 or 26 hexadecimal "
+"characters:<br/>abcdef, ABCDEF or 0-9</li></ul>"
+msgstr ""
+"Kiriş nuqtasi paroli böş bölişi yoki quyidagilardan biridan iborat bölişi "
+"kerak:<ul><li>Aynan 5 yoki 13 ta har qanday belgi</li><li>Aynan 10 yoki 26 "
+"ta ön oltilik belgi:<br/>abcdef, ABCDEF yoki 0-9</li></ul>"
+
+#. i18n is a way to use something pre-exposed to QML.
+#: qml/ConnectionItem.qml:29 ui/ConnectionItem.qml:29
+msgctxt "@label/rich"
+msgid "%1"
+msgstr "%1"
+
+#: qml/ConnectionItem.qml:86 ui/ConnectionItem.qml:82
+msgctxt "@action:inmenu connect to network"
+msgid "Connect"
+msgstr "Ulaniş"
+
+#: qml/ConnectionItem.qml:87 ui/ConnectionItem.qml:83
+msgctxt "@action:inmenu disconnect from network"
+msgid "Disconnect"
+msgstr "Uziş"
+
+#: qml/ConnectionItem.qml:92 ui/ConnectionItem.qml:88
+msgctxt "@info:tooltip"
+msgid "Cannot connect to this network because it was not detected."
+msgstr "Uşbu tarmoqqa ulanib bölmadi, çunki u aniqlanmadi."
+
+#: qml/ConnectionItem.qml:96 ui/ConnectionItem.qml:92
+msgctxt "@action:inmenu duplicate network connection"
+msgid "Duplicate"
+msgstr "Nusxasini yaratiş"
+
+#: qml/ConnectionItem.qml:104 ui/ConnectionItem.qml:100
+msgctxt "@action:inmenu forget network connection"
+msgid "Forget"
+msgstr "Unutiş"
+
+#: qml/ConnectionItem.qml:115 ui/ConnectionItem.qml:111
+msgctxt "@action:inmenu export network connection"
+msgid "Export"
+msgstr "Eksport qiliş"
+
+#: qml/ConnectionItem.qml:129 ui/ConnectionItem.qml:125
+msgctxt "@info:status"
+msgid "Connected"
+msgstr "Ulangan"
+
+#: qml/ConnectionItem.qml:131 ui/ConnectionItem.qml:127
+msgctxt "@info:status"
+msgid "Connecting"
+msgstr "Ulanmoqda"
+
+#: qml/ConnectionItem.qml:133 ui/ConnectionItem.qml:129
+msgctxt "@title:column Available networks"
+msgid "Available"
+msgstr "Mavjud"
+
+#: qml/main.qml:151 ui/main.qml:243
+msgctxt "@action:button"
+msgid "Add new connection"
+msgstr "Yangi ulaniş qöşiş"
+
+#: qml/main.qml:169 ui/main.qml:261
+msgctxt "@action:button"
+msgid "Forget selected connection"
+msgstr "Tanlangan ulanişni esdan çiqariş"
+
+#: qml/main.qml:187 ui/main.qml:279
+msgctxt "@action:button"
+msgid "Export selected connection"
+msgstr "Tanlangan ulanişni eksport qiliş"
+
+#: qml/main.qml:212 ui/main.qml:215
+msgctxt "@action:button"
+msgid "Configure"
+msgstr "Sozlaş"
+
+#: qml/main.qml:240
+msgctxt "@action:button Connect to network"
+msgid "Connect"
+msgstr "Ulaniş"
+
+#: qml/main.qml:246
+msgctxt "@action:button Cancel connecting to network"
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: qml/main.qml:252
+msgctxt "@title:window"
+msgid "Enter Password"
+msgstr "Parolni kiriting"
+
+#: qml/main.qml:258
+msgctxt "@label %1 is the name of the network the user is connecting to"
+msgid "Network: %1"
+msgstr "Tarmoq: %1"
+
+#: qml/main.qml:279
+msgctxt "@label key is a passcode"
+msgid "Password must be a valid WEP key"
+msgstr "Parol yaroqli WEP kaliti bölişi kerak"
+
+#: qml/main.qml:280
+msgctxt "@label password invalid length message"
+msgid "Password must be between 8 and 64 characters"
+msgstr "Parol 8 va 64 belgi orasida bölişi kerak"
+
+#: ui/main.qml:74
+msgctxt "@info"
+msgid "Connection imported."
+msgstr "Ulaniş import qilindi."
+
+#: ui/main.qml:86
+msgid "Connection exported to %1."
+msgstr "Ulaniş %1 ga eksport qilindi."
+
+#: ui/main.qml:92
+msgid "Failed to export VPN connection: %1"
+msgstr "VPN ulanişini eksport qilib bölmadi: %1"
+
+#: ui/main.qml:98
+msgctxt "@info"
+msgid "Failed to import VPN connection: %1"
+msgstr "VPN ulanişini import qilib bölmadi: %1"
+
+#: ui/main.qml:303
+msgctxt "@label:textbox"
+msgid "Connection name:"
+msgstr "Ulaniş nomi:"
+
+#: ui/main.qml:333
+msgctxt "@title:window"
+msgid "Forget Connection"
+msgstr "Ulanişni esda saqlamaslik"
+
+#: ui/main.qml:334
+msgctxt "@info"
+msgid "Do you want to forget the connection '%1'?"
+msgstr "'%1' ulanişini esdan çiqarişni xohlaysizmi?"
+
+#: ui/main.qml:351
+msgctxt "@title:window"
+msgid "Import VPN Connection"
+msgstr "VPN ulanişini import qiliş"
+
+#: ui/main.qml:361
+msgctxt "@title:window"
+msgid "Export VPN Connection"
+msgstr "VPN ulanişini eksport qiliş"
+
+#: ui/main.qml:375
+msgctxt "@info"
+msgid "Import the VPN configuration from \"%1\"?"
+msgstr "\"%1\" dan VPN sozlamalari import qilinsinmi?"
+
+#: ui/main.qml:380
+msgctxt "@action:button"
+msgid "Import"
+msgstr "Import qiliş"

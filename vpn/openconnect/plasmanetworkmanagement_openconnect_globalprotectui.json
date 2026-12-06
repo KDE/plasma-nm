@@ -51,6 +51,7 @@
                 "Name[tr]": "Jan Grulich",
                 "Name[ug]": "Jan Grulich",
                 "Name[uk]": "Jan Grulich",
+                "Name[uz]": "Jan Grulich",
                 "Name[zh_CN]": "Jan Grulich",
                 "Name[zh_TW]": "Jan Grulich"
             }
@@ -104,6 +105,7 @@
         "Description[tr]": "PAN GlobalProtect SSL VPN ile uyumlu",
         "Description[ug]": "GlobalProtect SSL VPN بىلەن ماسلىشىدۇ",
         "Description[uk]": "Сумісний із VPN SSL PAN GlobalProtect",
+        "Description[uz]": "PAN GlobalProtect SSL VPN bilan mos keladi",
         "Description[zh_CN]": "兼容 PAN GlobalProtect SSL VPN",
         "Description[zh_TW]": "與 PAN GlobalProtect SSL VPN 相容",
         "EnabledByDefault": false,
@@ -160,6 +162,7 @@
         "Name[tr]": "PAN küresel koruma (openconnect)",
         "Name[ug]": "PAN Global Protect (openconnect)",
         "Name[uk]": "Загальний захист PAN (openconnect)",
+        "Name[uz]": "PAN Global Protect (openconnect)",
         "Name[zh_CN]": "PAN Global Protect (openconnect)",
         "Name[zh_TW]": "PAN Global Protect 全域保護 (openconnect)",
         "Version": "0.1",

@@ -40,6 +40,7 @@
         "Description[tr]": "Hücresel ağlar yönetimi",
         "Description[ug]": "كۆچمە تور باشقۇرۇش",
         "Description[uk]": "Керування стільниковими мережами",
+        "Description[uz]": "Mobil aloqa tarmoqlarini boşqariş",
         "Description[zh_CN]": "管理移动网络",
         "Description[zh_TW]": "行動網路的管理",
         "FormFactors": [
@@ -87,6 +88,7 @@
         "Name[tr]": "Hücresel Ağ",
         "Name[ug]": "كۆچمە تور",
         "Name[uk]": "Стільникова мережа",
+        "Name[uz]": "Mobil aloqa tarmoği",
         "Name[zh_CN]": "移动网络",
         "Name[zh_TW]": "行動網路"
     },
@@ -136,6 +138,7 @@
     "X-KDE-Keywords[tr]": "mobil,veri,ağ,taşınabilir,cep,hücresel",
     "X-KDE-Keywords[ug]": "mobile,data,networkكۆچمە,سانلىق مەلۇمات,تور",
     "X-KDE-Keywords[uk]": "mobile,data,network,мобільний,дані,мережа",
+    "X-KDE-Keywords[uz]": "mobil,internet,tarmoq",
     "X-KDE-Keywords[zh_CN]": "mobile,data,network,yidong,shuju,wangluo,fengwo,shouji,liuliang,移动,数据,流量,网络,蜂窝,手机",
     "X-KDE-Keywords[zh_TW]": "mobile,data,network,行動,資料,數據,網路",
     "X-KDE-System-Settings-Parent-Category": "network",

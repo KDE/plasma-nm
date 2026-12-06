@@ -51,6 +51,7 @@
                 "Name[tr]": "Jan Grulich",
                 "Name[ug]": "Jan Grulich",
                 "Name[uk]": "Jan Grulich",
+                "Name[uz]": "Jan Grulich",
                 "Name[zh_CN]": "Jan Grulich",
                 "Name[zh_TW]": "Jan Grulich"
             }
@@ -105,6 +106,7 @@
         "Description[tr]": "SSH sunucusuyla uyumlu",
         "Description[ug]": "SSH مۇلازىمېتىرى بىلەن ماسلىشىدۇ",
         "Description[uk]": "Сумісний з сервером SSH",
+        "Description[uz]": "SSH serveri bilan mos keladi",
         "Description[zh_CN]": "兼容 SSH 服务器",
         "Description[zh_TW]": "與 SSH 伺服器相容",
         "EnabledByDefault": false,
@@ -165,6 +167,7 @@
         "Name[tr]": "SSH",
         "Name[ug]": "SSH",
         "Name[uk]": "SSH",
+        "Name[uz]": "SSH",
         "Name[zh_CN]": "SSH",
         "Name[zh_TW]": "SSH",
         "Version": "0.1",

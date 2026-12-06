@@ -51,6 +51,7 @@
                 "Name[tr]": "Jan Grulich",
                 "Name[ug]": "Jan Grulich",
                 "Name[uk]": "Jan Grulich",
+                "Name[uz]": "Jan Grulich",
                 "Name[zh_CN]": "Jan Grulich",
                 "Name[zh_TW]": "Jan Grulich"
             }
@@ -103,6 +104,7 @@
         "Description[tr]": "Microsoft ve diğer SSTP VPN sunucuları ile uyumlu",
         "Description[ug]": "Microsoft ۋە باشقا SSTP VPN مۇلازىمېتىرلىرى بىلەن ماسلىشىدۇ",
         "Description[uk]": "Сумісні з Microsoft та іншими серверами VPN SSTP",
+        "Description[uz]": "Microsoft va boşqa SSTP VPN serverlari bilan mos keladi",
         "Description[zh_CN]": "兼容 Microsoft 和其他 SSTP VPN 服务器",
         "Description[zh_TW]": "與微軟和其他 SSTP VPN 伺服器相容",
         "EnabledByDefault": false,
@@ -159,6 +161,7 @@
         "Name[tr]": "Güvenli Yuva Tünel Protokolü (SSTP)",
         "Name[ug]": "بىخەتەر ئۇلاق قانال كېلىشىمى(SSTP)",
         "Name[uk]": "Протокол тунелювання із безпечними сокетами (SSTP)",
+        "Name[uz]": "Secure Socket Tunneling Protocol (SSTP)",
         "Name[zh_CN]": "安全套接字隧道协议 (SSTP)",
         "Name[zh_TW]": "安全 Socket 通道協定 (SSTP)",
         "Version": "0.1",

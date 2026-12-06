@@ -51,6 +51,7 @@
                 "Name[tr]": "Jan Grulich",
                 "Name[ug]": "Jan Grulich",
                 "Name[uk]": "Jan Grulich",
+                "Name[uz]": "Jan Grulich",
                 "Name[zh_CN]": "Jan Grulich",
                 "Name[zh_TW]": "Jan Grulich"
             }
@@ -103,6 +104,7 @@
         "Description[tr]": "Juniper Network Connect ile uyumlu",
         "Description[ug]": "Juniper Network Connect بىلەن ماسلىشىدۇ",
         "Description[uk]": "Сумісний із Juniper Network Connect",
+        "Description[uz]": "Juniper Network Connect bilan mos keladi",
         "Description[zh_CN]": "兼容 Juniper Network Connect",
         "Description[zh_TW]": "與 Juniper Network Connect 相容",
         "EnabledByDefault": false,
@@ -156,6 +158,7 @@
         "Name[tr]": "Juniper SSL VPN (openconnect)",
         "Name[ug]": "Juniper SSL VPN (openconnect)",
         "Name[uk]": "Juniper SSL VPN (openconnect)",
+        "Name[uz]": "Juniper SSL VPN (openconnect)",
         "Name[zh_CN]": "Juniper SSL VPN (openconnect)",
         "Name[zh_TW]": "Juniper SSL VPN (openconnect)",
         "Version": "0.1",

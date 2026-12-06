@@ -52,6 +52,7 @@
                 "Name[tr]": "KDE Plasma",
                 "Name[ug]": "KDE plasma",
                 "Name[uk]": "Плазма KDE",
+                "Name[uz]": "KDE plasma",
                 "Name[zh_CN]": "KDE plasma",
                 "Name[zh_TW]": "KDE plasma"
             }
@@ -105,6 +106,7 @@
         "Description[tr]": "Fortinet VPN ile uyumlu",
         "Description[ug]": "Fortinet VPN بىلەن ماسلىشىدۇ",
         "Description[uk]": "Сумісний із VPN Fortinet",
+        "Description[uz]": "Fortinet VPN bilan mos keladi",
         "Description[zh_CN]": "兼容 Fortinet VPN ",
         "Description[zh_TW]": "與 Fortinet VPN 相容",
         "EnabledByDefault": false,
@@ -158,6 +160,7 @@
         "Name[tr]": "Fortinet Uyumlu VPN (openconnect)",
         "Name[ug]": "Fortinet بىلەن ماسلىشىدىغان VPN (openconnect)",
         "Name[uk]": "VPN, сумісний з Fortinet (openconnect)",
+        "Name[uz]": "Fortinet mos VPN (openconnect)",
         "Name[zh_CN]": "Fortinet 兼容 VPN (openconnect)",
         "Name[zh_TW]": "與 Fortinet 相容的 VPN (openconnect)",
         "Version": "0.1",

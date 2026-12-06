@@ -53,6 +53,7 @@
                 "Name[tr]": "Lukáš Tinkl",
                 "Name[ug]": "Lukáš Tinkl",
                 "Name[uk]": "Lukáš Tinkl",
+                "Name[uz]": "Lukáš Tinkl",
                 "Name[zh_CN]": "Lukáš Tinkl",
                 "Name[zh_TW]": "Lukáš Tinkl"
             }
@@ -106,6 +107,7 @@
         "Description[tr]": "Cisco AnyConnect SSL VPN ile uyumlu",
         "Description[ug]": "Cisco AnyConnect SSL VPN بىلەن ماسلىشىدۇ",
         "Description[uk]": "VPN, сумісний з Cisco AnyConnect SSL",
+        "Description[uz]": "Cisco AnyConnect SSL VPN bilan mos keladi",
         "Description[zh_CN]": "兼容 Cisco AnyConnect SSL VPN",
         "Description[zh_TW]": "與 Cisco AnyConnect SSL VPN 相容",
         "EnabledByDefault": false,
@@ -161,6 +163,7 @@
         "Name[tr]": "Cisco AnyConnect Uyumlu VPN (openconnect)",
         "Name[ug]": "Cisco AnyConnect بىلەن ماسلىشىدىغان VPN (openconnect)",
         "Name[uk]": "VPN, сумісний з Cisco AnyConnect (openconnect)",
+        "Name[uz]": "Cisco AnyConnect mos VPN (openconnect)",
         "Name[zh_CN]": "Cisco AnyConnect 兼容 VPN (openconnect)",
         "Name[zh_TW]": "與 Cisco AnyConnect 相容的 VPN (openconnect)",
         "Version": "0.1",

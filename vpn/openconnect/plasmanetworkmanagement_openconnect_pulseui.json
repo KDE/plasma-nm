@@ -51,6 +51,7 @@
                 "Name[tr]": "Jan Grulich",
                 "Name[ug]": "Jan Grulich",
                 "Name[uk]": "Jan Grulich",
+                "Name[uz]": "Jan Grulich",
                 "Name[zh_CN]": "Jan Grulich",
                 "Name[zh_TW]": "Jan Grulich"
             }
@@ -103,6 +104,7 @@
         "Description[tr]": "Pulse Connect Secure SSL VPN ile uyumlu",
         "Description[ug]": "Pulse Connect Secure SSL VPN بىلەن ماسلىشىدۇ",
         "Description[uk]": "Сумісний із VPN SSL Pulse Connect Secure",
+        "Description[uz]": "Pulse Connect Secure SSL VPN bilan mos keladi",
         "Description[zh_CN]": "兼容 Pulse Connect Secure SSL VPN",
         "Description[zh_TW]": "與 Pulse Connect Secure SSL VPN 相容",
         "EnabledByDefault": false,
@@ -155,6 +157,7 @@
         "Name[tr]": "Pulse Connect Secure (openconnect)",
         "Name[ug]": "Pulse Connect Secure (openconnect)",
         "Name[uk]": "Pulse Connect Secure (openconnect)",
+        "Name[uz]": "Pulse Connect Secure (openconnect)",
         "Name[zh_CN]": "Pulse Connect Secure (openconnect)",
         "Name[zh_TW]": "Pulse Connect Secure (openconnect)",
         "Version": "0.1",

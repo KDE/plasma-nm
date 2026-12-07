@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-13 01:01+0000\n"
-"PO-Revision-Date: 2026-10-05 17:20+0300\n"
+"PO-Revision-Date: 2026-11-05 10:58+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -158,15 +158,11 @@ msgid "%1"
 msgstr "%1"
 
 #: qml/ConnectionItem.qml:86 ui/ConnectionItem.qml:82
-#, fuzzy
-#| msgid "Connect"
 msgctxt "@action:inmenu connect to network"
 msgid "Connect"
 msgstr "Yhdistä"
 
 #: qml/ConnectionItem.qml:87 ui/ConnectionItem.qml:83
-#, fuzzy
-#| msgid "Disconnect"
 msgctxt "@action:inmenu disconnect from network"
 msgid "Disconnect"
 msgstr "Katkaise yhteys"
@@ -184,25 +180,19 @@ msgstr "Monista"
 #: qml/ConnectionItem.qml:104 ui/ConnectionItem.qml:100
 msgctxt "@action:inmenu forget network connection"
 msgid "Forget"
-msgstr ""
+msgstr "Unohda"
 
 #: qml/ConnectionItem.qml:115 ui/ConnectionItem.qml:111
-#, fuzzy
-#| msgid "Export"
 msgctxt "@action:inmenu export network connection"
 msgid "Export"
 msgstr "Vie"
 
 #: qml/ConnectionItem.qml:129 ui/ConnectionItem.qml:125
-#, fuzzy
-#| msgid "Connected"
 msgctxt "@info:status"
 msgid "Connected"
-msgstr "Yhteydessä"
+msgstr "Yhdistetty"
 
 #: qml/ConnectionItem.qml:131 ui/ConnectionItem.qml:127
-#, fuzzy
-#| msgid "Connecting"
 msgctxt "@info:status"
 msgid "Connecting"
 msgstr "Yhdistetään"
@@ -213,32 +203,24 @@ msgid "Available"
 msgstr "Käytettävissä"
 
 #: qml/main.qml:151 ui/main.qml:243
-#, fuzzy
-#| msgid "Add new connection"
 msgctxt "@action:button"
 msgid "Add new connection"
 msgstr "Lisää uusi yhteys"
 
 #: qml/main.qml:169 ui/main.qml:261
-#, fuzzy
-#| msgid "Export selected connection"
 msgctxt "@action:button"
 msgid "Forget selected connection"
-msgstr "Vie valittu yhteys"
+msgstr "Unohda valittu yhteys"
 
 #: qml/main.qml:187 ui/main.qml:279
-#, fuzzy
-#| msgid "Export selected connection"
 msgctxt "@action:button"
 msgid "Export selected connection"
 msgstr "Vie valittu yhteys"
 
 #: qml/main.qml:212 ui/main.qml:215
-#, fuzzy
-#| msgid "Configuration"
 msgctxt "@action:button"
 msgid "Configure"
-msgstr "Asetus"
+msgstr "Asetukset"
 
 #: qml/main.qml:240
 msgctxt "@action:button Connect to network"
@@ -271,52 +253,37 @@ msgid "Password must be between 8 and 64 characters"
 msgstr "Salasanan pituuden on oltava 8–64 merkkiä"
 
 #: ui/main.qml:74
-#, fuzzy
-#| msgid "Connection imported."
 msgctxt "@info"
 msgid "Connection imported."
 msgstr "Yhteys tuotu."
 
 #: ui/main.qml:86
-#, fuzzy
-#| msgid "Connection imported."
 msgid "Connection exported to %1."
-msgstr "Yhteys tuotu."
+msgstr "Yhteys viety tiedostoon %1."
 
 #: ui/main.qml:92
-#, fuzzy
-#| msgid "Failed to import VPN connection: %1"
 msgid "Failed to export VPN connection: %1"
-msgstr "VPN-yhteyden tuonti epäonnistui: %1"
+msgstr "VPN-yhteyden vienti epäonnistui: %1"
 
 #: ui/main.qml:98
-#, fuzzy
-#| msgid "Failed to import VPN connection: %1"
 msgctxt "@info"
 msgid "Failed to import VPN connection: %1"
 msgstr "VPN-yhteyden tuonti epäonnistui: %1"
 
 #: ui/main.qml:303
-#, fuzzy
-#| msgid "Connection name:"
 msgctxt "@label:textbox"
 msgid "Connection name:"
 msgstr "Yhteyden nimi:"
 
 #: ui/main.qml:333
-#, fuzzy
-#| msgctxt "@title:window"
-#| msgid "Remove Connection"
 msgctxt "@title:window"
 msgid "Forget Connection"
-msgstr "Poista yhteys"
+msgstr "Unohda yhteys"
 
 #: ui/main.qml:334
-#, fuzzy
-#| msgid "Do you want to remove the connection '%1'?"
 msgctxt "@info"
 msgid "Do you want to forget the connection '%1'?"
-msgstr "Haluatko poistaa yhteyden ”%1”?"
+msgstr "Haluatko unohtaa yhteyden ”%1”?"
 
 #: ui/main.qml:351
 msgctxt "@title:window"
@@ -324,15 +291,11 @@ msgid "Import VPN Connection"
 msgstr "Tuo VPN-yhteys"
 
 #: ui/main.qml:361
-#, fuzzy
-#| msgid "Export VPN Connection"
 msgctxt "@title:window"
 msgid "Export VPN Connection"
 msgstr "Vie VPN-yhteys"
 
 #: ui/main.qml:375
-#, fuzzy
-#| msgid "Import the VPN configuration from \"%1\"?"
 msgctxt "@info"
 msgid "Import the VPN configuration from \"%1\"?"
 msgstr "Tuodaanko VPN-määritys tiedostosta ”%1”?"

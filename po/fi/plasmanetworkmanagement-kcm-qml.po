@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-31 00:53+0000\n"
-"PO-Revision-Date: 2026-10-05 17:20+0300\n"
+"PO-Revision-Date: 2026-11-05 11:15+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -31,7 +31,7 @@ msgstr "jaettu_yhteyteni"
 #, kde-format
 msgctxt "@title"
 msgid "New %1 connection"
-msgstr ""
+msgstr "Uusi %1-yhteys"
 
 #: kcm.cpp:1158
 #, kde-format
@@ -63,12 +63,12 @@ msgstr "Kaikki tiedostot (*)"
 #: kcm.cpp:1254
 #, kde-format
 msgid "This VPN type cannot be exported."
-msgstr ""
+msgstr "Tätä VPN-tyyppiä ei voi viedä."
 
 #: kcm.cpp:1275 kcm.cpp:1282
 #, kde-format
 msgid "The connection is no longer available."
-msgstr ""
+msgstr "Yhteys ei ole enää käytettävissä."
 
 #: kcm.cpp:1310
 #, kde-format
@@ -78,7 +78,7 @@ msgstr "Tiedostoa ei annettu"
 #: kcm.cpp:1343 kcm.cpp:1352
 #, kde-format
 msgid "Could not read the WireGuard configuration"
-msgstr ""
+msgstr "WireGuard-määritystä ei voitu lukea."
 
 #: kcm.cpp:1391
 #, kde-format

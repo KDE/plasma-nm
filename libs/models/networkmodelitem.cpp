@@ -289,10 +289,11 @@ NetworkModelItem::ItemType NetworkModelItem::itemType() const
         || m_type == NetworkManager::ConnectionSettings::Bridge //
         || m_type == NetworkManager::ConnectionSettings::Vlan //
         || m_type == NetworkManager::ConnectionSettings::Team //
+        || m_type == NetworkManager::ConnectionSettings::WireGuard //
         || ((NetworkManager::status() == NetworkManager::Connected //
              || NetworkManager::status() == NetworkManager::ConnectedLinkLocal //
              || NetworkManager::status() == NetworkManager::ConnectedSiteOnly)
-            && (m_type == NetworkManager::ConnectionSettings::Vpn || m_type == NetworkManager::ConnectionSettings::WireGuard))) {
+            && m_type == NetworkManager::ConnectionSettings::Vpn)) {
         if (m_connectionPath.isEmpty() && m_type == NetworkManager::ConnectionSettings::Wireless) {
             return NetworkModelItem::AvailableAccessPoint;
         } else {

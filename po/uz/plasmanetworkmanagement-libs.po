@@ -3201,7 +3201,7 @@ msgstr "Loopback interfeysi (%1)"
 #, kde-format
 msgctxt "description of unknown network interface state"
 msgid "Unknown"
-msgstr "Nomalum"
+msgstr "Nomaʼlum"
 
 #: editor/uiutils.cpp:289
 #, kde-format
@@ -3292,7 +3292,7 @@ msgstr "Xatolik: notöğri holat"
 #, kde-format
 msgctxt "The state of the VPN connection is unknown"
 msgid "Unknown"
-msgstr "Nomalum"
+msgstr "Nomaʼlum"
 
 #: editor/uiutils.cpp:342
 #, kde-format
@@ -3340,7 +3340,7 @@ msgstr "Xatolik yuz berdi"
 #, kde-format
 msgctxt "wireless network operation mode"
 msgid "Unknown"
-msgstr "Nomalum"
+msgstr "Nomaʼlum"
 
 #: editor/uiutils.cpp:376
 #, kde-format
@@ -3574,7 +3574,7 @@ msgstr "Analog modem"
 #, kde-format
 msgctxt "Unknown cellular access technology"
 msgid "Unknown"
-msgstr "Nomalum"
+msgstr "Nomaʼlum"
 
 #: editor/uiutils.cpp:522
 #, kde-format
@@ -7624,7 +7624,7 @@ msgstr "NetworkManager 0.9.8 talab qilinadi, %1 topildi."
 #, kde-format
 msgctxt "global connection state"
 msgid "Unknown"
-msgstr "Nomalum"
+msgstr "Nomaʼlum"
 
 #: qml/ConnectionItemDelegate.qml:104
 #, kde-format

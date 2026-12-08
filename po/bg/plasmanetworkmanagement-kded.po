@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 01:02+0000\n"
-"PO-Revision-Date: 2026-05-28 21:34+0200\n"
+"PO-Revision-Date: 2026-12-07 19:19+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -15,74 +15,70 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: ../kdedqml/mobilewizard.cpp:37
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "My country is not listed"
-msgstr ""
+msgstr "Моята страна не е в списъка"
 
 #: ../kdedqml/mobilewizard.cpp:65
-#, fuzzy, kde-format
-#| msgid "No Network Connection"
+#, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "New Mobile Broadband Connection"
-msgstr "Няма мрежова връзка"
+msgstr "Нова мобилна широколентова връзка"
 
 #: ../kdedqml/mobilewizard.cpp:70
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "My plan is not listed…"
-msgstr ""
+msgstr "Моят план не е в списъка…"
 
 #: ../kdedqml/mobilewizard.cpp:246
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Installed GSM device"
-msgstr ""
+msgstr "Инсталирано GSM устройство"
 
 #: ../kdedqml/mobilewizard.cpp:251
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Installed CDMA device"
-msgstr ""
+msgstr "Инсталирано CDMA устройство"
 
 #: ../kdedqml/mobilewizard.cpp:332
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Any GSM device"
-msgstr ""
+msgstr "Всяко GSM устройство"
 
 #: ../kdedqml/mobilewizard.cpp:333
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Any CDMA device"
-msgstr ""
+msgstr "Всяко CDMA устройство"
 
 #: ../kdedqml/mobilewizard.cpp:578
-#, fuzzy, kde-format
-#| msgid "Unknown Error"
+#, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Unknown Provider"
-msgstr "Непозната грешка"
+msgstr "Непознат доставчик"
 
 #: ../kdedqml/mobilewizard.cpp:586
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Default"
-msgstr ""
+msgstr "По подразбиране"
 
 #: ../kdedqml/mobilewizard.cpp:646
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "APN: %1"
-msgstr ""
+msgstr "APN: %1"
 
 #: ../kdedqml/passwordprompt.cpp:54
-#, fuzzy, kde-format
-#| msgctxt "@info:status 'secrets' means the authentication needed for a VPN"
-#| msgid "No secrets were requested"
+#, kde-format
 msgctxt "@info:status"
 msgid "No secrets were requested"
 msgstr "Не бяха изисквани тайни"
@@ -128,7 +124,7 @@ msgstr "Липсват настройки на VPN"
 #: ../kdedqml/passwordprompt.cpp:103
 #, kde-format
 msgid "Cannot ask for the secrets of a %1 connection."
-msgstr ""
+msgstr "Не може да се поискат секретни данни за %1 връзка."
 
 #: ../kdedqml/passwordprompt.cpp:107 passworddialog.cpp:135
 #, kde-format
@@ -144,31 +140,31 @@ msgstr "VPN тайни (%1) диалогов прозорец"
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Set up a Mobile Broadband Connection"
-msgstr ""
+msgstr "Настройка на мобилна широколентова връзка"
 
 #: ../kdedqml/qml/MobileWizard.qml:53
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Choose your Provider's Country"
-msgstr ""
+msgstr "Избор на държава на доставчика"
 
 #: ../kdedqml/qml/MobileWizard.qml:53
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Choose your Provider"
-msgstr ""
+msgstr "Избор на доставчик"
 
 #: ../kdedqml/qml/MobileWizard.qml:53
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Choose your Billing Plan"
-msgstr ""
+msgstr "Избор на тарифен план"
 
 #: ../kdedqml/qml/MobileWizard.qml:53
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Confirm Mobile Broadband Settings"
-msgstr ""
+msgstr "Потвърждение на настройките за мобилен широколентов достъп"
 
 #: ../kdedqml/qml/MobileWizard.qml:72
 #, kde-format
@@ -177,66 +173,70 @@ msgid ""
 "This assistant helps you easily set up a mobile broadband connection to a "
 "cellular (3G) network."
 msgstr ""
+"Този помощник улеснява настройването на мобилна широколентова връзка към "
+"клетъчна (3G) мрежа."
 
 #: ../kdedqml/qml/MobileWizard.qml:80
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "You will need the following information:"
-msgstr ""
+msgstr "Ще ви бъде необходима следната информация:"
 
 #: ../kdedqml/qml/MobileWizard.qml:84
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Your broadband provider's name"
-msgstr ""
+msgstr "Име на вашия доставчик на широколентова връзка"
 
 #: ../kdedqml/qml/MobileWizard.qml:84
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Your broadband billing plan name"
-msgstr ""
+msgstr "Име на вашия тарифен план за широколентова връзка"
 
 #: ../kdedqml/qml/MobileWizard.qml:84
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "(in some cases) Your broadband billing plan APN (Access Point Name)"
 msgstr ""
+"(в някои случаи) APN (име на точка за достъп) на вашия тарифен план за "
+"широколентов достъп"
 
 #: ../kdedqml/qml/MobileWizard.qml:113
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Create a connection for this mobile broadband device:"
-msgstr ""
+msgstr "Създаване на връзка за това мобилно широколентово устройство:"
 
 #: ../kdedqml/qml/MobileWizard.qml:137
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Country List:"
-msgstr ""
+msgstr "Списък с държави:"
 
 #: ../kdedqml/qml/MobileWizard.qml:176
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Select your provider from a list:"
-msgstr ""
+msgstr "Избор на доставчик от списък:"
 
 #: ../kdedqml/qml/MobileWizard.qml:216
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "I cannot find my provider and I wish to enter it manually:"
-msgstr ""
+msgstr "Не мога да намеря своя доставчик и желая да го въведа ръчно:"
 
 #: ../kdedqml/qml/MobileWizard.qml:245
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Select your plan:"
-msgstr ""
+msgstr "Избор на план:"
 
 #: ../kdedqml/qml/MobileWizard.qml:260
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Selected plan APN (Access Point Name):"
-msgstr ""
+msgstr "APN (име на точка за достъп) на избрания план:"
 
 #: ../kdedqml/qml/MobileWizard.qml:289
 #, kde-format
@@ -247,6 +247,11 @@ msgid ""
 "\n"
 "If you are unsure of your plan please ask your provider for your plan's APN."
 msgstr ""
+"Предупреждение: Изборът на неправилен план може да доведе до проблеми с "
+"таксуването на вашия широколентов акаунт или да попречи на свързването.\n"
+"\n"
+"Ако не сте сигурни за вашия план, моля, попитайте вашия доставчик за APN на "
+"вашия план."
 
 #: ../kdedqml/qml/MobileWizard.qml:306
 #, kde-format
@@ -254,42 +259,43 @@ msgctxt "Mobile Connection Wizard"
 msgid ""
 "Your mobile broadband connection is configured with the following settings:"
 msgstr ""
+"Вашата мобилна широколентова връзка е конфигурирана със следните настройки:"
 
 #: ../kdedqml/qml/MobileWizard.qml:313
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Your Provider:"
-msgstr ""
+msgstr "Вашият доставчик:"
 
 #: ../kdedqml/qml/MobileWizard.qml:329
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Your Plan:"
-msgstr ""
+msgstr "Вашият план:"
 
 #: ../kdedqml/qml/MobileWizard.qml:363
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
-msgstr ""
+msgstr "Отказ"
 
 #: ../kdedqml/qml/MobileWizard.qml:373
 #, kde-format
 msgctxt "@action:button Go to the previous wizard page"
 msgid "Back"
-msgstr ""
+msgstr "Назад"
 
 #: ../kdedqml/qml/MobileWizard.qml:380
 #, kde-format
 msgctxt "@action:button"
 msgid "Finish"
-msgstr ""
+msgstr "Приключване"
 
 #: ../kdedqml/qml/MobileWizard.qml:380
 #, kde-format
 msgctxt "@action:button Go to the next wizard page"
 msgid "Next"
-msgstr ""
+msgstr "Следваща"
 
 #. i18n: ectx: property (text), widget (QLabel, labelPass)
 #: ../kdedqml/qml/PasswordPrompt.qml:90 passworddialog.ui:92
@@ -464,20 +470,16 @@ msgstr ""
 "интернет."
 
 #: modemmonitor.cpp:224
-#, fuzzy, kde-format
-#| msgctxt "Title for GSM PIN/PUK unlock error dialog"
-#| msgid "PIN/PUK unlock error"
+#, kde-format
 msgctxt "@title Notification for a SIM that could not be unlocked"
 msgid "PIN/PUK unlock error"
 msgstr "Грешка при отключване на PIN/PUK"
 
 #: modemmonitor.cpp:225
-#, fuzzy, kde-format
-#| msgctxt "Text in GSM PIN/PUK unlock error dialog"
-#| msgid "Error unlocking modem: %1"
+#, kde-format
 msgctxt "@info"
 msgid "Error unlocking modem: %1"
-msgstr "Грешка при отключване на модем:%1"
+msgstr "Грешка при отключване на модема: %1"
 
 #: notification.cpp:98
 #, kde-format

@@ -234,7 +234,7 @@ msgid ""
 "you are unsure what value to use, contact your system administrator."
 msgstr ""
 "Wenn Schlüsselrichtung verwendet wird, muss das Gegenteil der VPN-"
-"Gegenstelle verwendet werden. Wenn die Gegenstelle z. B. „1“ verwendet, muss "
+"Gegenstelle verwendet werden. Wenn die Gegenstelle z. B. „1“ verwendet, muss "
 "diese Verbindung „0“ verwenden. Bei Unklarheit über den zu verwendenden Wert "
 "fragen Sie den Systemverwalter."
 

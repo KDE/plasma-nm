@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-23 03:50+0000\n"
+"POT-Creation-Date: 2026-12-09 03:15+0000\n"
 "PO-Revision-Date: 2025-02-28 10:21-0600\n"
 "Last-Translator: A S Alam <aman@punlinux.org>\n"
 "Language-Team: pa\n"
@@ -5285,7 +5285,7 @@ msgstr "ਹੋਰ"
 msgid "Import a saved configuration file"
 msgstr "ਸੰਭਾਲੀ ਹੋਈ ਸੰਰਚਨਾ ਫਾਇਲ ਇੰਪੋਰਟ ਕਰੋ"
 
-#: models/networkmodelitem.cpp:342
+#: models/networkmodelitem.cpp:343
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip real user name is not available"
 #| msgid "Not Available"
@@ -5293,7 +5293,7 @@ msgctxt "@title:column header for list of available network connections"
 msgid "Available"
 msgstr "ਉਪਲੱਬਧ ਨਹੀਂ"
 
-#: models/networkmodelitem.cpp:348
+#: models/networkmodelitem.cpp:349
 #, fuzzy, kde-format
 #| msgctxt "infiniband transport mode"
 #| msgid "Connected"
@@ -5301,7 +5301,7 @@ msgctxt "@title:column header for list of connected network connections"
 msgid "Connected"
 msgstr "ਕਨੈਕਟ ਹੈ"
 
-#: models/networkmodelitem.cpp:350
+#: models/networkmodelitem.cpp:351
 #, kde-format
 msgctxt ""
 "@title:column header for list of previously connected network connections"

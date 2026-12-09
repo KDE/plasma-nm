@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-23 03:50+0000\n"
+"POT-Creation-Date: 2026-12-09 03:15+0000\n"
 "PO-Revision-Date: 2026-06-09 22:11+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -5419,19 +5419,19 @@ msgstr "Egyéb"
 msgid "Import a saved configuration file"
 msgstr "Importálás mentett beállítófájlból"
 
-#: models/networkmodelitem.cpp:342
+#: models/networkmodelitem.cpp:343
 #, kde-format
 msgctxt "@title:column header for list of available network connections"
 msgid "Available"
 msgstr "Elérhető"
 
-#: models/networkmodelitem.cpp:348
+#: models/networkmodelitem.cpp:349
 #, kde-format
 msgctxt "@title:column header for list of connected network connections"
 msgid "Connected"
 msgstr "Kapcsolódva"
 
-#: models/networkmodelitem.cpp:350
+#: models/networkmodelitem.cpp:351
 #, kde-format
 msgctxt ""
 "@title:column header for list of previously connected network connections"

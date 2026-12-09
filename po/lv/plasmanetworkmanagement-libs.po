@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:02+0000\n"
+"POT-Creation-Date: 2026-12-09 01:09+0000\n"
 "PO-Revision-Date: 2026-08-16 00:13+0300\n"
 "Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -7782,19 +7782,19 @@ msgstr "Cits"
 msgid "Import a saved configuration file"
 msgstr "Importēt saglabātu konfigurācijas datni"
 
-#: models/networkmodelitem.cpp:342
+#: models/networkmodelitem.cpp:343
 #, kde-format
 msgctxt "@title:column header for list of available network connections"
 msgid "Available"
 msgstr "Pieejamie"
 
-#: models/networkmodelitem.cpp:348
+#: models/networkmodelitem.cpp:349
 #, kde-format
 msgctxt "@title:column header for list of connected network connections"
 msgid "Connected"
 msgstr "Savienotie"
 
-#: models/networkmodelitem.cpp:350
+#: models/networkmodelitem.cpp:351
 #, kde-format
 msgctxt ""
 "@title:column header for list of previously connected network connections"

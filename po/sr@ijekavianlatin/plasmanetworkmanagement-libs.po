@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasmanetworkmanagement-libs\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:02+0000\n"
+"POT-Creation-Date: 2026-12-09 01:09+0000\n"
 "PO-Revision-Date: 2026-11-14 16:15+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -7639,19 +7639,19 @@ msgstr "Drugo"
 msgid "Import a saved configuration file"
 msgstr "Uvezi sačuvani postavni fajl"
 
-#: models/networkmodelitem.cpp:342
+#: models/networkmodelitem.cpp:343
 #, kde-format
 msgctxt "@title:column header for list of available network connections"
 msgid "Available"
 msgstr "Dostupne"
 
-#: models/networkmodelitem.cpp:348
+#: models/networkmodelitem.cpp:349
 #, kde-format
 msgctxt "@title:column header for list of connected network connections"
 msgid "Connected"
 msgstr "Povezane"
 
-#: models/networkmodelitem.cpp:350
+#: models/networkmodelitem.cpp:351
 #, kde-format
 msgctxt ""
 "@title:column header for list of previously connected network connections"

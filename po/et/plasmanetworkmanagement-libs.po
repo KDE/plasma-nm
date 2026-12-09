@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:02+0000\n"
+"POT-Creation-Date: 2026-12-09 01:09+0000\n"
 "PO-Revision-Date: 2020-09-28 13:49+0200\n"
 "Last-Translator: Mihkel Tõnnov <mihhkel@gmail.com>\n"
 "Language-Team: Estonian <>\n"
@@ -7889,7 +7889,7 @@ msgstr "Muu"
 msgid "Import a saved configuration file"
 msgstr "Impordi salvestatud seadistusfail"
 
-#: models/networkmodelitem.cpp:342
+#: models/networkmodelitem.cpp:343
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip real user name is not available"
 #| msgid "Not Available"
@@ -7897,7 +7897,7 @@ msgctxt "@title:column header for list of available network connections"
 msgid "Available"
 msgstr "Pole saadaval"
 
-#: models/networkmodelitem.cpp:348
+#: models/networkmodelitem.cpp:349
 #, fuzzy, kde-format
 #| msgctxt "infiniband transport mode"
 #| msgid "Connected"
@@ -7905,7 +7905,7 @@ msgctxt "@title:column header for list of connected network connections"
 msgid "Connected"
 msgstr "Ühendatud"
 
-#: models/networkmodelitem.cpp:350
+#: models/networkmodelitem.cpp:351
 #, kde-format
 msgctxt ""
 "@title:column header for list of previously connected network connections"

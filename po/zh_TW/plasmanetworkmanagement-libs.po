@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:02+0000\n"
-"PO-Revision-Date: 2026-12-02 19:10+0900\n"
+"POT-Creation-Date: 2026-12-09 01:09+0000\n"
+"PO-Revision-Date: 2026-12-09 00:01+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -4189,8 +4189,7 @@ msgid "New Connection"
 msgstr "新增連線"
 
 #: editorqml/qml/CreateConnectionDialog.qml:84
-#, fuzzy, kde-format
-#| msgid "Connection name:"
+#, kde-format
 msgctxt "@label"
 msgid "Connection name:"
 msgstr "連線名稱："
@@ -4232,8 +4231,7 @@ msgid "Wired"
 msgstr "有線"
 
 #: editorqml/qml/dialogs/WiredPage.qml:29
-#, fuzzy, kde-format
-#| msgid "802.1x Security"
+#, kde-format
 msgctxt "@title"
 msgid "802.1x Security"
 msgstr "802.1x 安全性"
@@ -4257,8 +4255,7 @@ msgid "Wi-Fi Security"
 msgstr "無線安全性"
 
 #: editorqml/qml/generalSettings/AdvancedPermissionsDialog.qml:18
-#, fuzzy, kde-format
-#| msgid "Allowed Users"
+#, kde-format
 msgctxt "@title:window"
 msgid "Allowed Users"
 msgstr "允許的使用者"
@@ -4282,8 +4279,7 @@ msgid "No"
 msgstr "否"
 
 #: editorqml/qml/ipv4/IPv4Advance.qml:18
-#, fuzzy, kde-format
-#| msgid "Advanced IPv4 Settings"
+#, kde-format
 msgctxt "@title:window"
 msgid "Advanced IPv4 Settings"
 msgstr "進階 IPv4 設定"
@@ -4326,8 +4322,7 @@ msgid ""
 msgstr ""
 
 #: editorqml/qml/ipv4/IPv4Routes.qml:18
-#, fuzzy, kde-format
-#| msgid "Edit IPv4 Routes"
+#, kde-format
 msgctxt "@title:window"
 msgid "Edit IPv4 Routes"
 msgstr "編輯 IPv4 路由"
@@ -4451,8 +4446,7 @@ msgstr ""
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:162
 #: editorqml/qml/ipv6/IPv6Settings.qml:165
-#, fuzzy, kde-format
-#| msgid "Addresses"
+#, kde-format
 msgctxt "@title:group"
 msgid "Addresses"
 msgstr "地址"
@@ -4462,8 +4456,7 @@ msgstr "地址"
 #: editorqml/qml/ipv6/IPv6Settings.qml:293
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:91
 #: editorqml/qml/wifisecurity/DnsList.qml:91
-#, fuzzy, kde-format
-#| msgid "Add"
+#, kde-format
 msgctxt "@action:button Add an entry"
 msgid "Add"
 msgstr "新增"
@@ -4526,8 +4519,7 @@ msgid "Move Down"
 msgstr "下移"
 
 #: editorqml/qml/ipv6/IPv6Routes.qml:18
-#, fuzzy, kde-format
-#| msgid "Edit IPv6 Routes"
+#, kde-format
 msgctxt "@title:window"
 msgid "Edit IPv6 Routes"
 msgstr "編輯 IPv6 路由"
@@ -4853,8 +4845,7 @@ msgstr "密碼"
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:49 editorqml/qml/vpn/l2tp/L2tpIpsec.qml:86
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:54
-#, fuzzy, kde-format
-#| msgid "Certificates (TLS)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Certificates (TLS)"
 msgstr "憑證 (TLS)"
@@ -5163,8 +5154,7 @@ msgstr "任何"
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:139
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:121
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:148
-#, fuzzy, kde-format
-#| msgid "128 bit"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "128 bit"
 msgstr "128 位元"
@@ -5172,8 +5162,7 @@ msgstr "128 位元"
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:139
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:121
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:148
-#, fuzzy, kde-format
-#| msgid "40 bit"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "40 bit"
 msgstr "40 位元"
@@ -5349,11 +5338,10 @@ msgid "Which VPN the gateway speaks. All of these are handled by openconnect."
 msgstr ""
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "Disconnect"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Cisco AnyConnect"
-msgstr "斷線"
+msgstr "Cisco AnyConnect"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
 #, kde-format
@@ -5386,11 +5374,10 @@ msgid "Fortinet SSL VPN"
 msgstr "Fortinet SSL VPN"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "SSH VPN"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Array SSL VPN"
-msgstr "SSH VPN"
+msgstr "Array SSL VPN"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:75
 #, kde-format
@@ -5410,12 +5397,12 @@ msgstr "使用者代理："
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:95
 #, kde-format
 msgid "CSD Wrapper Script:"
-msgstr ""
+msgstr "CSD 包裝文稿："
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:117
 #, kde-format
 msgid "Allow Cisco Secure Desktop trojan"
-msgstr ""
+msgstr "允許 Cisco 安全桌面的特洛依木馬"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:119
 #, kde-format
@@ -5437,8 +5424,7 @@ msgid ""
 msgstr ""
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item:inlistbox report the real operating system"
 msgid "Default"
 msgstr "預設"
@@ -5471,13 +5457,13 @@ msgstr "Mac OS X"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Android"
-msgstr ""
+msgstr "Android"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Apple iOS"
-msgstr ""
+msgstr "Apple iOS"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:142
 #, kde-format
@@ -5485,10 +5471,9 @@ msgid "Reported Version:"
 msgstr "回報的版本："
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:152
-#, fuzzy, kde-format
-#| msgid "VPNC Authentication"
+#, kde-format
 msgid "Certificate Authentication"
-msgstr "VPNC 認證"
+msgstr "憑證認證"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:175
 #, kde-format
@@ -5533,8 +5518,7 @@ msgid "Token Mode:"
 msgstr "權杖模式："
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
-#, fuzzy, kde-format
-#| msgid "Disabled"
+#, kde-format
 msgctxt "@item:inlistbox no software token"
 msgid "Disabled"
 msgstr "已關閉"
@@ -5589,7 +5573,7 @@ msgstr "重試"
 #: editorqml/qml/vpn/openconnect/OpenconnectWebAuth.qml:139
 #, kde-format
 msgid "Confirm PIN:"
-msgstr ""
+msgstr "確認 PIN 碼："
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:38
 #, kde-format
@@ -5861,8 +5845,7 @@ msgid "HMAC Authentication:"
 msgstr "HMAC 認證："
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:525
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Default"
 msgstr "預設"
@@ -5934,8 +5917,7 @@ msgid "Server"
 msgstr "伺服器"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:607
-#, fuzzy, kde-format
-#| msgid "Client"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Client"
 msgstr "用戶端"
@@ -6203,15 +6185,13 @@ msgid "Certificate:"
 msgstr "憑證："
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "Certificate/private key"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Certificate/private key"
 msgstr "憑證/私密金鑰"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "Certificate/ssh-agent"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Certificate/ssh-agent"
 msgstr "憑證/ssh 代理程式"
@@ -6223,15 +6203,13 @@ msgid "Smartcard"
 msgstr "智慧卡"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "EAP"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "EAP"
 msgstr "EAP"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "EAP-TTLS"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "EAP-TTLS"
 msgstr "EAP-TTLS"
@@ -6579,10 +6557,9 @@ msgstr "為所有使用者儲存祕密（不加密）"
 
 #: editorqml/qml/vpn/wireguard/Wireguard.qml:20
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:26
-#, fuzzy, kde-format
-#| msgid "This password is not required"
+#, kde-format
 msgid "This secret is not required"
-msgstr "不需要密碼"
+msgstr "不需要這個秘密"
 
 #: editorqml/qml/vpn/wireguard/Wireguard.qml:36
 #, kde-format
@@ -6637,8 +6614,7 @@ msgid "Peer %1"
 msgstr "對等連線 %1"
 
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:172
-#, fuzzy, kde-format
-#| msgid "Add new Peer"
+#, kde-format
 msgctxt "@action:button"
 msgid "Add new Peer"
 msgstr "新增對等連線"
@@ -6650,8 +6626,7 @@ msgid "Remove this Peer"
 msgstr "移除此對等連線"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:27
-#, fuzzy, kde-format
-#| msgid "Connection"
+#, kde-format
 msgctxt "@title:group"
 msgid "Connection"
 msgstr "連線"
@@ -6663,22 +6638,19 @@ msgid "Infrastructure"
 msgstr "基礎結構"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
-#, fuzzy, kde-format
-#| msgid "Ad-hoc"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Ad-hoc"
 msgstr "Ad-hoc"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
-#, fuzzy, kde-format
-#| msgid "Access Point"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Access Point"
 msgstr "存取點（AP）"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:90
-#, fuzzy, kde-format
-#| msgid "Advanced"
+#, kde-format
 msgctxt "@title:group"
 msgid "Advanced"
 msgstr "進階"
@@ -6706,15 +6678,13 @@ msgid "Automatic"
 msgstr "自動"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
-#, fuzzy, kde-format
-#| msgid "A (5 GHz)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "A (5 GHz)"
 msgstr "A (5 GHz)"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
-#, fuzzy, kde-format
-#| msgid "B/G (2.4 GHz)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "B/G (2.4 GHz)"
 msgstr "B/G (2.4 GHz)"
@@ -6786,8 +6756,7 @@ msgid "*.der *.pem *.crt *.cer"
 msgstr "*.der *.pem *.crt *.cer"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:133
-#, fuzzy, kde-format
-#| msgid "Automatic"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Automatic"
 msgstr "自動"
@@ -6888,8 +6857,7 @@ msgid "Shared Key"
 msgstr "共享金鑰"
 
 #: editorqml/qml/wifisecurity/DnsList.qml:15
-#, fuzzy, kde-format
-#| msgid "DNS Servers"
+#, kde-format
 msgctxt "@title:window"
 msgid "DNS Servers"
 msgstr "域名伺服器"
@@ -7033,7 +7001,7 @@ msgstr "前置字串"
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:74
 #, kde-format
 msgid "Choose a Passkey"
-msgstr ""
+msgstr "選擇 Passkey"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:76
 #, kde-format
@@ -7051,10 +7019,9 @@ msgid "New PIN Required"
 msgstr "需要新 PIN 碼"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:84
-#, fuzzy, kde-format
-#| msgid "Not Required"
+#, kde-format
 msgid "Change PIN Required"
-msgstr "不需要"
+msgstr "需要變更 PIN 碼"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:87
 #, kde-format
@@ -7074,7 +7041,7 @@ msgstr "再輕觸一次您的安全性金鑰來完成請求。"
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:109
 #, kde-format
 msgid "Enter the PIN for your security key"
-msgstr ""
+msgstr "輸入您的安全性金鑰的 PIN 碼"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:111
 #, kde-format
@@ -7084,7 +7051,7 @@ msgstr "為您的安全性金鑰設定新的 PIN 碼"
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:113
 #, kde-format
 msgid "Change PIN for your security key"
-msgstr ""
+msgstr "變更您的安全性金鑰的 PIN 碼"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:123
 #, kde-format
@@ -7122,22 +7089,22 @@ msgstr ""
 #, kde-format
 msgid ""
 "Authenticator removed during verification. Please reinsert and try again"
-msgstr ""
+msgstr "認證器在驗證時被移除了。請重新插入再試一次"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:135
 #, kde-format
 msgid "Authenticator doesn't have resident key support"
-msgstr ""
+msgstr "認證器不支援常駐金鑰 (resident key)"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:137
 #, kde-format
 msgid "Authenticator missing user verification"
-msgstr ""
+msgstr "認證器缺乏使用者驗證"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:139
 #, kde-format
 msgid "Authenticator missing Large Blob support"
-msgstr ""
+msgstr "認證器缺乏大型 blob 的支援"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:141
 #, kde-format
@@ -7206,12 +7173,10 @@ msgstr "確定"
 #, kde-format
 msgctxt "@action:button"
 msgid "Close"
-msgstr ""
+msgstr "關閉"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:217
-#, fuzzy, kde-format
-#| msgctxt "@action:button Cancel connecting to network"
-#| msgid "Cancel"
+#, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
 msgstr "取消"
@@ -7284,11 +7249,10 @@ msgid "Failed to add connection %1"
 msgstr "新增連線 %1 失敗"
 
 #: handler.cpp:398 handler.cpp:429
-#, fuzzy, kde-format
-#| msgid "Connection %1 has been added"
+#, kde-format
 msgctxt "@info:status"
 msgid "Connection %1 has been added"
-msgstr "連線 %1 已被新增"
+msgstr "連線 %1 已新增"
 
 #: handler.cpp:468
 #, kde-format
@@ -7309,11 +7273,10 @@ msgid "Failed to forget %1"
 msgstr "遺忘 %1 失敗"
 
 #: handler.cpp:653
-#, fuzzy, kde-format
-#| msgid "Connection %1 has been removed"
+#, kde-format
 msgctxt "@info:status"
 msgid "Connection %1 has been forgotten"
-msgstr "連線 %1 已被移除"
+msgstr "連線 %1 已被忘記"
 
 #: handler.cpp:672
 #, kde-format
@@ -7322,11 +7285,10 @@ msgid "Failed to update connection %1"
 msgstr "更新連線 %1 失敗"
 
 #: handler.cpp:679
-#, fuzzy, kde-format
-#| msgid "Connection %1 has been updated"
+#, kde-format
 msgctxt "@info:status"
 msgid "Connection %1 has been updated"
-msgstr "連線 %1 已被更新"
+msgstr "連線 %1 已更新"
 
 #: handler.cpp:885
 #, kde-format
@@ -7427,19 +7389,19 @@ msgstr "其他"
 msgid "Import a saved configuration file"
 msgstr "匯入已儲存的設定檔"
 
-#: models/networkmodelitem.cpp:342
+#: models/networkmodelitem.cpp:343
 #, kde-format
 msgctxt "@title:column header for list of available network connections"
 msgid "Available"
 msgstr "可使用"
 
-#: models/networkmodelitem.cpp:348
+#: models/networkmodelitem.cpp:349
 #, kde-format
 msgctxt "@title:column header for list of connected network connections"
 msgid "Connected"
 msgstr "已連線"
 
-#: models/networkmodelitem.cpp:350
+#: models/networkmodelitem.cpp:351
 #, kde-format
 msgctxt ""
 "@title:column header for list of previously connected network connections"
@@ -7535,15 +7497,13 @@ msgid "Unknown"
 msgstr "未知"
 
 #: qml/ConnectionItemDelegate.qml:104
-#, fuzzy, kde-format
-#| msgid "Disconnect"
+#, kde-format
 msgctxt "@action:button disconnect from network"
 msgid "Disconnect"
 msgstr "斷線"
 
 #: qml/ConnectionItemDelegate.qml:111
-#, fuzzy, kde-format
-#| msgid "Configure"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure"
 msgstr "設定"
@@ -7555,11 +7515,10 @@ msgid "Forget"
 msgstr "遺忘"
 
 #: qml/ConnectionItemDelegate.qml:148
-#, fuzzy, kde-format
-#| msgid "Connected to %1"
+#, kde-format
 msgctxt "@title:window"
 msgid "Connect to %1"
-msgstr "已連線到 %1"
+msgstr "連線到 %1"
 
 #: qml/ForgetConnectionDialog.qml:15
 #, kde-format

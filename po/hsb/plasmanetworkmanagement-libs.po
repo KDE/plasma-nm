@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:02+0000\n"
+"POT-Creation-Date: 2026-12-09 01:09+0000\n"
 "PO-Revision-Date: 2021-11-03 17:13+0100\n"
 "Last-Translator: Edward Wornar <edi.werner@gmx.de>\n"
 "Language-Team: Upper Sorbian <kde-i18n-doc@kde.org>\n"
@@ -7505,7 +7505,7 @@ msgstr "Druhe zwiski"
 msgid "Import a saved configuration file"
 msgstr ""
 
-#: models/networkmodelitem.cpp:342
+#: models/networkmodelitem.cpp:343
 #, fuzzy, kde-format
 #| msgctxt "description of unavailable network interface state"
 #| msgid "Unavailable"
@@ -7513,7 +7513,7 @@ msgctxt "@title:column header for list of available network connections"
 msgid "Available"
 msgstr "Njepřistupny"
 
-#: models/networkmodelitem.cpp:348
+#: models/networkmodelitem.cpp:349
 #, fuzzy, kde-format
 #| msgctxt "infiniband transport mode"
 #| msgid "Connected"
@@ -7521,7 +7521,7 @@ msgctxt "@title:column header for list of connected network connections"
 msgid "Connected"
 msgstr "Zwjazany"
 
-#: models/networkmodelitem.cpp:350
+#: models/networkmodelitem.cpp:351
 #, kde-format
 msgctxt ""
 "@title:column header for list of previously connected network connections"

@@ -141,6 +141,7 @@ void PasswordDialog::initializeUi()
                 if (shortName == QLatin1String("openconnect")) {
                     QAbstractButton *button = m_ui->buttonBox->button(QDialogButtonBox::Ok);
                     m_ui->buttonBox->removeButton(button);
+                    setMaximumWidth(QWIDGETSIZE_MAX);
                 }
 
                 setFocusProxy(m_vpnWidget);

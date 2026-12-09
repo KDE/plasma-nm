@@ -220,6 +220,9 @@ int OpenconnectAuthWorkerThread::openWebEngineP(__attribute__((unused)) struct o
 
     Q_EMIT openWebEngine(loginUri, &waitForWebEngineFinish);
     waitForWebEngineFinish.acquire();
+    if (*m_userDecidedToQuit) {
+        return OC_FORM_RESULT_CANCELLED;
+    }
 
     return 0;
 }

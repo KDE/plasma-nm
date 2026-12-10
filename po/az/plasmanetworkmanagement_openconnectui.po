@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 00:15+0000\n"
+"POT-Creation-Date: 2026-12-10 03:02+0000\n"
 "PO-Revision-Date: 2025-05-28 17:14+0400\n"
 "Last-Translator: linux <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -27,13 +27,13 @@ msgstr "Proqrama giriş açarlarını işə salmaq mümkün olmadı: %1"
 msgid "Contacting host, please wait…"
 msgstr "Qovşaq ilə bağlantı qurulur, gözləyin..."
 
-#: openconnectauth.cpp:786
+#: openconnectauth.cpp:784
 #, kde-format
 msgctxt "Verb, to proceed with login"
 msgid "Login"
 msgstr "Giriş"
 
-#: openconnectauth.cpp:848
+#: openconnectauth.cpp:846
 #, kde-format
 msgid ""
 "Check failed for certificate from VPN server \"%1\".\n"
@@ -44,7 +44,7 @@ msgstr ""
 "Səbəb: %2\n"
 "Sertifikatı istənilən halda qəbul etmək?"
 
-#: openconnectauth.cpp:943
+#: openconnectauth.cpp:941
 #, kde-format
 msgid "Connection attempt was unsuccessful."
 msgstr "Qoşulma cəhdi uğursiz oldu."

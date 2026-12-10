@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 00:15+0000\n"
+"POT-Creation-Date: 2026-12-10 03:02+0000\n"
 "PO-Revision-Date: 2026-07-15 22:40+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -32,13 +32,13 @@ msgstr "Software-tokena hasieratzea huts egin du: %1"
 msgid "Contacting host, please wait…"
 msgstr "Ostalariarekin konektatzen, itxaron mesedez..."
 
-#: openconnectauth.cpp:786
+#: openconnectauth.cpp:784
 #, kde-format
 msgctxt "Verb, to proceed with login"
 msgid "Login"
 msgstr "Ireki saioa"
 
-#: openconnectauth.cpp:848
+#: openconnectauth.cpp:846
 #, kde-format
 msgid ""
 "Check failed for certificate from VPN server \"%1\".\n"
@@ -49,7 +49,7 @@ msgstr ""
 "Arrazoia: %2\n"
 "Onartu hala ere?"
 
-#: openconnectauth.cpp:943
+#: openconnectauth.cpp:941
 #, kde-format
 msgid "Connection attempt was unsuccessful."
 msgstr "Konexio saiakera ez da burutu"

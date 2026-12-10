@@ -7,8 +7,6 @@ target_sources(kcm_cellular_network PRIVATE
     cellularnetworksettings.cpp
 )
 target_link_libraries(kcm_cellular_network PRIVATE
-    Qt::Gui
-    Qt::Quick
     Qt::Qml
     Plasma::Plasma
     KF6::I18n

@@ -265,18 +265,12 @@ target_link_libraries(plasmanm_editorqml
           Qt6::Network
           Qt6::Qml
           KF6::NetworkManagerQt
-          KF6::ModemManagerQt
           QCoro6::Core
           QCoro6::DBus
       PRIVATE
-          Qt6::Quick
           OpenSSL::Crypto
           Qt6Keychain::Qt6Keychain
           KF6::I18n
-          KF6::KIOWidgets
-          KF6::Notifications
-          KF6::Solid
-          KF6::WindowSystem
           plasmanm_internal
 )
  

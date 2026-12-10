@@ -3,9 +3,6 @@
 
 kcmutils_add_qml_kcm(kcm_mobile_wifi SOURCES wifisettings.cpp)
 target_link_libraries(kcm_mobile_wifi PRIVATE
-    Qt::DBus
-    Qt::Gui
-    Qt::Quick
     Qt::Qml
     KF6::I18n
     KF6::NetworkManagerQt

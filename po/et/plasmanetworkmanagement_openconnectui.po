@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 03:00+0000\n"
+"POT-Creation-Date: 2026-12-10 01:04+0000\n"
 "PO-Revision-Date: 2019-10-30 19:58+0200\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -28,13 +28,13 @@ msgstr "Tarkvaralise pääsmiku initsialiseerimine nurjus: %1"
 msgid "Contacting host, please wait…"
 msgstr "Ühendumine masinaga, palun oota..."
 
-#: openconnectauth.cpp:786
+#: openconnectauth.cpp:784
 #, kde-format
 msgctxt "Verb, to proceed with login"
 msgid "Login"
 msgstr "Logi sisse"
 
-#: openconnectauth.cpp:848
+#: openconnectauth.cpp:846
 #, kde-format
 msgid ""
 "Check failed for certificate from VPN server \"%1\".\n"
@@ -45,7 +45,7 @@ msgstr ""
 "Põhjus: %2\n"
 "Kas seda siiski aktsepteerida?"
 
-#: openconnectauth.cpp:943
+#: openconnectauth.cpp:941
 #, kde-format
 msgid "Connection attempt was unsuccessful."
 msgstr "Katse ühendust luua nurjus."

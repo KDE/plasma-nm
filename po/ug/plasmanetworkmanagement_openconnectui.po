@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasmanm_openconnectui\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 03:00+0000\n"
+"POT-Creation-Date: 2026-12-10 01:04+0000\n"
 "PO-Revision-Date: 2026-10-03 19:03-0400\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -28,13 +28,13 @@ msgstr "يۇمشاق دېتال پەرمان تاختىسىنى دەسلەپلە
 msgid "Contacting host, please wait…"
 msgstr "مۇلازىمېتىر بىلەن ئالاقىلىشىۋاتىدۇ، سەل كۈتۈڭ…"
 
-#: openconnectauth.cpp:786
+#: openconnectauth.cpp:784
 #, kde-format
 msgctxt "Verb, to proceed with login"
 msgid "Login"
 msgstr "تىزىمغا كىر"
 
-#: openconnectauth.cpp:848
+#: openconnectauth.cpp:846
 #, kde-format
 msgid ""
 "Check failed for certificate from VPN server \"%1\".\n"
@@ -45,7 +45,7 @@ msgstr ""
 "سەۋەبى: %2\n"
 "بۇ گۇۋاھنامىگە قوشۇلۇۋېرەمدۇ؟"
 
-#: openconnectauth.cpp:943
+#: openconnectauth.cpp:941
 #, kde-format
 msgid "Connection attempt was unsuccessful."
 msgstr "باغلىنىشنى سىناش مۇۋەپپەقىيەتلىك بولمىدى."

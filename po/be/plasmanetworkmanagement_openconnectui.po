@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fc57ad16a28d02dea100ceb1c60de14e\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 03:00+0000\n"
+"POT-Creation-Date: 2026-12-10 01:04+0000\n"
 "PO-Revision-Date: 2024-10-25 20:20\n"
 "Last-Translator: Antikruk <nashtlumach@gmail.com>\n"
 "Language-Team: Belarusian\n"
@@ -32,13 +32,13 @@ msgstr "Не ўдалося ініцыялізаваць праграмны то
 msgid "Contacting host, please wait…"
 msgstr "Спроба сувязі з хостам, пачакайце…"
 
-#: openconnectauth.cpp:786
+#: openconnectauth.cpp:784
 #, kde-format
 msgctxt "Verb, to proceed with login"
 msgid "Login"
 msgstr "Лагін"
 
-#: openconnectauth.cpp:848
+#: openconnectauth.cpp:846
 #, kde-format
 msgid ""
 "Check failed for certificate from VPN server \"%1\".\n"
@@ -49,7 +49,7 @@ msgstr ""
 " Прычына: %2\n"
 " Усё роўна прыняць?"
 
-#: openconnectauth.cpp:943
+#: openconnectauth.cpp:941
 #, kde-format
 msgid "Connection attempt was unsuccessful."
 msgstr "Спроба злучэння скончылася няўдала."

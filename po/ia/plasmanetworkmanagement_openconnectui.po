@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 03:00+0000\n"
+"POT-Creation-Date: 2026-12-10 01:04+0000\n"
 "PO-Revision-Date: 2026-04-01 11:26+0200\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
@@ -27,13 +27,13 @@ msgstr "Il falleva a initialisar token de software: %1"
 msgid "Contacting host, please wait…"
 msgstr "Contingente hospite, pro favor attende..."
 
-#: openconnectauth.cpp:786
+#: openconnectauth.cpp:784
 #, kde-format
 msgctxt "Verb, to proceed with login"
 msgid "Login"
 msgstr "Accesso de identification"
 
-#: openconnectauth.cpp:848
+#: openconnectauth.cpp:846
 #, kde-format
 msgid ""
 "Check failed for certificate from VPN server \"%1\".\n"
@@ -44,7 +44,7 @@ msgstr ""
 "Motivation: %2\n"
 "Tu accepta lo de omne modo?"
 
-#: openconnectauth.cpp:943
+#: openconnectauth.cpp:941
 #, kde-format
 msgid "Connection attempt was unsuccessful."
 msgstr "Tentativa de connexion esseva sin successo"

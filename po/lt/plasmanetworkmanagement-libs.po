@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: l 10n\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 01:09+0000\n"
-"PO-Revision-Date: 2026-11-15 01:55+0200\n"
+"PO-Revision-Date: 2026-12-09 13:30+0200\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
 "Language: lt\n"
@@ -4342,8 +4342,7 @@ msgid "Wi-Fi Security"
 msgstr "Belaidžio (Wi-Fi) saugumas"
 
 #: editorqml/qml/generalSettings/AdvancedPermissionsDialog.qml:18
-#, fuzzy, kde-format
-#| msgid "Allowed Users"
+#, kde-format
 msgctxt "@title:window"
 msgid "Allowed Users"
 msgstr "Leidžiami naudotojai"
@@ -4355,22 +4354,19 @@ msgid "Automatic"
 msgstr "Automatinė"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:131
-#, fuzzy, kde-format
-#| msgid "Yes"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Yes"
 msgstr "Taip"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:131
-#, fuzzy, kde-format
-#| msgid "No"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "No"
 msgstr "Ne"
 
 #: editorqml/qml/ipv4/IPv4Advance.qml:18
-#, fuzzy, kde-format
-#| msgid "Advanced IPv4 Settings"
+#, kde-format
 msgctxt "@title:window"
 msgid "Advanced IPv4 Settings"
 msgstr "Išplėstinės IPv4 nuostatos"
@@ -4417,8 +4413,7 @@ msgstr ""
 "„0“ išjungia patikrinimą, o „-1“ leidžia spręsti NetworkManager."
 
 #: editorqml/qml/ipv4/IPv4Routes.qml:18
-#, fuzzy, kde-format
-#| msgid "Edit IPv4 Routes"
+#, kde-format
 msgctxt "@title:window"
 msgid "Edit IPv4 Routes"
 msgstr "Taisyti IPv4 maršrutus"
@@ -4460,8 +4455,7 @@ msgstr "Šalinti"
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:26
 #: editorqml/qml/ipv6/IPv6Settings.qml:26
-#, fuzzy, kde-format
-#| msgid "Method:"
+#, kde-format
 msgctxt "@label"
 msgid "Method:"
 msgstr "Metodas:"
@@ -4524,8 +4518,7 @@ msgstr ""
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:129
 #: editorqml/qml/ipv6/IPv6Settings.qml:132
-#, fuzzy, kde-format
-#| msgid "Route Metric:"
+#, kde-format
 msgctxt "@label"
 msgid "Route Metric:"
 msgstr "Maršruto metrika:"
@@ -4549,8 +4542,7 @@ msgstr ""
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:162
 #: editorqml/qml/ipv6/IPv6Settings.qml:165
-#, fuzzy, kde-format
-#| msgid "Addresses"
+#, kde-format
 msgctxt "@title:group"
 msgid "Addresses"
 msgstr "Adresai"
@@ -4560,8 +4552,7 @@ msgstr "Adresai"
 #: editorqml/qml/ipv6/IPv6Settings.qml:293
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:91
 #: editorqml/qml/wifisecurity/DnsList.qml:91
-#, fuzzy, kde-format
-#| msgid "Add"
+#, kde-format
 msgctxt "@action:button Add an entry"
 msgid "Add"
 msgstr "Pridėti"
@@ -4571,8 +4562,7 @@ msgstr "Pridėti"
 #: editorqml/qml/ipv6/IPv6Settings.qml:301
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:105
 #: editorqml/qml/wifisecurity/DnsList.qml:105
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button Remove an entry"
 msgid "Remove"
 msgstr "Šalinti"
@@ -4611,8 +4601,7 @@ msgstr "Paieškos domenai"
 #: editorqml/qml/ipv4/SearchDomainList.qml:107
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:113
 #: editorqml/qml/wifisecurity/DnsList.qml:113
-#, fuzzy, kde-format
-#| msgid "Move Up"
+#, kde-format
 msgctxt "@action:button Move an entry up"
 msgid "Move Up"
 msgstr "Pakelti"
@@ -4620,15 +4609,13 @@ msgstr "Pakelti"
 #: editorqml/qml/ipv4/SearchDomainList.qml:120
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:126
 #: editorqml/qml/wifisecurity/DnsList.qml:126
-#, fuzzy, kde-format
-#| msgid "Move Down"
+#, kde-format
 msgctxt "@action:button Move an entry down"
 msgid "Move Down"
 msgstr "Nuleisti"
 
 #: editorqml/qml/ipv6/IPv6Routes.qml:18
-#, fuzzy, kde-format
-#| msgid "Edit IPv6 Routes"
+#, kde-format
 msgctxt "@title:window"
 msgid "Edit IPv6 Routes"
 msgstr "Taisyti IPv6 maršrutus"
@@ -4677,8 +4664,7 @@ msgid "Ignored"
 msgstr "Nepaisomas"
 
 #: editorqml/qml/ipv6/IPv6Settings.qml:115
-#, fuzzy, kde-format
-#| msgid "Privacy:"
+#, kde-format
 msgctxt "@label"
 msgid "Privacy:"
 msgstr "Privatumas:"
@@ -4960,16 +4946,14 @@ msgstr "Pasirinkite tapatybės nustatymo veikseną."
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:49 editorqml/qml/vpn/openvpn/Openvpn.qml:54
 #: editorqml/qml/vpn/ssh/Ssh.qml:143
-#, fuzzy, kde-format
-#| msgid "Password"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Password"
 msgstr "Slaptažodis"
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:49 editorqml/qml/vpn/l2tp/L2tpIpsec.qml:86
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:54
-#, fuzzy, kde-format
-#| msgid "Certificates (TLS)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Certificates (TLS)"
 msgstr "Liudijimai (TLS)"
@@ -5085,8 +5069,7 @@ msgid "Type:"
 msgstr "Tipas:"
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:86
-#, fuzzy, kde-format
-#| msgid "Pre-shared Key (PSK)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Pre-shared Key (PSK)"
 msgstr "Iš anksto bendrinamas raktas (PSK)"
@@ -5291,8 +5274,7 @@ msgstr "Bet kokia"
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:139
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:121
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:148
-#, fuzzy, kde-format
-#| msgid "128 bit"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "128 bit"
 msgstr "128 bitai"
@@ -5300,8 +5282,7 @@ msgstr "128 bitai"
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:139
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:121
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:148
-#, fuzzy, kde-format
-#| msgid "40 bit"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "40 bit"
 msgstr "40 bitų"
@@ -5487,50 +5468,43 @@ msgstr ""
 "Kuriais VPN gali bendrauti tinklų sietuvas. Visus šiuos apdoroja openconnect."
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "Cisco AnyConnect"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Cisco AnyConnect"
 msgstr "Cisco AnyConnect"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "Juniper Network Connect"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Juniper Network Connect"
 msgstr "Juniper Network Connect"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "PAN Global Protect"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "PAN Global Protect"
 msgstr "PAN Global Protect"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "Pulse Connect Secure"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Pulse Connect Secure"
 msgstr "Pulse Connect Secure"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "F5 BIG-IP SSL VPN"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "F5 BIG-IP SSL VPN"
 msgstr "F5 BIG-IP SSL VPN"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "Fortinet SSL VPN"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Fortinet SSL VPN"
 msgstr "Fortinet SSL VPN"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "Array SSL VPN"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Array SSL VPN"
 msgstr "Array SSL VPN"
@@ -5590,43 +5564,37 @@ msgid "Default"
 msgstr "Numatytoji"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
-#, fuzzy, kde-format
-#| msgid "GNU/Linux"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "GNU/Linux"
 msgstr "GNU/Linux"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
-#, fuzzy, kde-format
-#| msgid "GNU/Linux 64-bit"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "GNU/Linux 64-bit"
 msgstr "GNU/Linux 64-bitų"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
-#, fuzzy, kde-format
-#| msgid "Windows"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Windows"
 msgstr "Windows"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
-#, fuzzy, kde-format
-#| msgid "Mac OS X"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Mac OS X"
 msgstr "Mac OS X"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
-#, fuzzy, kde-format
-#| msgid "Android"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Android"
 msgstr "Android"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
-#, fuzzy, kde-format
-#| msgid "Apple iOS"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Apple iOS"
 msgstr "Apple iOS"
@@ -5690,36 +5658,31 @@ msgid "Disabled"
 msgstr "Išjungtas"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
-#, fuzzy, kde-format
-#| msgid "RSA SecurID — read from ~/.stokenrc"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "RSA SecurID — read from ~/.stokenrc"
 msgstr "RSA SecurID – skaitomas iš ~/.stokenrc"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
-#, fuzzy, kde-format
-#| msgid "RSA SecurID — manually entered"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "RSA SecurID — manually entered"
 msgstr "RSA SecurID – įvedamas rankiniu būdu"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
-#, fuzzy, kde-format
-#| msgid "TOTP — manually entered"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "TOTP — manually entered"
-msgstr "TOTP – įvedamas rankiniu būud"
+msgstr "TOTP – įvedamas rankiniu būdu"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
-#, fuzzy, kde-format
-#| msgid "HOTP — manually entered"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "HOTP — manually entered"
 msgstr "HOTP – įvedamas rankiniu būdu"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
-#, fuzzy, kde-format
-#| msgid "Yubikey"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Yubikey"
 msgstr "Yubikey"
@@ -5756,15 +5719,13 @@ msgstr ""
 "ovpn.corp.com:1194:udp)."
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:54
-#, fuzzy, kde-format
-#| msgid "Static Key"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Static Key"
 msgstr "Statinis raktas"
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:54
-#, fuzzy, kde-format
-#| msgid "Password with Certificates (TLS)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Password with Certificates (TLS)"
 msgstr "Slaptažodis su liudijimais (TLS)"
@@ -5823,8 +5784,7 @@ msgstr ""
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:525
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:617
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:650
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "None"
 msgstr "Nėra"
@@ -6027,8 +5987,7 @@ msgid "HMAC Authentication:"
 msgstr "HMAC tapatybės nustatymas:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:525
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Default"
 msgstr "Numatytasis"
@@ -6094,15 +6053,13 @@ msgid "Remote peer certificate nsCert designation:"
 msgstr "Nuotolinio lygiarangio liudijimo nsCert paskyrimas:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:607
-#, fuzzy, kde-format
-#| msgid "Server"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Server"
 msgstr "Serveris"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:607
-#, fuzzy, kde-format
-#| msgid "Client"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Client"
 msgstr "Klientas"
@@ -6148,8 +6105,7 @@ msgid "Proxy Type:"
 msgstr "Įgaliotojo serverio tipas:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:758
-#, fuzzy, kde-format
-#| msgid "Not Required"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Not Required"
 msgstr "Nebūtinas"
@@ -6265,15 +6221,13 @@ msgid "Prefix:"
 msgstr "Priešdėlis:"
 
 #: editorqml/qml/vpn/ssh/Ssh.qml:143
-#, fuzzy, kde-format
-#| msgid "SSH Agent"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "SSH Agent"
 msgstr "SSH agentas"
 
 #: editorqml/qml/vpn/ssh/Ssh.qml:143
-#, fuzzy, kde-format
-#| msgid "Key authentication"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Key authentication"
 msgstr "Tapatybės nustatymas raktu"
@@ -6375,53 +6329,46 @@ msgid "Certificate:"
 msgstr "Liudijimas:"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "Certificate/private key"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Certificate/private key"
 msgstr "Liudijimas/privatusis raktas"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "Certificate/ssh-agent"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Certificate/ssh-agent"
 msgstr "Liudijimas/ssh-agent"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "Smartcard"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Smartcard"
 msgstr "Lustinė kortelė"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "EAP"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "EAP"
 msgstr "EAP"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "EAP-TTLS"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "EAP-TTLS"
 msgstr "EAP-TTLS"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "Preshared key:"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Pre-shared key"
-msgstr "Iš anksto bendrinamas raktas:"
+msgstr "Iš anksto bendrinamas raktas"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:90
-#, fuzzy, kde-format
-#| msgid "Unknown"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Unknown (%1)"
-msgstr "Nežinoma"
+msgstr "Nežinomas (%1)"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:144
 #, kde-format
@@ -6429,15 +6376,14 @@ msgid "The PIN is asked for when the connection is activated."
 msgstr "PIN kodo bus prašoma, kai ryšys bus aktyvuotas."
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:164
-#, fuzzy, kde-format
-#| msgid "Preshared key:"
+#, kde-format
 msgid "Pre-shared key:"
 msgstr "Iš anksto bendrinamas raktas:"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:182
 #, kde-format
 msgid "The pre-shared key must be at least 20 characters long."
-msgstr ""
+msgstr "Iš anksto bendrinamas raktas privalo būti bent 20 simbolių ilgio."
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:190
 #, kde-format
@@ -6492,8 +6438,7 @@ msgid "PIN:"
 msgstr "PIN kodas:"
 
 #: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:38
-#, fuzzy, kde-format
-#| msgid "Preshared key:"
+#, kde-format
 msgctxt "@label:textbox password label for the pre-shared key"
 msgid "Pre-shared key:"
 msgstr "Iš anksto bendrinamas raktas:"
@@ -6830,36 +6775,31 @@ msgid "Remove this Peer"
 msgstr "Šalinti šį lygiarangį"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:27
-#, fuzzy, kde-format
-#| msgid "Connection"
+#, kde-format
 msgctxt "@title:group"
 msgid "Connection"
 msgstr "Ryšys"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
-#, fuzzy, kde-format
-#| msgid "Infrastructure"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Infrastructure"
 msgstr "Infrastruktūra"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
-#, fuzzy, kde-format
-#| msgid "Ad-hoc"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Ad-hoc"
 msgstr "Laikinasis (Ad-hoc)"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
-#, fuzzy, kde-format
-#| msgid "Access Point"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Access Point"
 msgstr "Prieigos taškas"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:90
-#, fuzzy, kde-format
-#| msgid "Advanced"
+#, kde-format
 msgctxt "@title:group"
 msgid "Advanced"
 msgstr "Išplėstiniai"
@@ -6887,15 +6827,13 @@ msgid "Automatic"
 msgstr "Automatinė"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
-#, fuzzy, kde-format
-#| msgid "A (5 GHz)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "A (5 GHz)"
 msgstr "A (5 GHz)"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
-#, fuzzy, kde-format
-#| msgid "B/G (2.4 GHz)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "B/G (2.4 GHz)"
 msgstr "B/G (2.4 GHz)"
@@ -6967,22 +6905,19 @@ msgid "*.der *.pem *.crt *.cer"
 msgstr "*.der *.pem *.crt *.cer"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:133
-#, fuzzy, kde-format
-#| msgid "Automatic"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Automatic"
 msgstr "Automatinis"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:133
-#, fuzzy, kde-format
-#| msgid "Version 0"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Version 0"
 msgstr "Versija 0"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:133
-#, fuzzy, kde-format
-#| msgid "Version 1"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Version 1"
 msgstr "Versija 1"
@@ -7007,47 +6942,41 @@ msgstr "Raktai (*.der *.pem *.p12 *.key)"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
-#, fuzzy, kde-format
-#| msgid "TLS"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "TLS"
 msgstr "TLS"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
-#, fuzzy, kde-format
-#| msgid "PWD"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "PWD"
 msgstr "PWD"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
-#, fuzzy, kde-format
-#| msgid "FAST"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "FAST"
 msgstr "FAST"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
-#, fuzzy, kde-format
-#| msgid "Tunneled TLS (TTLS)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Tunneled TLS (TTLS)"
 msgstr "Tuneliuotas TLS (TTLS)"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
-#, fuzzy, kde-format
-#| msgid "Protected EAP (PEAP)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Protected EAP (PEAP)"
 msgstr "Apsaugotas EAP (PEAP)"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
-#, fuzzy, kde-format
-#| msgid "LEAP"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "LEAP"
 msgstr "LEAP"
@@ -7067,22 +6996,19 @@ msgid "Key index:"
 msgstr "Rakto indeksas:"
 
 #: editorqml/qml/wifisecurity/authentication/WepKey.qml:44
-#, fuzzy, kde-format
-#| msgid "Open System"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Open System"
 msgstr "Atviroji sistema"
 
 #: editorqml/qml/wifisecurity/authentication/WepKey.qml:44
-#, fuzzy, kde-format
-#| msgid "Shared Key"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Shared Key"
 msgstr "Bendrinamas raktas"
 
 #: editorqml/qml/wifisecurity/DnsList.qml:15
-#, fuzzy, kde-format
-#| msgid "DNS Servers"
+#, kde-format
 msgctxt "@title:window"
 msgid "DNS Servers"
 msgstr "DNS serveriai"

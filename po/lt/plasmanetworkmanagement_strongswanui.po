@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: l 10n\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-26 01:06+0000\n"
-"PO-Revision-Date: 2026-08-30 00:13+0300\n"
+"PO-Revision-Date: 2026-12-09 13:33+0200\n"
 "Last-Translator: Moo\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
 "Language: lt\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: strongswanauth.cpp:62
 #, kde-format
@@ -33,11 +33,10 @@ msgid "Private Key Password:"
 msgstr "Privačiojo rakto slaptažodis:"
 
 #: strongswanauth.cpp:66
-#, fuzzy, kde-format
-#| msgid "Private key:"
+#, kde-format
 msgctxt "@label:textbox password label for the pre-shared key"
 msgid "Pre-shared key:"
-msgstr "Privatusis raktas:"
+msgstr "Iš anksto bendrinamas raktas:"
 
 #: strongswanauth.cpp:68
 #, kde-format
@@ -132,10 +131,9 @@ msgstr "EAP-TTLS"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbMethod)
 #: strongswanprop.ui:129
-#, fuzzy, kde-format
-#| msgid "Private key:"
+#, kde-format
 msgid "Pre-shared key"
-msgstr "Privatusis raktas:"
+msgstr "Iš anksto bendrinamas raktas"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: strongswanprop.ui:166
@@ -229,16 +227,15 @@ msgid "A list of proposals for ESP separated by \";\""
 msgstr "Sąrašas pasiūlymų, skirtų ESP, atskirtas „;“"
 
 #: strongswanwidget.cpp:52
-#, fuzzy, kde-format
-#| msgid "Private key:"
+#, kde-format
 msgid "Pre-shared key:"
-msgstr "Privatusis raktas:"
+msgstr "Iš anksto bendrinamas raktas:"
 
 #: strongswanwidget.cpp:177
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Unknown (%1)"
-msgstr ""
+msgstr "Nežinomas (%1)"
 
 #~ msgid "Store"
 #~ msgstr "Saugoti"

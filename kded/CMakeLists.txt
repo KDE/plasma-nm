@@ -40,7 +40,6 @@ target_link_libraries(kded_networkmanagement
     KF6::DBusAddons
     KF6::I18n
     KF6::Notifications
-    KF6::Service
     KF6::Solid
     KF6::WindowSystem
     KF6::KIOGui

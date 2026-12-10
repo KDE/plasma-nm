@@ -25,10 +25,7 @@ target_link_libraries(kcm_networkmanagement_qml
         plasmanm_internal
         plasmanm_editor
         plasmanm_editorqml
-        KF6::KCMUtils
         KF6::KCMUtilsQuick
         KF6::I18n
         KF6::Notifications
-        KF6::Service
-        Qt::Quick
 )

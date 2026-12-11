@@ -91,8 +91,9 @@ FormCard.FormCardPage {
 
     Kirigami.Dialog {
         id: qrDialog
+        anchors.centerIn: Controls.Overlay.overlay
+
         title: i18n("Wi-Fi QR Code")
-        standardButtons: Kirigami.Dialog.Close
 
         onOpened: generateQrCode()
         onClosed: qrCodeString = ""

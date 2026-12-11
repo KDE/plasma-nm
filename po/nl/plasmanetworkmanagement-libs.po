@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 03:15+0000\n"
+"POT-Creation-Date: 2026-12-11 03:16+0000\n"
 "PO-Revision-Date: 2026-09-08 11:25+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -589,13 +589,13 @@ msgstr "Lichtkrant"
 
 #: editor/connectiondetails.cpp:234 editor/connectiondetails.cpp:241
 #: editor/uiutils.cpp:218 editorqml/qml/components/Vpn.qml:32
-#: networkstatus.cpp:190
+#: networkstatus.cpp:193
 #, kde-format
 msgid "VPN"
 msgstr "VPN"
 
 #: editor/connectiondetails.cpp:240 models/creatableconnectionsmodel.cpp:254
-#: models/creatableconnectionsmodel.cpp:256 networkstatus.cpp:212
+#: models/creatableconnectionsmodel.cpp:256 networkstatus.cpp:215
 #, kde-format
 msgid "WireGuard"
 msgstr "WireGuard"
@@ -5282,45 +5282,45 @@ msgctxt ""
 msgid "Previously Used, Unavailable"
 msgstr "Eerder gebruikt, niet beschikbaar"
 
-#: networkstatus.cpp:126
+#: networkstatus.cpp:129
 #, kde-format
 msgctxt ""
 "A network device is connected, but there is only link-local connectivity"
 msgid "Connected"
 msgstr "Verbonden"
 
-#: networkstatus.cpp:129
+#: networkstatus.cpp:132
 #, kde-format
 msgctxt ""
 "A network device is connected, but there is only site-local connectivity"
 msgid "Connected"
 msgstr "Verbonden"
 
-#: networkstatus.cpp:132
+#: networkstatus.cpp:135
 #, kde-format
 msgctxt "A network device is connected, with global network connectivity"
 msgid "Connected"
 msgstr "Verbonden"
 
-#: networkstatus.cpp:135
+#: networkstatus.cpp:138
 #, kde-format
 msgctxt "Networking is inactive and all devices are disabled"
 msgid "Inactive"
 msgstr "Inactief"
 
-#: networkstatus.cpp:138
+#: networkstatus.cpp:141
 #, kde-format
 msgctxt "There is no active network connection"
 msgid "Disconnected"
 msgstr "Verbinding verbroken"
 
-#: networkstatus.cpp:141
+#: networkstatus.cpp:144
 #, kde-format
 msgctxt "Network connections are being cleaned up"
 msgid "Disconnecting"
 msgstr "Verbinding wordt verbroken..."
 
-#: networkstatus.cpp:144
+#: networkstatus.cpp:147
 #, kde-format
 msgctxt ""
 "A network device is connecting to a network and there is no other available "
@@ -5328,43 +5328,43 @@ msgctxt ""
 msgid "Connecting"
 msgstr "Bezig met verbinden"
 
-#: networkstatus.cpp:218
+#: networkstatus.cpp:221
 #, kde-format
 msgid "Connecting to %1"
 msgstr "Verbinden met %1"
 
-#: networkstatus.cpp:222
+#: networkstatus.cpp:225
 #, kde-format
 msgid "Connected to %1 (no connectivity)"
 msgstr "Verbonden met %1 (geen verbinding)"
 
-#: networkstatus.cpp:225
+#: networkstatus.cpp:228
 #, kde-format
 msgid "Connected to %1 (limited connectivity)"
 msgstr "Verbonden met %1 (beperkte verbinding)"
 
-#: networkstatus.cpp:228
+#: networkstatus.cpp:231
 #, kde-format
 msgid "Connected to %1 (log in required)"
 msgstr "Verbonden met %1 (aanmelden vereist)"
 
-#: networkstatus.cpp:231
+#: networkstatus.cpp:234
 #, kde-format
 msgid "Connected to %1"
 msgstr "Verbonden met %1"
 
-#: networkstatus.cpp:256
+#: networkstatus.cpp:259
 #, kde-format
 msgctxt "@info:status"
 msgid "NetworkManager service is not running"
 msgstr "NetworkManager-service is niet actief"
 
-#: networkstatus.cpp:261
+#: networkstatus.cpp:264
 #, kde-format
 msgid "NetworkManager 0.9.8 required, found %1."
 msgstr "NetworkManager 0.9.8 vereist, gevonden %1."
 
-#: networkstatus.cpp:264
+#: networkstatus.cpp:267
 #, kde-format
 msgctxt "global connection state"
 msgid "Unknown"

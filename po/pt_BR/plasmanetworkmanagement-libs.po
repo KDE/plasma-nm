@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pplasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 03:15+0000\n"
+"POT-Creation-Date: 2026-12-11 03:16+0000\n"
 "PO-Revision-Date: 2026-09-08 08:39-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -594,13 +594,13 @@ msgstr "Separador"
 
 #: editor/connectiondetails.cpp:234 editor/connectiondetails.cpp:241
 #: editor/uiutils.cpp:218 editorqml/qml/components/Vpn.qml:32
-#: networkstatus.cpp:190
+#: networkstatus.cpp:193
 #, kde-format
 msgid "VPN"
 msgstr "VPN"
 
 #: editor/connectiondetails.cpp:240 models/creatableconnectionsmodel.cpp:254
-#: models/creatableconnectionsmodel.cpp:256 networkstatus.cpp:212
+#: models/creatableconnectionsmodel.cpp:256 networkstatus.cpp:215
 #, kde-format
 msgid "WireGuard"
 msgstr "WireGuard"
@@ -5292,45 +5292,45 @@ msgctxt ""
 msgid "Previously Used, Unavailable"
 msgstr "Usado anteriormente, Indisponível"
 
-#: networkstatus.cpp:126
+#: networkstatus.cpp:129
 #, kde-format
 msgctxt ""
 "A network device is connected, but there is only link-local connectivity"
 msgid "Connected"
 msgstr "Conectado"
 
-#: networkstatus.cpp:129
+#: networkstatus.cpp:132
 #, kde-format
 msgctxt ""
 "A network device is connected, but there is only site-local connectivity"
 msgid "Connected"
 msgstr "Conectado"
 
-#: networkstatus.cpp:132
+#: networkstatus.cpp:135
 #, kde-format
 msgctxt "A network device is connected, with global network connectivity"
 msgid "Connected"
 msgstr "Conectado"
 
-#: networkstatus.cpp:135
+#: networkstatus.cpp:138
 #, kde-format
 msgctxt "Networking is inactive and all devices are disabled"
 msgid "Inactive"
 msgstr "Inativa"
 
-#: networkstatus.cpp:138
+#: networkstatus.cpp:141
 #, kde-format
 msgctxt "There is no active network connection"
 msgid "Disconnected"
 msgstr "Desconectado"
 
-#: networkstatus.cpp:141
+#: networkstatus.cpp:144
 #, kde-format
 msgctxt "Network connections are being cleaned up"
 msgid "Disconnecting"
 msgstr "Desconectando"
 
-#: networkstatus.cpp:144
+#: networkstatus.cpp:147
 #, kde-format
 msgctxt ""
 "A network device is connecting to a network and there is no other available "
@@ -5338,43 +5338,43 @@ msgctxt ""
 msgid "Connecting"
 msgstr "Conectando"
 
-#: networkstatus.cpp:218
+#: networkstatus.cpp:221
 #, kde-format
 msgid "Connecting to %1"
 msgstr "Conectando a %1"
 
-#: networkstatus.cpp:222
+#: networkstatus.cpp:225
 #, kde-format
 msgid "Connected to %1 (no connectivity)"
 msgstr "Conectado a %1 (sem conectividade)"
 
-#: networkstatus.cpp:225
+#: networkstatus.cpp:228
 #, kde-format
 msgid "Connected to %1 (limited connectivity)"
 msgstr "Conectado a %1 (conectividade limitada)"
 
-#: networkstatus.cpp:228
+#: networkstatus.cpp:231
 #, kde-format
 msgid "Connected to %1 (log in required)"
 msgstr "Conectado a %1 (login necessário)"
 
-#: networkstatus.cpp:231
+#: networkstatus.cpp:234
 #, kde-format
 msgid "Connected to %1"
 msgstr "Conectado a %1"
 
-#: networkstatus.cpp:256
+#: networkstatus.cpp:259
 #, kde-format
 msgctxt "@info:status"
 msgid "NetworkManager service is not running"
 msgstr "O NetworkManager não está em execução"
 
-#: networkstatus.cpp:261
+#: networkstatus.cpp:264
 #, kde-format
 msgid "NetworkManager 0.9.8 required, found %1."
 msgstr "É necessário o NetworkManager 0.9.8, mas foi encontrado o %1."
 
-#: networkstatus.cpp:264
+#: networkstatus.cpp:267
 #, kde-format
 msgctxt "global connection state"
 msgid "Unknown"

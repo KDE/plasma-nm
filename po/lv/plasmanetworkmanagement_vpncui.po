@@ -38,7 +38,7 @@ msgstr "Vārteja:"
 #: vpnc.ui:31
 #, kde-format
 msgid "IP/hostname of IPsec gateway."
-msgstr "„IPsec“ vārtejas IP/resursdators."
+msgstr "„IPsec“ vārtejas IP/resursdatora nosaukums."
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: vpnc.ui:38
@@ -183,7 +183,7 @@ msgstr "NAT apstaigāšana:"
 #: vpncadvanced.ui:121
 #, kde-format
 msgid "NAT traversal method to use."
-msgstr "Izmantotās NAT apstaigāšanas metodes."
+msgstr "Izmantojamā NAT apstaigāšanas metode."
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: vpncadvanced.ui:128
@@ -222,8 +222,8 @@ msgid ""
 "Local port to use (0-65535). 0 (default value) means random port. 500 is "
 "vpnc's default."
 msgstr ""
-"Izmantojamais lokālais ports (0—65535). 0 (noklusējuma vērtība) nozīmē "
-"nejauši izvēlētu portu. 500 ir „vpnc“ noklusējums ports."
+"Izmantojamais lokālais ports (0–65535). 0 (noklusējuma vērtība) nozīmē "
+"nejauši izvēlētu portu. 500 ir „vpnc“ noklusējuma ports."
 
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, localport)
 #: vpncadvanced.ui:193
@@ -241,7 +241,7 @@ msgstr "Izslēgt DPD pakešu sūtīšanu (noildzi iestatīt uz 0)."
 #: vpncadvanced.ui:212
 #, kde-format
 msgid "Disable dead peer detection"
-msgstr "Izslēgt mirušas puses atpazīšanu"
+msgstr "Izslēgt nereaģējošas puses noteikšanu"
 
 #: vpncadvancedwidget.cpp:20
 #, kde-format
@@ -282,7 +282,7 @@ msgstr "Vāja (DES šifrēšana, izmantot piesardzīgi)"
 #, kde-format
 msgctxt "VPNC encryption method"
 msgid "None (completely insecure)"
-msgstr "Bez (pilnībē nedroša)"
+msgstr "Bez (pilnībā nedroša)"
 
 #: vpncadvancedwidget.cpp:33
 #, kde-format

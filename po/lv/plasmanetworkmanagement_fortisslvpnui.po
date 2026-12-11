@@ -53,7 +53,7 @@ msgstr "Autentifikācija"
 #: fortisslvpn.ui:92
 #, kde-format
 msgid "User name:"
-msgstr "Lietotājvārds"
+msgstr "Lietotājvārds:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, username)
 #: fortisslvpn.ui:102
@@ -61,7 +61,7 @@ msgstr "Lietotājvārds"
 msgid ""
 "Set the name used for authenticating the local system to the peer to <name>."
 msgstr ""
-"Iestatīt nosaukumu lokālās sistēmas autentifikācijai ar vienādrangu sistēmu "
+"Iestatīt nosaukumu lokālās sistēmas autentifikācijai ar vienādranga sistēmu "
 "uz <name>."
 
 #. i18n: ectx: property (text), widget (QLabel, passwordLabel)
@@ -110,7 +110,7 @@ msgstr "2FA"
 #: fortisslvpnadvanced.ui:68
 #, kde-format
 msgid "Realm:"
-msgstr "Nogabals:"
+msgstr "Domēns (realm):"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: fortisslvpnadvanced.ui:87

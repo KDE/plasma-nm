@@ -155,7 +155,7 @@ msgstr "Dažādi"
 #: sstpadvanced.ui:252
 #, kde-format
 msgid "Use custom unit number:"
-msgstr "Lietot pielāgotu vienību skaitu:"
+msgstr "Izmantot pielāgotu ierīces numuru:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, proxyTab)
 #: sstpadvanced.ui:285

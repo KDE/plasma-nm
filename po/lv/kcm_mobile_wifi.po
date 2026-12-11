@@ -7,8 +7,8 @@ msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-06 00:51+0000\n"
-"PO-Revision-Date: 2026-08-15 23:47+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-09 18:08+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #: ui/ConnectDialog.qml:58
 #, kde-format
@@ -44,7 +44,7 @@ msgstr "Savienots, ↓ %1/s, ↑ %2/s"
 #, kde-format
 msgctxt "@title:group"
 msgid "Share"
-msgstr "Kopīgot"
+msgstr "Koplietošana"
 
 #: ui/ConnectionInfo.qml:87
 #, kde-format

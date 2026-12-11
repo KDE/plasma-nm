@@ -36,7 +36,7 @@ msgstr "Pašreizējais operators: „%1“"
 #: ui/AvailableNetworks.qml:45
 #, kde-format
 msgid "Scan For Networks"
-msgstr "Skenē tīklus"
+msgstr "Skenēt tīklus"
 
 #: ui/EditProfilePage.qml:15
 #, kde-format
@@ -136,7 +136,7 @@ msgstr "Šim modemam nav pieejami mobilie dati."
 #: ui/main.qml:96
 #, kde-format
 msgid "An APN needs to be configured to have mobile data."
-msgstr "Lai izmantoti mobilos datus, jākonfigurē APN."
+msgstr "Lai izmantotu mobilos datus, jākonfigurē APN."
 
 #: ui/main.qml:98
 #, kde-format
@@ -259,12 +259,12 @@ msgstr "Saskarnes nosaukums"
 #: ui/ModemPage.qml:197
 #, kde-format
 msgid "Metered"
-msgstr "Ierobežots"
+msgstr "Uzskaitīts"
 
 #: ui/ModemPage.qml:205
 #, kde-format
 msgid "Active NetworkManager Connection"
-msgstr "Aktīvas tīkla pārvaldnieka savienojums"
+msgstr "Aktīvais „NetworkManager“ savienojums"
 
 #: ui/ModemPage.qml:213
 #, kde-format
@@ -313,7 +313,7 @@ msgid ""
 "carrier's APN settings by either contacting support or searching online."
 msgstr ""
 "Nevar automātiski noteikt jūsu operatora savienojuma iestatījumus. Uzziniet "
-"tā piekļuve punkta nosaukuma (APN) iestatījumu, sazinoties ar tehnisko "
+"tā piekļuves punkta nosaukuma (APN) iestatījumus, sazinoties ar tehnisko "
 "atbalstu vai meklējot tiešsaistē."
 
 #: ui/ProfileList.qml:66
@@ -339,12 +339,12 @@ msgstr "Automātiski noteikt APN"
 #: ui/SimLockPage.qml:21 ui/SimPage.qml:100
 #, kde-format
 msgid "SIM Lock"
-msgstr "SIM slēgts"
+msgstr "SIM slēgšana"
 
 #: ui/SimLockPage.qml:40
 #, kde-format
 msgid "SIM is locked"
-msgstr "SIM ir slēgts"
+msgstr "SIM ir slēgta"
 
 #: ui/SimLockPage.qml:41
 #, kde-format
@@ -362,7 +362,7 @@ msgid ""
 "You can lock your SIM to require a set PIN code for phone calls and mobile "
 "data."
 msgstr ""
-"Varat slēgt SIM karti, lai tā pieprasītu ievadīt PIN kodu pirms tā ļaus "
+"Varat slēgt SIM karti, lai tā pieprasītu ievadīt PIN kodu, pirms tā ļaus "
 "zvanīt un izmantot mobilos datus."
 
 #: ui/SimLockPage.qml:68
@@ -388,7 +388,7 @@ msgstr "Mainīt PIN"
 #: ui/SimLockPage.qml:94
 #, kde-format
 msgid "Change the passcode set on the SIM."
-msgstr "Mainīt SIM kodu"
+msgstr "Mainīt SIM kodu."
 
 #: ui/SimLockPage.qml:108
 #, kde-format
@@ -413,12 +413,12 @@ msgstr "Mainīt SIM PIN kodu"
 #: ui/SimLockPage.qml:148 ui/SimLockPage.qml:213
 #, kde-format
 msgid "PINs don't match!"
-msgstr "PIN kodi nesakrīt"
+msgstr "PIN kodi nesakrīt!"
 
 #: ui/SimLockPage.qml:154 ui/SimLockPage.qml:219
 #, kde-format
 msgid "PINs must be between 4 and 8 digits!"
-msgstr "PIN kodiem ir jābūt starp četriem un astoņiem cipariem gariem!"
+msgstr "PIN kodā jābūt no 4 līdz 8 cipariem!"
 
 #: ui/SimLockPage.qml:159 ui/SimLockPage.qml:186
 #, kde-format
@@ -467,7 +467,7 @@ msgstr "Viesabonēšana"
 #: ui/SimPage.qml:60
 #, kde-format
 msgid "Allow mobile data when on a roaming network."
-msgstr "Atļaut mobilos tīklus, atrodoties viesabonēšanā."
+msgstr "Atļaut mobilos datus, atrodoties viesabonēšanā."
 
 #: ui/SimPage.qml:78
 #, kde-format
@@ -497,7 +497,7 @@ msgstr "Rediģēt SIM slēgšanas iestatījumus."
 #: ui/SimPage.qml:112
 #, kde-format
 msgid "View the details of the modem this SIM is connected to."
-msgstr "Skatīt modema informāciju, ar kuru ir savienota šī SIM karte."
+msgstr "Skatīt informāciju par modemu, ar kuru ir savienota šī SIM karte."
 
 #: ui/SimPage.qml:118
 #, kde-format

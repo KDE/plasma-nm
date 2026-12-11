@@ -102,7 +102,7 @@ msgstr "Nepareiza „Wi-Fi“ tīkla „%1“ parole. Mēģiniet vēlreiz."
 #: ../kdedqml/passwordprompt.cpp:75 passworddialog.cpp:101
 #, kde-format
 msgid "Enter the password for the Wi-Fi network \"%1\":"
-msgstr "Ierakstiet „Wi+Fi“ tīkla „%1“ paroli:"
+msgstr "Ierakstiet „Wi-Fi“ tīkla „%1“ paroli:"
 
 #: ../kdedqml/passwordprompt.cpp:77 passworddialog.cpp:105
 #, kde-format
@@ -337,7 +337,7 @@ msgstr "PH-FSIM PIN"
 #: ../kdedqml/SimUnlockPrompt.cpp:56 pindialog.cpp:113
 #, kde-format
 msgid "Network Subset PIN"
-msgstr "Tīkla apakškopa PIN"
+msgstr "Tīkla apakškopas PIN"
 
 #: ../kdedqml/SimUnlockPrompt.cpp:59 pindialog.cpp:68
 #, kde-format
@@ -377,7 +377,7 @@ msgstr "Tīkla apakškopas PUK"
 #: ../kdedqml/SimUnlockPrompt.cpp:131 pindialog.cpp:84 pindialog.cpp:116
 #, kde-format
 msgid "%1 Unlock Required"
-msgstr "Jāatbloķē „%1“"
+msgstr "Nepieciešama atbloķēšana ar %1"
 
 #: ../kdedqml/SimUnlockPrompt.cpp:136 pindialog.cpp:85 pindialog.cpp:117
 #, kde-format
@@ -431,7 +431,7 @@ msgstr "PIN kods ir par īsu. Tam ir jābūt vismaz četrus ciparus garam."
 #: bluetoothmonitor.cpp:77
 #, kde-format
 msgid "Only 'dun' and 'nap' services are supported."
-msgstr "Atbalsta tikai „dun“ un „nap“ servisu."
+msgstr "Tiek atbalstīti tikai „dun“ un „nap“ servisi."
 
 #: connectivitymonitor.cpp:61
 #, kde-format
@@ -615,7 +615,7 @@ msgstr "Automātiskais IP serviss atbildēja ar kļūdu"
 msgctxt ""
 "@info:status Notification when the device failed due to AutoIpFailedReason"
 msgid "The auto IP service failed"
-msgstr "Automātiskā IP servise kļūda"
+msgstr "Automātiskā IP pakalpojuma kļūda"
 
 #: notification.cpp:156
 #, kde-format
@@ -781,7 +781,7 @@ msgstr "Jāievada GSM modema SIM PUK kods"
 #, kde-format
 msgctxt "@info:status Notification when the device failed due to GsmSimWrong"
 msgid "GSM Modem's SIM wrong"
-msgstr "GSm modema SIM ir nepareiza"
+msgstr "GSM modema SIM ir nepareiza"
 
 #: notification.cpp:230
 #, kde-format
@@ -809,7 +809,7 @@ msgctxt ""
 "@info:status Notification when the device failed due to "
 "ModemManagerUnavailable"
 msgid "ModemManager not running"
-msgstr "Modema pārvaldnieks nav ieslēgts"
+msgstr "„ModemManager“ nedarbojas"
 
 #: notification.cpp:245
 #, kde-format
@@ -817,7 +817,7 @@ msgctxt ""
 "@info:status Notification when the device failed due to "
 "SecondaryConnectionFailed"
 msgid "A secondary connection of the base connection failed"
-msgstr "Neizdevās otrs pamata savienojums"
+msgstr "Neizdevās pamata savienojuma sekundārais savienojums"
 
 #: notification.cpp:248
 #, kde-format
@@ -836,7 +836,7 @@ msgstr "„teamd“ kontrole neizdevās"
 #, kde-format
 msgctxt "@info:status Notification when the device failed due to ModemFailed"
 msgid "Modem failed or no longer available"
-msgstr "Modems kļūda vai tas vairs nav pieejams"
+msgstr "Modema kļūme vai tas vairs nav pieejams"
 
 #: notification.cpp:257
 #, kde-format
@@ -908,12 +908,12 @@ msgstr ""
 #: notification.cpp:458
 #, kde-format
 msgid "The service providing the VPN connection '%1' was stopped."
-msgstr "Serviss, kas nodrošina VPN savienojumu, „%1“ ir apturēts."
+msgstr "Serviss, kas nodrošina VPN savienojumu „%1“, ir apturēts."
 
 #: notification.cpp:461
 #, kde-format
 msgid "The IP config of the VPN connection '%1', was invalid."
-msgstr "VPN savienojums IP konfigurācija „%1“ ir nederīga."
+msgstr "VPN savienojuma „%1“ IP konfigurācija ir nederīga."
 
 #: notification.cpp:464
 #, kde-format
@@ -926,12 +926,12 @@ msgid ""
 "A timeout occurred while starting the service providing the VPN connection "
 "'%1'."
 msgstr ""
-"Iestājās noildze, ieslēdzot servisu „%1“, kas nodrošina VPN savienojumu."
+"Iestājās noildze, palaižot servisu, kas nodrošina VPN savienojumu „%1“."
 
 #: notification.cpp:470
 #, kde-format
 msgid "Starting the service providing the VPN connection '%1' failed."
-msgstr "Kļūda, sākot servisu „%1“, kas nodrošina VPN savienojumu."
+msgstr "Neizdevās palaist servisu, kas nodrošina VPN savienojumu „%1“."
 
 #: notification.cpp:473
 #, kde-format
@@ -972,7 +972,7 @@ msgstr "Savienojuma parole"
 #: pindialog.cpp:83 pindialog.cpp:115
 #, kde-format
 msgid "%1 unlock required"
-msgstr "Jāatbloķē „%1“"
+msgstr "Nepieciešama atbloķēšana ar %1"
 
 #: pindialog.cpp:218
 #, kde-format

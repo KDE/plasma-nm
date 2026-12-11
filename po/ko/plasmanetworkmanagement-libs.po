@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:09+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2026-11-21 22:56+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -583,14 +583,14 @@ msgstr "배너"
 
 #: editor/connectiondetails.cpp:234 editor/connectiondetails.cpp:241
 #: editor/uiutils.cpp:218 editorqml/qml/components/Vpn.qml:34
-#: networkstatus.cpp:190
+#: networkstatus.cpp:193
 #, kde-format
 msgid "VPN"
 msgstr "VPN"
 
 #: editor/connectiondetails.cpp:240 editorqml/qml/components/WireGuard.qml:34
 #: models/creatableconnectionsmodel.cpp:254
-#: models/creatableconnectionsmodel.cpp:256 networkstatus.cpp:212
+#: models/creatableconnectionsmodel.cpp:256 networkstatus.cpp:215
 #, kde-format
 msgid "WireGuard"
 msgstr "WireGuard"
@@ -7543,45 +7543,45 @@ msgctxt ""
 msgid "Previously Used, Unavailable"
 msgstr "이전에 사용함, 사용 불가능"
 
-#: networkstatus.cpp:126
+#: networkstatus.cpp:129
 #, kde-format
 msgctxt ""
 "A network device is connected, but there is only link-local connectivity"
 msgid "Connected"
 msgstr "연결됨"
 
-#: networkstatus.cpp:129
+#: networkstatus.cpp:132
 #, kde-format
 msgctxt ""
 "A network device is connected, but there is only site-local connectivity"
 msgid "Connected"
 msgstr "연결됨"
 
-#: networkstatus.cpp:132
+#: networkstatus.cpp:135
 #, kde-format
 msgctxt "A network device is connected, with global network connectivity"
 msgid "Connected"
 msgstr "연결됨"
 
-#: networkstatus.cpp:135
+#: networkstatus.cpp:138
 #, kde-format
 msgctxt "Networking is inactive and all devices are disabled"
 msgid "Inactive"
 msgstr "비활성"
 
-#: networkstatus.cpp:138
+#: networkstatus.cpp:141
 #, kde-format
 msgctxt "There is no active network connection"
 msgid "Disconnected"
 msgstr "연결 끊김"
 
-#: networkstatus.cpp:141
+#: networkstatus.cpp:144
 #, kde-format
 msgctxt "Network connections are being cleaned up"
 msgid "Disconnecting"
 msgstr "연결 끊는 중"
 
-#: networkstatus.cpp:144
+#: networkstatus.cpp:147
 #, kde-format
 msgctxt ""
 "A network device is connecting to a network and there is no other available "
@@ -7589,43 +7589,43 @@ msgctxt ""
 msgid "Connecting"
 msgstr "연결 중"
 
-#: networkstatus.cpp:218
+#: networkstatus.cpp:221
 #, kde-format
 msgid "Connecting to %1"
 msgstr "%1에 연결 중"
 
-#: networkstatus.cpp:222
+#: networkstatus.cpp:225
 #, kde-format
 msgid "Connected to %1 (no connectivity)"
 msgstr "%1에 연결됨(인터넷 연결 없음)"
 
-#: networkstatus.cpp:225
+#: networkstatus.cpp:228
 #, kde-format
 msgid "Connected to %1 (limited connectivity)"
 msgstr "%1에 연결됨(제한된 연결)"
 
-#: networkstatus.cpp:228
+#: networkstatus.cpp:231
 #, kde-format
 msgid "Connected to %1 (log in required)"
 msgstr "%1에 연결됨(로그인 필요)"
 
-#: networkstatus.cpp:231
+#: networkstatus.cpp:234
 #, kde-format
 msgid "Connected to %1"
 msgstr "%1에 연결됨"
 
-#: networkstatus.cpp:256
+#: networkstatus.cpp:259
 #, kde-format
 msgctxt "@info:status"
 msgid "NetworkManager service is not running"
 msgstr "NetworkManager 서비스가 실행 중이 아님"
 
-#: networkstatus.cpp:261
+#: networkstatus.cpp:264
 #, kde-format
 msgid "NetworkManager 0.9.8 required, found %1."
 msgstr "NetworkManager 0.9.8이 필요함, 설치된 버전은 %1입니다."
 
-#: networkstatus.cpp:264
+#: networkstatus.cpp:267
 #, kde-format
 msgctxt "global connection state"
 msgid "Unknown"

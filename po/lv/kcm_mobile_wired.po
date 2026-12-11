@@ -27,7 +27,7 @@ msgstr "Nederīga ievade."
 #, kde-format
 msgctxt "kcm page title"
 msgid "Connection Info for \"%1\""
-msgstr "Savienojuma informācija priekš „%1“"
+msgstr "„%1“ savienojuma informācija"
 
 #: ui/ConnectionInfo.qml:22
 #, kde-format

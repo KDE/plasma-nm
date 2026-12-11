@@ -115,7 +115,7 @@ msgid ""
 "Local peer's signed certificate in .pem format (signed by CA of CA "
 "Certificate)."
 msgstr ""
-"Lokālais puses parakstīts sertifikāts .pem formātā (parakstīja CA "
+"Lokālās puses parakstīts sertifikāts .pem formātā (to parakstījusi CA "
 "sertifikāta CA)."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel4)
@@ -244,7 +244,7 @@ msgstr ""
 #, kde-format
 msgctxt "like in Username for athentication"
 msgid "Username:"
-msgstr "Lietotājvārds"
+msgstr "Lietotājvārds:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, passUserName)
 #. i18n: ectx: property (toolTip), widget (QLineEdit, x509PassUsername)
@@ -475,13 +475,13 @@ msgstr "Ierobežot maksimālu TCP segmenta izmēru (MSS)"
 #: openvpnadvanced.ui:326
 #, kde-format
 msgid "Control Path MTU discovery behavior."
-msgstr "Kontroles ceļa MTU atklāšanas uzvedība."
+msgstr "Kontrolēt ceļa MTU noteikšanas uzvedību."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMtuDisc)
 #: openvpnadvanced.ui:329
 #, kde-format
 msgid "Specify Path MTU discovery:"
-msgstr "Norādiet ceļa MTU mapi:"
+msgstr "Norādīt ceļa MTU noteikšanu:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbMtuDisc)
 #: openvpnadvanced.ui:345
@@ -522,7 +522,7 @@ msgstr "Attālajam DNS nosaukumam priekšā pievienot nejaušu virkni"
 #, kde-format
 msgid "Time in seconds to wait for the initial connection before failing."
 msgstr ""
-"Laiks sekundēs, ko gaidīt, veicot sākotnējo pievienošanos, pirms atkāpties."
+"Laiks sekundēs, cik ilgi gaidīt sākotnējo savienojumu, pirms ziņot par kļūmi."
 
 #. i18n: ectx: property (text), widget (QLabel, lblConnectTimeout)
 #: openvpnadvanced.ui:383
@@ -606,14 +606,14 @@ msgid ""
 "Exit or restart after n seconds pass without reception of a ping or other "
 "packet from remote."
 msgstr ""
-"Iziet vai pārstartēt pēc ne sekundēm, ja no attālās ierīces nav saņemts "
+"Iziet vai pārstartēt pēc n sekundēm, ja no attālās ierīces nav saņemts "
 "„ping“ signāls vai cita pakotne."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkSpecifyExitRestartPing)
 #: openvpnadvanced.ui:488
 #, kde-format
 msgid "Specify exit or restart ping:"
-msgstr "Iziet vai pārstartēt „ping“:"
+msgstr "Norādīt „ping“ iziešanu vai pārstartēšanu:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cbSpecifyExitRestartPing)
 #: openvpnadvanced.ui:502
@@ -664,7 +664,7 @@ msgstr ""
 "\n"
 "Būtībā „--float“ liek „OpenVPN“ pieņemt autentificētas pakotnes no jebkuras "
 "adreses,\n"
-"bet ne tikai no adreses, kas ir norādīta „--remote“ parametrā."
+"nevis tikai no adreses, kas ir norādīta „--remote“ parametrā."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkAcceptAuthenticatedPackets)
 #: openvpnadvanced.ui:548
@@ -701,7 +701,7 @@ msgid ""
 "Block Chaining mode)."
 msgstr ""
 "Šifrēt pakotnes ar šifra algoritmu. Noklusējums ir BF-CBC („Blowfish“ šifra\n"
-"bloķēšanas ķēdēšanas režīms)."
+"bloku ķēdēšanas režīmā)."
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: openvpnadvanced.ui:611
@@ -762,8 +762,8 @@ msgid ""
 "Set cipher key size to a custom value. If unspecified, it defaults to cipher-"
 "specific size."
 msgstr ""
-"Šifra izmēru iestatiet kā pielāgotu vērtību. Ja nav norādīts, tad "
-"noklusējums ir šifram specifisks izmērs."
+"Iestatīt šifra atslēgas izmēru uz pielāgotu vērtību. Ja nav norādīts, tiek "
+"izmantots šifram atbilstošais izmērs."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkUseCustomCipherKey)
 #: openvpnadvanced.ui:730
@@ -876,7 +876,7 @@ msgstr ""
 "Kad ieslēgts, savienojums izdosies tikai tad, ja servera sertifikāts "
 "atbildīs\n"
 "iepriekš noteiktām īpašībām.\n"
-"Atbilsme var attiekties uz visu sertifikāta subjetu (visiem laukiem),\n"
+"Atbilsme var attiekties uz visu sertifikāta subjektu (visiem laukiem),\n"
 "vai tikai kopējā nosaukuma lauku (CN lauku).\n"
 
 #. i18n: ectx: property (text), widget (QLabel, lblCertCheck)
@@ -901,7 +901,7 @@ msgstr "Pārbaudīt visu subjektu precīzi"
 #: openvpnadvanced.ui:899
 #, kde-format
 msgid "Verify name exactly"
-msgstr "Pārbaudiet nosaukumu precīzi"
+msgstr "Pārbaudīt nosaukumu precīzi"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cbCertCheck)
 #: openvpnadvanced.ui:904
@@ -938,8 +938,8 @@ msgid ""
 "Connect only to servers whose certificate matches the given subject. "
 "Example: /CN=myvpn.company.com"
 msgstr ""
-"Nevar savienoties ar serveriem, kuru sertifikāts atbilst dotajam subjektam. "
-"Piemērs, /CN=myvpn.company.com"
+"Savienoties tikai ar serveriem, kuru sertifikāts atbilst norādītajam "
+"subjektam. Piemērs: /CN=myvpn.company.com"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkRemoteCertTls)
 #. i18n: ectx: property (toolTip), widget (QLabel, labelRemoteCertTls)
@@ -959,7 +959,7 @@ msgstr ""
 #: openvpnadvanced.ui:959
 #, kde-format
 msgid "Verify peer (server) certificate usage signature"
-msgstr "Pārbaudīt otras puses (servera) sertifikātu, izmantojot parakstu"
+msgstr "Pārbaudīt otras puses (servera) sertifikāta lietojuma parakstu"
 
 #. i18n: ectx: property (text), widget (QLabel, labelRemoteCertTls)
 #: openvpnadvanced.ui:975
@@ -990,8 +990,8 @@ msgid ""
 "Require that peer certificate was signed with an explicit nsCertType "
 "designation."
 msgstr ""
-"Pieprasīt otras puses sertifikāta parakstīšanu ar paplašinātu „nCertType“ "
-"apzīmējumu."
+"Pieprasīt, lai otras puses sertifikāts būtu parakstīts ar tieši norādītu "
+"„nsCertType“ apzīmējumu."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkNsCertType)
 #: openvpnadvanced.ui:1008
@@ -1144,7 +1144,7 @@ msgid ""
 "Path to a local Certificate Revocation List (CRL) file to verify peer "
 "certificates."
 msgstr ""
-"Ceļš uz lokālo sertifikātu atsaukšanas saraksta (VRL) datni, lai verificētu "
+"Ceļš uz lokālo sertifikātu atsaukšanas saraksta (CRL) datni, lai verificētu "
 "biedra sertifikātus."
 
 #. i18n: ectx: property (text), widget (QLabel, lblCrlVerifyFile)
@@ -1191,7 +1191,7 @@ msgstr "Starpniekservera tips:"
 #: openvpnadvanced.ui:1362
 #, kde-format
 msgid "Not Required"
-msgstr "Nav pieprasīts"
+msgstr "Nav nepieciešams"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbProxyType)
 #: openvpnadvanced.ui:1367
@@ -1266,7 +1266,7 @@ msgstr "Starpniekservera lietotājvārds:"
 #, kde-format
 msgid "HTTP/SOCKS proxy password passed to OpenVPN when prompted for it."
 msgstr ""
-"HTTP/SOCKS starpniekservera parole tie nodota „OpenVPN“, kad tas to lūdz."
+"HTTP/SOCKS starpniekservera parole tiek nodota „OpenVPN“, kad tas to lūdz."
 
 #. i18n: ectx: property (text), widget (QLabel, label_15)
 #: openvpnadvanced.ui:1479 openvpnauth.cpp:84 openvpnauth.cpp:121

@@ -155,7 +155,7 @@ msgstr "Atļaut BSD saspiešanu"
 #: pptpadvanced.ui:188
 #, kde-format
 msgid "Allow/disable Deflate compression."
-msgstr "Atļaut/slēgt „Deflate“ saspiešanu."
+msgstr "Atļaut/liegt „Deflate“ saspiešanu."
 
 #. i18n: ectx: property (text), widget (QCheckBox, cb_deflate)
 #: pptpadvanced.ui:191
@@ -218,7 +218,7 @@ msgstr "Parole:"
 #: pptpauth.ui:51 pptpprop.ui:131
 #, kde-format
 msgid "Password passed to PPTP when prompted for it."
-msgstr "Parole, kas tiek ir nodota PPPD, kad tā tiek lūgta."
+msgstr "Parole, kas tiek nodota PPTP, kad tā tiek pieprasīta."
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, PptpProp)
 #: pptpprop.ui:14
@@ -256,7 +256,7 @@ msgstr "Papildu"
 #: pptpprop.ui:80
 #, kde-format
 msgid "Login:"
-msgstr "Ierakstīšanās vārds:"
+msgstr "Lietotājvārds:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, edt_login)
 #: pptpprop.ui:93
@@ -280,8 +280,8 @@ msgid ""
 "Append the domain name <domain> to the local host name for\n"
 "authenticating purposes."
 msgstr ""
-"Pievienojiet domēna nosaukumu <domain>domain</domain> lokālā resursdatora\n"
-"nosaukumam, lai autentificētos."
+"Pievienot domēna nosaukumu <domain> lokālā resursdatora\n"
+"nosaukumam autentifikācijas nolūkos."
 
 #. i18n: ectx: property (text), widget (QPushButton, btnAdvanced)
 #: pptpprop.ui:192

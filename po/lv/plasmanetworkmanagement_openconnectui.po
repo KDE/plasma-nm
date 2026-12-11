@@ -32,7 +32,7 @@ msgstr "Savienojas ar resursdatoru, uzgaidiet..."
 #, kde-format
 msgctxt "Verb, to proceed with login"
 msgid "Login"
-msgstr "Ierakstīšanās"
+msgstr "Ierakstīties"
 
 #: openconnectauth.cpp:846
 #, kde-format
@@ -115,13 +115,13 @@ msgstr "Informācija"
 #, kde-format
 msgctxt "like in Debug log level"
 msgid "Debug"
-msgstr "Atkļūdot"
+msgstr "Atkļūdošana"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbLogLevel)
 #: openconnectauth.ui:196
 #, kde-format
 msgid "Trace"
-msgstr "Izsekot"
+msgstr "Izsekošana"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, OpenconnectProp)
 #: openconnectprop.ui:20
@@ -278,19 +278,19 @@ msgstr "Sertifikāta autentifikācija"
 #: openconnectprop.ui:242
 #, kde-format
 msgid "Machine Certificate:"
-msgstr "Mašīnas sertifikāts"
+msgstr "Mašīnas sertifikāts:"
 
 #. i18n: ectx: property (text), widget (QLabel, leMcaPrivateKeyLabel)
 #: openconnectprop.ui:261
 #, kde-format
 msgid "Machine Private Key:"
-msgstr "Ierīces privātā atslēga"
+msgstr "Ierīces privātā atslēga:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: openconnectprop.ui:280
 #, kde-format
 msgid "User Certificate:"
-msgstr "Lietotāja sertifikāts"
+msgstr "Lietotāja sertifikāts:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: openconnectprop.ui:299
@@ -364,7 +364,7 @@ msgstr "Izmantojiet savu drošības atslēgu ar „%1“"
 #, kde-format
 msgid "Touch your security key again to complete the request."
 msgstr ""
-"Lai pabeigtu pieprasījumu, vēlreiz pieskarieties savai drošības atslēgai"
+"Lai pabeigtu pieprasījumu, vēlreiz pieskarieties savai drošības atslēgai."
 
 #: openconnectwebauthdialog.cpp:158
 #, kde-format
@@ -384,12 +384,12 @@ msgstr "Ievadiet drošības atslēgas PIN"
 #: openconnectwebauthdialog.cpp:173
 #, kde-format
 msgid "New PIN Required"
-msgstr "Nepieciešamas jauns PIN"
+msgstr "Nepieciešams jauns PIN"
 
 #: openconnectwebauthdialog.cpp:174
 #, kde-format
 msgid "Set new PIN for your security key"
-msgstr "Ievadiet drošības atslēgai jaunu PIN"
+msgstr "Iestatiet drošības atslēgai jaunu PIN"
 
 #: openconnectwebauthdialog.cpp:176
 #, kde-format
@@ -428,15 +428,15 @@ msgid "Invalid Characters. %1 attempt remaining."
 msgid_plural "Invalid Characters. %1 attempts remaining."
 msgstr[0] "Nederīgas rakstzīmes. Atlicis %1 mēģinājums."
 msgstr[1] "Nederīgas rakstzīmes. Atlikuši %1 mēģinājumi."
-msgstr[2] "Nederīgas rakstzīmes. Atlicis %1 mēģinājums."
+msgstr[2] "Nederīgas rakstzīmes. Atlicis %1 mēģinājumu."
 
 #: openconnectwebauthdialog.cpp:201
 #, kde-format
 msgid "Same as current PIN. %1 attempt remaining."
 msgid_plural "Same as current PIN. %1 attempts remaining."
-msgstr[0] "Tāds pats, kāds pašreizējais PIN. Atlicis %1 mēģinājums."
-msgstr[1] "Tāds pats, kāds pašreizējais PIN. Atlikuši %1 mēģinājumi."
-msgstr[2] "Tāds pats, kāds pašreizējais PIN. Atlicis %1 mēģinājumu."
+msgstr[0] "Tāds pats kā pašreizējais PIN. Atlicis %1 mēģinājums."
+msgstr[1] "Tāds pats kā pašreizējais PIN. Atlikuši %1 mēģinājumi."
+msgstr[2] "Tāds pats kā pašreizējais PIN. Atlicis %1 mēģinājumu."
 
 #: openconnectwebauthdialog.cpp:239
 #, kde-format
@@ -446,7 +446,7 @@ msgstr "Kaut kas notika nepareizi"
 #: openconnectwebauthdialog.cpp:243
 #, kde-format
 msgid "Request Timeout"
-msgstr "Pieprasīt noildzi"
+msgstr "Pieprasījuma noildze"
 
 #: openconnectwebauthdialog.cpp:246
 #, kde-format
@@ -456,7 +456,7 @@ msgstr "Atslēga nav reģistrēta"
 #: openconnectwebauthdialog.cpp:250
 #, kde-format
 msgid "You already registered this device.Try again with device"
-msgstr "Jūs jau reģistrējāt šo ierīci. Mēģiniet atkala ar ierīci"
+msgstr "Jūs jau reģistrējāt šo ierīci. Mēģiniet vēlreiz ar citu ierīci"
 
 #: openconnectwebauthdialog.cpp:256
 #, kde-format

@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: plasmanetworkmanagement-libs\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:08+0000\n"
-"PO-Revision-Date: 2026-11-14 16:15+0100\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
@@ -4349,8 +4349,7 @@ msgid "Wi-Fi Security"
 msgstr "Вај‑фај безбједност"
 
 #: editorqml/qml/generalSettings/AdvancedPermissionsDialog.qml:18
-#, fuzzy, kde-format
-#| msgid "Allowed Users"
+#, kde-format
 msgctxt "@title:window"
 msgid "Allowed Users"
 msgstr "Дозвољени корисници"
@@ -4363,22 +4362,19 @@ msgid "Automatic"
 msgstr "аутоматски"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:131
-#, fuzzy, kde-format
-#| msgid "Yes"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Yes"
 msgstr "да"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:131
-#, fuzzy, kde-format
-#| msgid "No"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "No"
 msgstr "не"
 
 #: editorqml/qml/ipv4/IPv4Advance.qml:18
-#, fuzzy, kde-format
-#| msgid "Advanced IPv4 Settings"
+#, kde-format
 msgctxt "@title:window"
 msgid "Advanced IPv4 Settings"
 msgstr "Напредне ИПв4 поставке"
@@ -4425,8 +4421,7 @@ msgstr ""
 "0 искључује провјеру, -1 препушта одлуку Менаџеру мреже."
 
 #: editorqml/qml/ipv4/IPv4Routes.qml:18
-#, fuzzy, kde-format
-#| msgid "Edit IPv4 Routes"
+#, kde-format
 msgctxt "@title:window"
 msgid "Edit IPv4 Routes"
 msgstr "Уређивање ИПв4 рута"
@@ -4468,8 +4463,7 @@ msgstr "Уклони"
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:26
 #: editorqml/qml/ipv6/IPv6Settings.qml:26
-#, fuzzy, kde-format
-#| msgid "Method:"
+#, kde-format
 msgctxt "@label"
 msgid "Method:"
 msgstr "Метод:"
@@ -4533,8 +4527,7 @@ msgstr ""
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:129
 #: editorqml/qml/ipv6/IPv6Settings.qml:132
-#, fuzzy, kde-format
-#| msgid "Route Metric:"
+#, kde-format
 msgctxt "@label"
 msgid "Route Metric:"
 msgstr "Метрика руте:"
@@ -4558,8 +4551,7 @@ msgstr ""
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:162
 #: editorqml/qml/ipv6/IPv6Settings.qml:165
-#, fuzzy, kde-format
-#| msgid "Addresses"
+#, kde-format
 msgctxt "@title:group"
 msgid "Addresses"
 msgstr "Адресе"
@@ -4569,8 +4561,7 @@ msgstr "Адресе"
 #: editorqml/qml/ipv6/IPv6Settings.qml:293
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:91
 #: editorqml/qml/wifisecurity/DnsList.qml:91
-#, fuzzy, kde-format
-#| msgid "Add"
+#, kde-format
 msgctxt "@action:button Add an entry"
 msgid "Add"
 msgstr "Додај"
@@ -4580,8 +4571,7 @@ msgstr "Додај"
 #: editorqml/qml/ipv6/IPv6Settings.qml:301
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:105
 #: editorqml/qml/wifisecurity/DnsList.qml:105
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button Remove an entry"
 msgid "Remove"
 msgstr "Уклони"
@@ -4619,8 +4609,7 @@ msgstr "Домени за претрагу"
 #: editorqml/qml/ipv4/SearchDomainList.qml:107
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:113
 #: editorqml/qml/wifisecurity/DnsList.qml:113
-#, fuzzy, kde-format
-#| msgid "Move Up"
+#, kde-format
 msgctxt "@action:button Move an entry up"
 msgid "Move Up"
 msgstr "Помјери нагоре"
@@ -4628,15 +4617,13 @@ msgstr "Помјери нагоре"
 #: editorqml/qml/ipv4/SearchDomainList.qml:120
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:126
 #: editorqml/qml/wifisecurity/DnsList.qml:126
-#, fuzzy, kde-format
-#| msgid "Move Down"
+#, kde-format
 msgctxt "@action:button Move an entry down"
 msgid "Move Down"
 msgstr "Помјери надоље"
 
 #: editorqml/qml/ipv6/IPv6Routes.qml:18
-#, fuzzy, kde-format
-#| msgid "Edit IPv6 Routes"
+#, kde-format
 msgctxt "@title:window"
 msgid "Edit IPv6 Routes"
 msgstr "Уређивање ИПв6 рута"
@@ -4686,8 +4673,7 @@ msgid "Ignored"
 msgstr "игнорисано"
 
 #: editorqml/qml/ipv6/IPv6Settings.qml:115
-#, fuzzy, kde-format
-#| msgid "Privacy:"
+#, kde-format
 msgctxt "@label"
 msgid "Privacy:"
 msgstr "Приватност:"
@@ -4966,16 +4952,14 @@ msgstr "Изаберите режим аутентификације."
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:49 editorqml/qml/vpn/openvpn/Openvpn.qml:54
 #: editorqml/qml/vpn/ssh/Ssh.qml:143
-#, fuzzy, kde-format
-#| msgid "Password"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Password"
 msgstr "лозинка"
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:49 editorqml/qml/vpn/l2tp/L2tpIpsec.qml:86
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:54
-#, fuzzy, kde-format
-#| msgid "Certificates (TLS)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Certificates (TLS)"
 msgstr "сертификати (ТЛС)"
@@ -5091,8 +5075,7 @@ msgid "Type:"
 msgstr "Тип:"
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:86
-#, fuzzy, kde-format
-#| msgid "Pre-shared Key (PSK)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Pre-shared Key (PSK)"
 msgstr "претподијељени кључ (ПСК)"
@@ -5294,8 +5277,7 @@ msgstr "било које"
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:139
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:121
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:148
-#, fuzzy, kde-format
-#| msgid "128 bit"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "128 bit"
 msgstr "128‑битно"
@@ -5303,8 +5285,7 @@ msgstr "128‑битно"
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:139
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:121
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:148
-#, fuzzy, kde-format
-#| msgid "40 bit"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "40 bit"
 msgstr "40‑битно"
@@ -5482,50 +5463,43 @@ msgid "Which VPN the gateway speaks. All of these are handled by openconnect."
 msgstr "Врста ВПН‑а коју мрежни излаз користи. Све их обрађује Опенконект."
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "Cisco AnyConnect"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Cisco AnyConnect"
 msgstr "Сисков ениконект"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "Juniper Network Connect"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Juniper Network Connect"
 msgstr "Џуниперов нетворк конект"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "PAN Global Protect"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "PAN Global Protect"
 msgstr "PAN Global Protect"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "Pulse Connect Secure"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Pulse Connect Secure"
 msgstr "пулс конект сикјур"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "F5 BIG-IP SSL VPN"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "F5 BIG-IP SSL VPN"
 msgstr "F5 BIG-IP ССЛ ВПН"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "Fortinet SSL VPN"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Fortinet SSL VPN"
 msgstr "Фортинетов ССЛ ВПН"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "Array SSL VPN"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Array SSL VPN"
 msgstr "Array ССЛ ВПН"
@@ -5586,43 +5560,37 @@ msgid "Default"
 msgstr "подразумијевани"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
-#, fuzzy, kde-format
-#| msgid "GNU/Linux"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "GNU/Linux"
 msgstr "Гну‑Линукс"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
-#, fuzzy, kde-format
-#| msgid "GNU/Linux 64-bit"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "GNU/Linux 64-bit"
 msgstr "Гну‑Линукс 64‑битни"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
-#, fuzzy, kde-format
-#| msgid "Windows"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Windows"
 msgstr "Виндоуз"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
-#, fuzzy, kde-format
-#| msgid "Mac OS X"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Mac OS X"
 msgstr "МекОС X"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
-#, fuzzy, kde-format
-#| msgid "Android"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Android"
 msgstr "Андроид"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
-#, fuzzy, kde-format
-#| msgid "Apple iOS"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Apple iOS"
 msgstr "Apple iOS"
@@ -5686,36 +5654,31 @@ msgid "Disabled"
 msgstr "искључено"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
-#, fuzzy, kde-format
-#| msgid "RSA SecurID — read from ~/.stokenrc"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "RSA SecurID — read from ~/.stokenrc"
 msgstr "РСА SecurID — чита се из ~/.stokenrc"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
-#, fuzzy, kde-format
-#| msgid "RSA SecurID — manually entered"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "RSA SecurID — manually entered"
 msgstr "РСА SecurID — уноси се ручно"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
-#, fuzzy, kde-format
-#| msgid "TOTP — manually entered"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "TOTP — manually entered"
 msgstr "TOTP — уноси се ручно"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
-#, fuzzy, kde-format
-#| msgid "HOTP — manually entered"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "HOTP — manually entered"
 msgstr "HOTP — уноси се ручно"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
-#, fuzzy, kde-format
-#| msgid "Yubikey"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Yubikey"
 msgstr "Yubikey"
@@ -5752,15 +5715,13 @@ msgstr ""
 "com:1194:udp)."
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:54
-#, fuzzy, kde-format
-#| msgid "Static Key"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Static Key"
 msgstr "статички кључ"
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:54
-#, fuzzy, kde-format
-#| msgid "Password with Certificates (TLS)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Password with Certificates (TLS)"
 msgstr "лозинка са сертификатима (ТЛС)"
@@ -5817,8 +5778,7 @@ msgstr ""
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:525
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:617
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:650
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "None"
 msgstr "ништа"
@@ -6021,8 +5981,7 @@ msgid "HMAC Authentication:"
 msgstr "ХМАЦ аутентификација:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:525
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Default"
 msgstr "подразумијевано"
@@ -6089,15 +6048,13 @@ msgid "Remote peer certificate nsCert designation:"
 msgstr "Ознака nsCert сертификата парњака:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:607
-#, fuzzy, kde-format
-#| msgid "Server"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Server"
 msgstr "сервер"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:607
-#, fuzzy, kde-format
-#| msgid "Client"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Client"
 msgstr "клијент"
@@ -6143,8 +6100,7 @@ msgid "Proxy Type:"
 msgstr "Тип проксија:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:758
-#, fuzzy, kde-format
-#| msgid "Not Required"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Not Required"
 msgstr "није потребан"
@@ -6260,15 +6216,13 @@ msgid "Prefix:"
 msgstr "Префикс:"
 
 #: editorqml/qml/vpn/ssh/Ssh.qml:143
-#, fuzzy, kde-format
-#| msgid "SSH Agent"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "SSH Agent"
 msgstr "ССХ агент"
 
 #: editorqml/qml/vpn/ssh/Ssh.qml:143
-#, fuzzy, kde-format
-#| msgid "Key authentication"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Key authentication"
 msgstr "аутентификација кључем"
@@ -6370,53 +6324,46 @@ msgid "Certificate:"
 msgstr "Сертификат:"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "Certificate/private key"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Certificate/private key"
 msgstr "сертификат/приватни кључ"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "Certificate/ssh-agent"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Certificate/ssh-agent"
 msgstr "сертификат/ssh-agent"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "Smartcard"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Smartcard"
 msgstr "смарт-картица"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "EAP"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "EAP"
 msgstr "ЕАП"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "EAP-TTLS"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "EAP-TTLS"
 msgstr "ЕАП‑ТТЛС"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "Preshared key:"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Pre-shared key"
-msgstr "Претподијељени кључ:"
+msgstr "претподијељени кључ"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:90
-#, fuzzy, kde-format
-#| msgid "Unknown"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Unknown (%1)"
-msgstr "непознато"
+msgstr "непознато (%1)"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:144
 #, kde-format
@@ -6424,15 +6371,14 @@ msgid "The PIN is asked for when the connection is activated."
 msgstr "ПИН се тражи при активирању везе."
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:164
-#, fuzzy, kde-format
-#| msgid "Preshared key:"
+#, kde-format
 msgid "Pre-shared key:"
 msgstr "Претподијељени кључ:"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:182
 #, kde-format
 msgid "The pre-shared key must be at least 20 characters long."
-msgstr ""
+msgstr "Претподијељени кључ мора имати најмање 20 знакова."
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:190
 #, kde-format
@@ -6487,8 +6433,7 @@ msgid "PIN:"
 msgstr "ПИН:"
 
 #: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:38
-#, fuzzy, kde-format
-#| msgid "Preshared key:"
+#, kde-format
 msgctxt "@label:textbox password label for the pre-shared key"
 msgid "Pre-shared key:"
 msgstr "Претподијељени кључ:"
@@ -6822,36 +6767,31 @@ msgid "Remove this Peer"
 msgstr "Уклони овог парњака"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:27
-#, fuzzy, kde-format
-#| msgid "Connection"
+#, kde-format
 msgctxt "@title:group"
 msgid "Connection"
 msgstr "Веза"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
-#, fuzzy, kde-format
-#| msgid "Infrastructure"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Infrastructure"
 msgstr "инфраструктурна"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
-#, fuzzy, kde-format
-#| msgid "Ad-hoc"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Ad-hoc"
 msgstr "импровизована"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
-#, fuzzy, kde-format
-#| msgid "Access Point"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Access Point"
 msgstr "приступна тачка"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:90
-#, fuzzy, kde-format
-#| msgid "Advanced"
+#, kde-format
 msgctxt "@title:group"
 msgid "Advanced"
 msgstr "Напредно"
@@ -6880,15 +6820,13 @@ msgid "Automatic"
 msgstr "аутоматски"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
-#, fuzzy, kde-format
-#| msgid "A (5 GHz)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "A (5 GHz)"
 msgstr "A (5 GHz)"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
-#, fuzzy, kde-format
-#| msgid "B/G (2.4 GHz)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "B/G (2.4 GHz)"
 msgstr "B/G (2.4 GHz)"
@@ -6963,22 +6901,19 @@ msgstr "*.der *.pem *.crt *.cer"
 
 # >> @item
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:133
-#, fuzzy, kde-format
-#| msgid "Automatic"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Automatic"
 msgstr "аутоматски"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:133
-#, fuzzy, kde-format
-#| msgid "Version 0"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Version 0"
 msgstr "верзија 0"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:133
-#, fuzzy, kde-format
-#| msgid "Version 1"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Version 1"
 msgstr "верзија 1"
@@ -7003,47 +6938,41 @@ msgstr "кључеви (*.der *.pem *.p12 *.key)"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
-#, fuzzy, kde-format
-#| msgid "TLS"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "TLS"
 msgstr "ТЛС"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
-#, fuzzy, kde-format
-#| msgid "PWD"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "PWD"
 msgstr "ПВД"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
-#, fuzzy, kde-format
-#| msgid "FAST"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "FAST"
 msgstr "ФАСТ"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
-#, fuzzy, kde-format
-#| msgid "Tunneled TLS (TTLS)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Tunneled TLS (TTLS)"
 msgstr "ТТЛС (тунелски ТЛС)"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
-#, fuzzy, kde-format
-#| msgid "Protected EAP (PEAP)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Protected EAP (PEAP)"
 msgstr "ПЕАП (заштићени ЕАП)"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
-#, fuzzy, kde-format
-#| msgid "LEAP"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "LEAP"
 msgstr "ЛЕАП"
@@ -7063,22 +6992,19 @@ msgid "Key index:"
 msgstr "Индекс кључа:"
 
 #: editorqml/qml/wifisecurity/authentication/WepKey.qml:44
-#, fuzzy, kde-format
-#| msgid "Open System"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Open System"
 msgstr "отворени систем"
 
 #: editorqml/qml/wifisecurity/authentication/WepKey.qml:44
-#, fuzzy, kde-format
-#| msgid "Shared Key"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Shared Key"
 msgstr "дијељени кључ"
 
 #: editorqml/qml/wifisecurity/DnsList.qml:15
-#, fuzzy, kde-format
-#| msgid "DNS Servers"
+#, kde-format
 msgctxt "@title:window"
 msgid "DNS Servers"
 msgstr "ДНС сервери"
@@ -7791,84 +7717,3 @@ msgstr "Отпремање"
 #, kde-format
 msgid "Download"
 msgstr "Преузимање"
-
-#~ msgid "0"
-#~ msgstr "0"
-
-#~ msgid "1"
-#~ msgstr "1"
-
-#~ msgid "LZO"
-#~ msgstr "ЛЗО"
-
-#~ msgid "LZ4"
-#~ msgstr "ЛЗ4"
-
-#~ msgid "LZ4 v2"
-#~ msgstr "ЛЗ4 в2"
-
-#~ msgid "Adaptive"
-#~ msgstr "прилагодљиво"
-
-#~ msgid "TUN"
-#~ msgstr "ТУН"
-
-#~ msgid "TAP"
-#~ msgstr "ТАП"
-
-#~ msgid "Maybe"
-#~ msgstr "можда"
-
-#~ msgid "ping-exit"
-#~ msgstr "напуштање по пингу"
-
-#~ msgid "ping-restart"
-#~ msgstr "поновно покретање по пингу"
-
-#~ msgid "MD-4"
-#~ msgstr "МД4"
-
-#~ msgid "MD-5"
-#~ msgstr "МД5"
-
-#~ msgid "SHA-1"
-#~ msgstr "СХА‑1"
-
-#~ msgid "SHA-224"
-#~ msgstr "СХА‑224"
-
-#~ msgid "SHA-256"
-#~ msgstr "СХА‑256"
-
-#~ msgid "SHA-384"
-#~ msgstr "СХА‑384"
-
-#~ msgid "SHA-512"
-#~ msgstr "СХА‑512"
-
-#~ msgid "RIPEMD-160"
-#~ msgstr "РИПЕМД‑160"
-
-#~ msgid "TLS-Auth"
-#~ msgstr "ТЛС‑аутентификација"
-
-#~ msgid "TLS-Crypt"
-#~ msgstr "ТЛС‑шифровање"
-
-#~ msgid "TLS-Crypt v2"
-#~ msgstr "ТЛС‑шифровање в2"
-
-#~ msgid "Server (0)"
-#~ msgstr "сервер (0)"
-
-#~ msgid "Client (1)"
-#~ msgstr "клијент (1)"
-
-#~ msgid "HTTP"
-#~ msgstr "ХТТП"
-
-#~ msgid "SOCKS"
-#~ msgstr "СОКС"
-
-#~ msgid "This interface has no peers, so it cannot connect to anything yet."
-#~ msgstr "Ово сучеље нема парњаке, па још не може ни са чим да се повеже."

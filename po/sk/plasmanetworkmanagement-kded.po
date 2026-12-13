@@ -22,68 +22,64 @@ msgstr ""
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "My country is not listed"
-msgstr ""
+msgstr "Moja krajina nie je uvedená"
 
 #: ../kdedqml/mobilewizard.cpp:65
-#, fuzzy, kde-format
-#| msgid "No Network Connection"
+#, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "New Mobile Broadband Connection"
-msgstr "Bez sieťového pripojenia"
+msgstr "Nové mobilné širokopásmové pripojenie"
 
 #: ../kdedqml/mobilewizard.cpp:70
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "My plan is not listed…"
-msgstr ""
+msgstr "Môj program nie je v zozname..."
 
 #: ../kdedqml/mobilewizard.cpp:246
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Installed GSM device"
-msgstr ""
+msgstr "Nainštalované zariadenie GSM"
 
 #: ../kdedqml/mobilewizard.cpp:251
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Installed CDMA device"
-msgstr ""
+msgstr "Nainštalované zariadenie CDMA"
 
 #: ../kdedqml/mobilewizard.cpp:332
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Any GSM device"
-msgstr ""
+msgstr "Akékoľvek zariadenie GSM"
 
 #: ../kdedqml/mobilewizard.cpp:333
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Any CDMA device"
-msgstr ""
+msgstr "Akékoľvek zariadenie CDMA"
 
 #: ../kdedqml/mobilewizard.cpp:578
-#, fuzzy, kde-format
-#| msgid "Unknown Error"
+#, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Unknown Provider"
-msgstr "Neznáma chyba"
+msgstr "Neznámy poskytovateľ"
 
 #: ../kdedqml/mobilewizard.cpp:586
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Default"
-msgstr ""
+msgstr "Predvolené"
 
 #: ../kdedqml/mobilewizard.cpp:646
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "APN: %1"
-msgstr ""
+msgstr "APN: %1"
 
 #: ../kdedqml/passwordprompt.cpp:54
-#, fuzzy, kde-format
-#| msgctxt "@info:status 'secrets' means the authentication needed for a VPN"
-#| msgid "No secrets were requested"
+#, kde-format
 msgctxt "@info:status"
 msgid "No secrets were requested"
 msgstr "Neboli poskytnuté žiadne tajnosti"
@@ -129,7 +125,7 @@ msgstr "VPN nastavenia chýbajú"
 #: ../kdedqml/passwordprompt.cpp:103
 #, kde-format
 msgid "Cannot ask for the secrets of a %1 connection."
-msgstr ""
+msgstr "Nemožno požiadať o tajomstvá pripojenia %1."
 
 #: ../kdedqml/passwordprompt.cpp:107 passworddialog.cpp:135
 #, kde-format
@@ -145,31 +141,31 @@ msgstr "Dialógové okno hesla pre VPN (%1)"
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Set up a Mobile Broadband Connection"
-msgstr ""
+msgstr "Nastaviť mobilné širokopásmové pripojenie"
 
 #: ../kdedqml/qml/MobileWizard.qml:53
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Choose your Provider's Country"
-msgstr ""
+msgstr "Vyberte krajinu vášho poskytovateľa"
 
 #: ../kdedqml/qml/MobileWizard.qml:53
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Choose your Provider"
-msgstr ""
+msgstr "Vyberte vášho poskytovateľa"
 
 #: ../kdedqml/qml/MobileWizard.qml:53
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Choose your Billing Plan"
-msgstr ""
+msgstr "Vyberte váš fakturovaný program"
 
 #: ../kdedqml/qml/MobileWizard.qml:53
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Confirm Mobile Broadband Settings"
-msgstr ""
+msgstr "Potvrďte nastavenia mobilného širokopásmového pripojenia"
 
 #: ../kdedqml/qml/MobileWizard.qml:72
 #, kde-format
@@ -178,66 +174,70 @@ msgid ""
 "This assistant helps you easily set up a mobile broadband connection to a "
 "cellular (3G) network."
 msgstr ""
+"Tento asistent vám pomôže ľahko nastaviť mobilné širokopásmové pripojenie k "
+"bunkovej (3G) siete."
 
 #: ../kdedqml/qml/MobileWizard.qml:80
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "You will need the following information:"
-msgstr ""
+msgstr "Budete potrebovať nasledovné informácie:"
 
 #: ../kdedqml/qml/MobileWizard.qml:84
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Your broadband provider's name"
-msgstr ""
+msgstr "Názov poskytovateľa vášho širokopásmového pripojenia"
 
 #: ../kdedqml/qml/MobileWizard.qml:84
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Your broadband billing plan name"
-msgstr ""
+msgstr "Názov fakturovaného programu vášho poskytovateľa"
 
 #: ../kdedqml/qml/MobileWizard.qml:84
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "(in some cases) Your broadband billing plan APN (Access Point Name)"
 msgstr ""
+"(V niektorých prípadoch) APN (názov prístupového bodu) fakturovaného "
+"programu vášho širokopásmového pripojenia"
 
 #: ../kdedqml/qml/MobileWizard.qml:113
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Create a connection for this mobile broadband device:"
-msgstr ""
+msgstr "Vytvoriť pripojenie pre toto mobilné širokopásmové zariadenie:"
 
 #: ../kdedqml/qml/MobileWizard.qml:137
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Country List:"
-msgstr ""
+msgstr "Zoznam krajín:"
 
 #: ../kdedqml/qml/MobileWizard.qml:176
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Select your provider from a list:"
-msgstr ""
+msgstr "Vyberte poskytovateľa zo zoznamu:"
 
 #: ../kdedqml/qml/MobileWizard.qml:216
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "I cannot find my provider and I wish to enter it manually:"
-msgstr ""
+msgstr "Nemôžem nájsť svojho poskytovateľa a chcem ho zadať ručne:"
 
 #: ../kdedqml/qml/MobileWizard.qml:245
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Select your plan:"
-msgstr ""
+msgstr "Vyberte svoj program:"
 
 #: ../kdedqml/qml/MobileWizard.qml:260
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Selected plan APN (Access Point Name):"
-msgstr ""
+msgstr "APN (názov prístupového bodu) vybraného programu:"
 
 #: ../kdedqml/qml/MobileWizard.qml:289
 #, kde-format
@@ -248,6 +248,12 @@ msgid ""
 "\n"
 "If you are unsure of your plan please ask your provider for your plan's APN."
 msgstr ""
+"Upozornenie: Zvolenie nesprávneho programu môže spôsobiť problémy s "
+"fakturáciou vášho účtu mobilného širokopásmového pripojenia, alebo môže "
+"zabrániť pripojiteľnosti.\n"
+"\n"
+"Ak si nie ste istý vaším programom, zistite si, prosím, APN vášho programu "
+"od vášho poskytovateľa."
 
 #: ../kdedqml/qml/MobileWizard.qml:306
 #, kde-format
@@ -255,42 +261,44 @@ msgctxt "Mobile Connection Wizard"
 msgid ""
 "Your mobile broadband connection is configured with the following settings:"
 msgstr ""
+"Vaše mobilné širokopásmové pripojenie je nastavené s nasledovnými "
+"nastaveniami:"
 
 #: ../kdedqml/qml/MobileWizard.qml:313
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Your Provider:"
-msgstr ""
+msgstr "Váš poskytovateľ:"
 
 #: ../kdedqml/qml/MobileWizard.qml:329
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Your Plan:"
-msgstr ""
+msgstr "Váš program:"
 
 #: ../kdedqml/qml/MobileWizard.qml:363
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
-msgstr ""
+msgstr "Zrušiť"
 
 #: ../kdedqml/qml/MobileWizard.qml:373
 #, kde-format
 msgctxt "@action:button Go to the previous wizard page"
 msgid "Back"
-msgstr ""
+msgstr "Späť"
 
 #: ../kdedqml/qml/MobileWizard.qml:380
 #, kde-format
 msgctxt "@action:button"
 msgid "Finish"
-msgstr ""
+msgstr "Dokončiť"
 
 #: ../kdedqml/qml/MobileWizard.qml:380
 #, kde-format
 msgctxt "@action:button Go to the next wizard page"
 msgid "Next"
-msgstr ""
+msgstr "Nasledujúci"
 
 #. i18n: ectx: property (text), widget (QLabel, labelPass)
 #: ../kdedqml/qml/PasswordPrompt.qml:90 passworddialog.ui:92
@@ -465,17 +473,13 @@ msgstr ""
 "internet."
 
 #: modemmonitor.cpp:224
-#, fuzzy, kde-format
-#| msgctxt "Title for GSM PIN/PUK unlock error dialog"
-#| msgid "PIN/PUK unlock error"
+#, kde-format
 msgctxt "@title Notification for a SIM that could not be unlocked"
 msgid "PIN/PUK unlock error"
 msgstr "Chyba odomknutia PIN/PUK"
 
 #: modemmonitor.cpp:225
-#, fuzzy, kde-format
-#| msgctxt "Text in GSM PIN/PUK unlock error dialog"
-#| msgid "Error unlocking modem: %1"
+#, kde-format
 msgctxt "@info"
 msgid "Error unlocking modem: %1"
 msgstr "Chyba odomykania modemu: %1"

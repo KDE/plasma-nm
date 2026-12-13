@@ -4278,13 +4278,13 @@ msgstr "自动"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Yes"
-msgstr ""
+msgstr "是"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:131
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "No"
-msgstr ""
+msgstr "否"
 
 #: editorqml/qml/ipv4/IPv4Advance.qml:18
 #, kde-format
@@ -4336,7 +4336,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit IPv4 Routes"
-msgstr ""
+msgstr "编辑 IPv4 路由"
 
 #: editorqml/qml/ipv4/IPv4Routes.qml:125
 #: editorqml/qml/ipv4/IPv4Settings.qml:254
@@ -4378,7 +4378,7 @@ msgstr "移除"
 #, kde-format
 msgctxt "@label"
 msgid "Method:"
-msgstr ""
+msgstr "方式："
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:29
 #, kde-format
@@ -4440,7 +4440,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label"
 msgid "Route Metric:"
-msgstr ""
+msgstr "路由跃点数："
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:155
 #: editorqml/qml/ipv6/IPv6Settings.qml:158
@@ -4472,7 +4472,7 @@ msgstr "地址"
 #, kde-format
 msgctxt "@action:button Add an entry"
 msgid "Add"
-msgstr ""
+msgstr "新增"
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:289
 #: editorqml/qml/ipv4/SearchDomainList.qml:99
@@ -4482,7 +4482,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button Remove an entry"
 msgid "Remove"
-msgstr ""
+msgstr "移除"
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:310
 #, kde-format
@@ -4533,7 +4533,7 @@ msgstr "下移"
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit IPv6 Routes"
-msgstr ""
+msgstr "编辑 IPv6 路由"
 
 #: editorqml/qml/ipv6/IPv6Routes.qml:129
 #, kde-format
@@ -4582,7 +4582,7 @@ msgstr "已忽略"
 #, kde-format
 msgctxt "@label"
 msgid "Privacy:"
-msgstr ""
+msgstr "私密性："
 
 #: editorqml/qml/ipv6/IPv6Settings.qml:120
 #, kde-format
@@ -4860,7 +4860,7 @@ msgstr "密码"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Certificates (TLS)"
-msgstr ""
+msgstr "证书 (TLS)"
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:92 editorqml/qml/vpn/pptp/Pptp.qml:66
 #: editorqml/qml/vpn/sstp/Sstp.qml:51
@@ -4975,7 +4975,7 @@ msgstr "类型："
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Pre-shared Key (PSK)"
-msgstr ""
+msgstr "预共享密钥 (PSK)"
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:117
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:157
@@ -5357,43 +5357,43 @@ msgstr "网关所支持的 VPN 类型。所有类型都由 openconnect 处理。
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Cisco AnyConnect"
-msgstr ""
+msgstr "Cisco AnyConnect"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Juniper Network Connect"
-msgstr ""
+msgstr "Juniper Network Connect"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "PAN Global Protect"
-msgstr ""
+msgstr "PAN Global Protect"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Pulse Connect Secure"
-msgstr ""
+msgstr "Pulse Connect Secure"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "F5 BIG-IP SSL VPN"
-msgstr ""
+msgstr "F5 BIG-IP SSL VPN"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Fortinet SSL VPN"
-msgstr ""
+msgstr "Fortinet SSL VPN"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Array SSL VPN"
-msgstr ""
+msgstr "Array SSL VPN"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:75
 #, kde-format
@@ -5449,37 +5449,37 @@ msgstr "默认"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "GNU/Linux"
-msgstr ""
+msgstr "GNU/Linux"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "GNU/Linux 64-bit"
-msgstr ""
+msgstr "GNU/Linux 64 位"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Windows"
-msgstr ""
+msgstr "Windows"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Mac OS X"
-msgstr ""
+msgstr "macOS"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Android"
-msgstr ""
+msgstr "安卓"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Apple iOS"
-msgstr ""
+msgstr "iOS"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:142
 #, kde-format
@@ -5543,31 +5543,31 @@ msgstr "已禁用"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "RSA SecurID — read from ~/.stokenrc"
-msgstr ""
+msgstr "RSA SecurID — 读取自 ~/.stokenrc"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "RSA SecurID — manually entered"
-msgstr ""
+msgstr "RSA SecurID — 手动输入"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "TOTP — manually entered"
-msgstr ""
+msgstr "TOTP — 手动输入"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "HOTP — manually entered"
-msgstr ""
+msgstr "HOTP — 手动输入"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Yubikey"
-msgstr ""
+msgstr "Yubikey"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:82
 #, kde-format
@@ -5602,13 +5602,13 @@ msgstr "远程网关，可选端口和协议 (例如 ovpn.corp.com:1194:udp)。"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Static Key"
-msgstr ""
+msgstr "静态密钥"
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:54
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Password with Certificates (TLS)"
-msgstr ""
+msgstr "密码和证书 (TLS)"
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:70
 #, kde-format
@@ -5661,7 +5661,7 @@ msgstr ""
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "None"
-msgstr ""
+msgstr "无"
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:173 editorqml/qml/vpn/ssh/Ssh.qml:59
 #: editorqml/qml/vpn/ssh/Ssh.qml:111
@@ -5864,7 +5864,7 @@ msgstr "HMAC 身份验证算法："
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Default"
-msgstr ""
+msgstr "默认"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:544
 #, kde-format
@@ -5930,13 +5930,13 @@ msgstr "远程对端证书 nsCert 标识："
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Server"
-msgstr ""
+msgstr "服务器"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:607
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Client"
-msgstr ""
+msgstr "客户端"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:624
 #, kde-format
@@ -5982,7 +5982,7 @@ msgstr "代理服务器类型："
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Not Required"
-msgstr ""
+msgstr "非必需"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:767
 #, kde-format
@@ -6204,43 +6204,43 @@ msgstr "证书："
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Certificate/private key"
-msgstr ""
+msgstr "证书/私钥"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Certificate/ssh-agent"
-msgstr ""
+msgstr "证书/ssh-agent"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Smartcard"
-msgstr ""
+msgstr "智能卡"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "EAP"
-msgstr ""
+msgstr "EAP"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "EAP-TTLS"
-msgstr ""
+msgstr "EAP-TTLS"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Pre-shared key"
-msgstr ""
+msgstr "预共享密钥"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:90
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Unknown (%1)"
-msgstr ""
+msgstr "未知 (%1)"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:144
 #, kde-format
@@ -6644,31 +6644,31 @@ msgstr "移除此对端"
 #, kde-format
 msgctxt "@title:group"
 msgid "Connection"
-msgstr ""
+msgstr "连接"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Infrastructure"
-msgstr ""
+msgstr "基础设施 (Infrastructure)"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Ad-hoc"
-msgstr ""
+msgstr "自组网 (Ad-hoc)"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Access Point"
-msgstr ""
+msgstr "接入点/无线 AP (Access Point)"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:90
 #, kde-format
 msgctxt "@title:group"
 msgid "Advanced"
-msgstr ""
+msgstr "高级"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:115
 #, kde-format
@@ -6696,13 +6696,13 @@ msgstr "自动"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "A (5 GHz)"
-msgstr ""
+msgstr "A (5 GHz)"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "B/G (2.4 GHz)"
-msgstr ""
+msgstr "B/G (2.4 GHz)"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:229
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:232
@@ -6774,19 +6774,19 @@ msgstr "*.der *.pem *.crt *.cer"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Automatic"
-msgstr ""
+msgstr "自动"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:133
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Version 0"
-msgstr ""
+msgstr "版本 0"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:133
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Version 1"
-msgstr ""
+msgstr "版本 1"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:175
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapTls.qml:170
@@ -6811,41 +6811,41 @@ msgstr "密钥 (*.der *.pem *.p12 *.key)"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "TLS"
-msgstr ""
+msgstr "TLS"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "PWD"
-msgstr ""
+msgstr "PWD"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "FAST"
-msgstr ""
+msgstr "FAST"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Tunneled TLS (TTLS)"
-msgstr ""
+msgstr "隧道式 TLS (TTLS)"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Protected EAP (PEAP)"
-msgstr ""
+msgstr "受保护的 EAP (PEAP)"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "LEAP"
-msgstr ""
+msgstr "LEAP"
 
 #: editorqml/qml/wifisecurity/authentication/Owe.qml:30
 #, kde-format
@@ -6863,13 +6863,13 @@ msgstr "密钥索引："
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Open System"
-msgstr ""
+msgstr "开放系统"
 
 #: editorqml/qml/wifisecurity/authentication/WepKey.qml:44
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Shared Key"
-msgstr ""
+msgstr "共享密钥"
 
 #: editorqml/qml/wifisecurity/DnsList.qml:15
 #, kde-format

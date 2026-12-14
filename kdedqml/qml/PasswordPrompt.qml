@@ -101,13 +101,79 @@ Window {
         }
 
         Loader {
+            id: vpnLoader
+
             Layout.fillWidth: true
             Layout.fillHeight: false
+
             active: prompt.isVpn
 
-            sourceComponent: null
-        }
+            function loadVpnComponent() {
+                let typeName;
 
+                switch (prompt.vpnServiceType) {
+                case "org.freedesktop.NetworkManager.ssh":
+                    typeName = "SshAuth";
+                    break;
+                case "org.freedesktop.NetworkManager.sstp":
+                    typeName = "SstpAuth";
+                    break;
+                case "org.freedesktop.NetworkManager.vpnc":
+                    typeName = "VpncAuth";
+                    break;
+                case "org.freedesktop.NetworkManager.fortisslvpn":
+                    typeName = "FortisslvpnAuth";
+                    break;
+                case "org.freedesktop.NetworkManager.iodine":
+                    typeName = "IodineAuth";
+                    break;
+                case "org.freedesktop.NetworkManager.libreswan":
+                    typeName = "LibreswanAuth";
+                    break;
+                case "org.freedesktop.NetworkManager.strongswan":
+                    typeName = "StrongswanAuth";
+                    break;
+                case "org.freedesktop.NetworkManager.l2tp":
+                    typeName = "L2tpAuth";
+                    break;
+                case "org.freedesktop.NetworkManager.pptp":
+                    typeName = "PptpAuth";
+                    break;
+                case "org.freedesktop.NetworkManager.openvpn":
+                    typeName = "OpenvpnAuth";
+                    break;
+                default:
+                    sourceComponent = null;
+                    return;
+                }
+
+                const component = Qt.createComponent("org.kde.plasma.networkmanagement.editorqml", typeName);
+
+                if (component.status === Component.Ready) {
+                    sourceComponent = component;
+                } else {
+                    console.error("Failed to load VPN component:", component.errorString());
+                    sourceComponent = null;
+                }
+            }
+
+            onLoaded: {
+                if (item)
+                    item.setting = Qt.binding(() => prompt.vpnAuth);
+            }
+
+            onActiveChanged: {
+                if (active)
+                    loadVpnComponent();
+                else
+                    sourceComponent = null;
+            }
+
+            Component.onCompleted: {
+                if (active)
+                    loadVpnComponent();
+            }
+        }
         QQC2.DialogButtonBox {
             id: buttonBox
 

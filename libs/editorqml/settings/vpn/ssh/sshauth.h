@@ -7,12 +7,14 @@
 #ifndef PLASMA_NM_SSH_AUTH_QML_H
 #define PLASMA_NM_SSH_AUTH_QML_H
 
+#include "plasmanm_editorqml_export.h"
+
 #include <NetworkManagerQt/VpnSetting>
 
 #include <QObject>
 #include <QStringList>
 
-class SshAuthSetting : public QObject
+class PLASMANM_EDITORQML_EXPORT SshAuthSetting : public QObject
 {
     Q_OBJECT
 

@@ -13,40 +13,15 @@ import org.kde.plasma.networkmanagement.editorqml as PlasmaNMQ
 ColumnLayout {
     id: root
 
-    required property var setting
+    property var setting: null
 
     spacing: Kirigami.Units.largeSpacing
-
-    Kirigami.FormLayout {
-        Layout.fillWidth: true
-
-        wideMode: true
-
-        QQC2.Label {
-            Kirigami.FormData.label: i18n("Username:")
-
-            visible: root.setting.userPasswordRequired
-
-            text: root.setting.user
-            textFormat: Text.PlainText
-        }
-
-        QQC2.Label {
-            Kirigami.FormData.label: i18n("Group name:")
-
-            visible: root.setting.groupPasswordRequired
-
-            text: root.setting.group
-            textFormat: Text.PlainText
-        }
-    }
 
     PlasmaNMQ.PasswordField {
         Layout.fillWidth: true
 
         visible: root.setting.userPasswordRequired
 
-        headline: i18n("VPNC Authentication")
         passwordLabel: i18n("User Password:")
 
         password: root.setting.userPassword
@@ -62,9 +37,5 @@ ColumnLayout {
 
         password: root.setting.groupPassword
         onPasswordEdited: password => root.setting.groupPassword = password
-    }
-
-    Item {
-        Layout.fillHeight: true
     }
 }

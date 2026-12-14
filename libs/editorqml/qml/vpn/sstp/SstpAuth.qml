@@ -12,20 +12,16 @@ import org.kde.plasma.networkmanagement.editorqml as PlasmaNMQ
 ColumnLayout {
     id: root
 
-    required property var setting
+    property var setting: null
 
     spacing: Kirigami.Units.largeSpacing
 
     PlasmaNMQ.PasswordField {
         Layout.fillWidth: true
 
-        headline: i18n("SSTP VPN")
+        passwordLabel: i18nc("@label", "Password:")
 
         password: root.setting.password
         onPasswordEdited: password => root.setting.password = password
-    }
-
-    Item {
-        Layout.fillHeight: true
     }
 }

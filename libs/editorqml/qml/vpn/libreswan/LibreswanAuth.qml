@@ -13,7 +13,7 @@ import org.kde.plasma.networkmanagement.editorqml as PlasmaNMQ
 ColumnLayout {
     id: root
 
-    required property var setting
+    property var setting: null
 
     spacing: Kirigami.Units.largeSpacing
 
@@ -35,7 +35,6 @@ ColumnLayout {
 
         visible: root.setting.userPasswordRequired
 
-        headline: i18n("Libreswan VPN")
         passwordLabel: i18n("User password:")
 
         password: root.setting.userPassword
@@ -51,9 +50,5 @@ ColumnLayout {
 
         password: root.setting.groupPassword
         onPasswordEdited: password => root.setting.groupPassword = password
-    }
-
-    Item {
-        Layout.fillHeight: true
     }
 }

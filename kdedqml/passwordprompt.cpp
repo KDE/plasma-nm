@@ -10,12 +10,38 @@
 #include "ui_wireguardinterfacewidget.h"
 #include "uiutils.h"
 
+#include "fortisslvpnauth.h"
+#include "iodineauth.h"
+#include "l2tpauth.h"
+#include "libreswanauth.h"
+#include "openvpnauth.h"
+#include "pptpauth.h"
+#include "sshauth.h"
+#include "sstpauth.h"
+#include "strongswanauth.h"
+#include "vpncauth.h"
+
 #include <KLocalizedString>
 
 #include <NetworkManagerQt/Utils>
 #include <NetworkManagerQt/VpnSetting>
 #include <NetworkManagerQt/WirelessSecuritySetting>
 #include <NetworkManagerQt/WirelessSetting>
+
+namespace
+{
+template<typename AuthSetting>
+QObject *createAuth(const QStringList &hints, QObject *parent, const NetworkManager::VpnSetting::Ptr &vpnSetting, std::function<QVariantMap()> &readBack)
+{
+    auto *auth = new AuthSetting(hints, parent);
+    auth->loadSecrets(vpnSetting);
+    readBack = [auth] {
+        return auth->setting();
+    };
+
+    return auth;
+}
+}
 
 PasswordPrompt::PasswordPrompt(const NetworkManager::ConnectionSettings::Ptr &connectionSettings,
                                NetworkManager::SecretAgent::GetSecretsFlags flags,
@@ -85,8 +111,6 @@ void PasswordPrompt::initialize(const QStringList &hints)
 
 void PasswordPrompt::initializeVpn(const QStringList &hints)
 {
-    Q_UNUSED(hints)
-
     const NetworkManager::VpnSetting::Ptr vpnSetting = m_connectionSettings->setting(NetworkManager::Setting::Vpn).dynamicCast<NetworkManager::VpnSetting>();
 
     if (!vpnSetting) {
@@ -97,6 +121,28 @@ void PasswordPrompt::initializeVpn(const QStringList &hints)
 
     m_vpnServiceType = vpnSetting->serviceType();
     const QString shortName = m_vpnServiceType.section(QLatin1Char('.'), -1);
+
+    if (shortName == QStringLiteral("ssh")) {
+        m_vpnAuth = createAuth<SshAuthSetting>(hints, this, vpnSetting, m_vpnSecrets);
+    } else if (shortName == QStringLiteral("sstp")) {
+        m_vpnAuth = createAuth<SstpAuthSetting>(hints, this, vpnSetting, m_vpnSecrets);
+    } else if (shortName == QStringLiteral("vpnc")) {
+        m_vpnAuth = createAuth<VpncAuthSetting>(hints, this, vpnSetting, m_vpnSecrets);
+    } else if (shortName == QStringLiteral("fortisslvpn")) {
+        m_vpnAuth = createAuth<FortisslvpnAuthSetting>(hints, this, vpnSetting, m_vpnSecrets);
+    } else if (shortName == QStringLiteral("iodine")) {
+        m_vpnAuth = createAuth<IodineAuthSetting>(hints, this, vpnSetting, m_vpnSecrets);
+    } else if (shortName == QStringLiteral("libreswan")) {
+        m_vpnAuth = createAuth<LibreswanAuthSetting>(hints, this, vpnSetting, m_vpnSecrets);
+    } else if (shortName == QStringLiteral("strongswan")) {
+        m_vpnAuth = createAuth<StrongswanAuthSetting>(hints, this, vpnSetting, m_vpnSecrets);
+    } else if (shortName == QStringLiteral("l2tp")) {
+        m_vpnAuth = createAuth<L2tpAuthSetting>(hints, this, vpnSetting, m_vpnSecrets);
+    } else if (shortName == QStringLiteral("pptp")) {
+        m_vpnAuth = createAuth<PptpAuthSetting>(hints, this, vpnSetting, m_vpnSecrets);
+    } else if (shortName == QStringLiteral("openvpn")) {
+        m_vpnAuth = createAuth<OpenvpnAuthSetting>(hints, this, vpnSetting, m_vpnSecrets);
+    }
 
     if (!m_vpnAuth) {
         qCWarning(PLASMA_NM_KDEDQML_LOG) << "No authentication page for VPN service" << m_vpnServiceType;

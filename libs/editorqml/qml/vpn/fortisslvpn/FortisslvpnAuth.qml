@@ -12,7 +12,7 @@ import org.kde.plasma.networkmanagement.editorqml as PlasmaNMQ
 ColumnLayout {
     id: root
 
-    required property var setting
+    property var setting: null
 
     spacing: Kirigami.Units.largeSpacing
 
@@ -21,7 +21,6 @@ ColumnLayout {
 
         visible: root.setting.passwordRequired
 
-        headline: i18n("FortiSSLVPN Authentication")
         passwordLabel: i18n("Password:")
 
         password: root.setting.password
@@ -34,14 +33,9 @@ ColumnLayout {
         visible: root.setting.otpRequired
 
         // The gateway names its own token when it sends a challenge along.
-        headline: root.setting.otpHeadline || i18n("One Time Password")
         passwordLabel: root.setting.otpLabel || i18n("Token:")
 
         password: root.setting.otp
         onPasswordEdited: password => root.setting.otp = password
-    }
-
-    Item {
-        Layout.fillHeight: true
     }
 }

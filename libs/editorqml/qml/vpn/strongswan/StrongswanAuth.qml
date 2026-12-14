@@ -12,7 +12,7 @@ import org.kde.plasma.networkmanagement.editorqml as PlasmaNMQ
 ColumnLayout {
     id: root
 
-    required property var setting
+    property var setting: null
 
     readonly property int secretPassword: 0
     readonly property int secretPrivateKeyPassword: 1
@@ -25,8 +25,6 @@ ColumnLayout {
         Layout.fillWidth: true
 
         visible: root.setting.passwordRequired
-
-        headline: i18n("strongSwan VPN")
 
         passwordLabel: {
             switch (root.setting.secretKind) {
@@ -43,9 +41,5 @@ ColumnLayout {
 
         password: root.setting.password
         onPasswordEdited: password => root.setting.password = password
-    }
-
-    Item {
-        Layout.fillHeight: true
     }
 }

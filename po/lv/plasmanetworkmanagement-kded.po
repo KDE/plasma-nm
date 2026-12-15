@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-nm package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 01:02+0000\n"
-"PO-Revision-Date: 2026-08-15 23:48+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:39+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -22,71 +23,67 @@ msgstr ""
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "My country is not listed"
-msgstr ""
+msgstr "Mana valsts nav sarakstā"
 
 #: ../kdedqml/mobilewizard.cpp:65
-#, fuzzy, kde-format
-#| msgid "No Network Connection"
+#, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "New Mobile Broadband Connection"
-msgstr "Nav tīkla savienojuma"
+msgstr "Jauns mobilās platjoslas savienojums"
 
 #: ../kdedqml/mobilewizard.cpp:70
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "My plan is not listed…"
-msgstr ""
+msgstr "Mans plāns nav sarakstā…"
 
 #: ../kdedqml/mobilewizard.cpp:246
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Installed GSM device"
-msgstr ""
+msgstr "Instalētā GSM ierīce"
 
 #: ../kdedqml/mobilewizard.cpp:251
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Installed CDMA device"
-msgstr ""
+msgstr "Instalētā CDMA ierīce"
 
 #: ../kdedqml/mobilewizard.cpp:332
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Any GSM device"
-msgstr ""
+msgstr "Jebkura GSM ierīce"
 
 #: ../kdedqml/mobilewizard.cpp:333
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Any CDMA device"
-msgstr ""
+msgstr "Jebkura CDMA ierīce"
 
 #: ../kdedqml/mobilewizard.cpp:578
-#, fuzzy, kde-format
-#| msgid "Unknown Error"
+#, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Unknown Provider"
-msgstr "Nezināma kļūda"
+msgstr "Nezināms operators"
 
 #: ../kdedqml/mobilewizard.cpp:586
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Default"
-msgstr ""
+msgstr "Noklusējuma"
 
 #: ../kdedqml/mobilewizard.cpp:646
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "APN: %1"
-msgstr ""
+msgstr "APN: %1"
 
 #: ../kdedqml/passwordprompt.cpp:54
-#, fuzzy, kde-format
-#| msgctxt "@info:status 'secrets' means the authentication needed for a VPN"
-#| msgid "No secrets were requested"
+#, kde-format
 msgctxt "@info:status"
 msgid "No secrets were requested"
-msgstr "Noslēpumi nav pieprasīti"
+msgstr "Noslēpumi netika pieprasīti"
 
 #: ../kdedqml/passwordprompt.cpp:62 passworddialog.cpp:90
 #, kde-format
@@ -129,7 +126,7 @@ msgstr "Trūkst VPN iestatījumu"
 #: ../kdedqml/passwordprompt.cpp:103
 #, kde-format
 msgid "Cannot ask for the secrets of a %1 connection."
-msgstr ""
+msgstr "Nevar pieprasīt %1 savienojuma noslēpumus."
 
 #: ../kdedqml/passwordprompt.cpp:107 passworddialog.cpp:135
 #, kde-format
@@ -145,31 +142,31 @@ msgstr "VPN noslēpumu (%1) lodziņš"
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Set up a Mobile Broadband Connection"
-msgstr ""
+msgstr "Iestatīt mobilās platjoslas savienojumu"
 
 #: ../kdedqml/qml/MobileWizard.qml:53
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Choose your Provider's Country"
-msgstr ""
+msgstr "Izvēlieties operatora valsti"
 
 #: ../kdedqml/qml/MobileWizard.qml:53
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Choose your Provider"
-msgstr ""
+msgstr "Izvēlieties operatoru"
 
 #: ../kdedqml/qml/MobileWizard.qml:53
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Choose your Billing Plan"
-msgstr ""
+msgstr "Izvēlieties tarifa plānu"
 
 #: ../kdedqml/qml/MobileWizard.qml:53
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Confirm Mobile Broadband Settings"
-msgstr ""
+msgstr "Apstiprināt mobilās platjoslas iestatījumus"
 
 #: ../kdedqml/qml/MobileWizard.qml:72
 #, kde-format
@@ -178,66 +175,70 @@ msgid ""
 "This assistant helps you easily set up a mobile broadband connection to a "
 "cellular (3G) network."
 msgstr ""
+"Šis palīgs ļauj viegli iestatīt mobilās platjoslas savienojumu ar mobilo "
+"(3G) tīklu."
 
 #: ../kdedqml/qml/MobileWizard.qml:80
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "You will need the following information:"
-msgstr ""
+msgstr "Jums būs vajadzīga šāda informācija:"
 
 #: ../kdedqml/qml/MobileWizard.qml:84
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Your broadband provider's name"
-msgstr ""
+msgstr "Jūsu platjoslas operatora nosaukums"
 
 #: ../kdedqml/qml/MobileWizard.qml:84
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Your broadband billing plan name"
-msgstr ""
+msgstr "Jūsu platjoslas tarifa plāna nosaukums"
 
 #: ../kdedqml/qml/MobileWizard.qml:84
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "(in some cases) Your broadband billing plan APN (Access Point Name)"
 msgstr ""
+"(dažos gadījumos) Jūsu platjoslas tarifa plāna APN (piekļuves punkta "
+"nosaukums)"
 
 #: ../kdedqml/qml/MobileWizard.qml:113
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Create a connection for this mobile broadband device:"
-msgstr ""
+msgstr "Izveidot savienojumu šai mobilās platjoslas ierīcei:"
 
 #: ../kdedqml/qml/MobileWizard.qml:137
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Country List:"
-msgstr ""
+msgstr "Valstu saraksts:"
 
 #: ../kdedqml/qml/MobileWizard.qml:176
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Select your provider from a list:"
-msgstr ""
+msgstr "Izvēlieties operatoru no saraksta:"
 
 #: ../kdedqml/qml/MobileWizard.qml:216
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "I cannot find my provider and I wish to enter it manually:"
-msgstr ""
+msgstr "Nevaru atrast savu operatoru un vēlos to ievadīt pats:"
 
 #: ../kdedqml/qml/MobileWizard.qml:245
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Select your plan:"
-msgstr ""
+msgstr "Izvēlieties plānu:"
 
 #: ../kdedqml/qml/MobileWizard.qml:260
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Selected plan APN (Access Point Name):"
-msgstr ""
+msgstr "Izvēlētā plāna APN (piekļuves punkta nosaukums):"
 
 #: ../kdedqml/qml/MobileWizard.qml:289
 #, kde-format
@@ -248,6 +249,10 @@ msgid ""
 "\n"
 "If you are unsure of your plan please ask your provider for your plan's APN."
 msgstr ""
+"Uzmanību: nepareiza plāna izvēle var radīt problēmas ar jūsu platjoslas "
+"konta rēķiniem vai liegt savienojumu.\n"
+"\n"
+"Ja nezināt, kāds ir jūsu plāns, jautājiet operatoram tā APN."
 
 #: ../kdedqml/qml/MobileWizard.qml:306
 #, kde-format
@@ -255,42 +260,43 @@ msgctxt "Mobile Connection Wizard"
 msgid ""
 "Your mobile broadband connection is configured with the following settings:"
 msgstr ""
+"Jūsu mobilās platjoslas savienojums ir konfigurēts ar šiem iestatījumiem:"
 
 #: ../kdedqml/qml/MobileWizard.qml:313
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Your Provider:"
-msgstr ""
+msgstr "Jūsu operators:"
 
 #: ../kdedqml/qml/MobileWizard.qml:329
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Your Plan:"
-msgstr ""
+msgstr "Jūsu plāns:"
 
 #: ../kdedqml/qml/MobileWizard.qml:363
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
-msgstr ""
+msgstr "Atcelt"
 
 #: ../kdedqml/qml/MobileWizard.qml:373
 #, kde-format
 msgctxt "@action:button Go to the previous wizard page"
 msgid "Back"
-msgstr ""
+msgstr "Atpakaļ"
 
 #: ../kdedqml/qml/MobileWizard.qml:380
 #, kde-format
 msgctxt "@action:button"
 msgid "Finish"
-msgstr ""
+msgstr "Pabeigt"
 
 #: ../kdedqml/qml/MobileWizard.qml:380
 #, kde-format
 msgctxt "@action:button Go to the next wizard page"
 msgid "Next"
-msgstr ""
+msgstr "Tālāk"
 
 #. i18n: ectx: property (text), widget (QLabel, labelPass)
 #: ../kdedqml/qml/PasswordPrompt.qml:90 passworddialog.ui:92
@@ -462,17 +468,13 @@ msgstr ""
 "Izskatās, ka ierīce ir savienojusies ar tīklu, bet nevar piekļūt internetam."
 
 #: modemmonitor.cpp:224
-#, fuzzy, kde-format
-#| msgctxt "Title for GSM PIN/PUK unlock error dialog"
-#| msgid "PIN/PUK unlock error"
+#, kde-format
 msgctxt "@title Notification for a SIM that could not be unlocked"
 msgid "PIN/PUK unlock error"
 msgstr "PIN/PUK atbloķēšanas kļūda"
 
 #: modemmonitor.cpp:225
-#, fuzzy, kde-format
-#| msgctxt "Text in GSM PIN/PUK unlock error dialog"
-#| msgid "Error unlocking modem: %1"
+#, kde-format
 msgctxt "@info"
 msgid "Error unlocking modem: %1"
 msgstr "Kļūda, atbloķējot modemu: %1"

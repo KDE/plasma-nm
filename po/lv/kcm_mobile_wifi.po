@@ -2,12 +2,13 @@
 # This file is distributed under the same license as the plasma-mobile package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-06 00:51+0000\n"
-"PO-Revision-Date: 2026-12-09 18:08+0200\n"
+"PO-Revision-Date: 2026-12-13 10:39+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -44,12 +45,12 @@ msgstr "Savienots, ↓ %1/s, ↑ %2/s"
 #, kde-format
 msgctxt "@title:group"
 msgid "Share"
-msgstr "Koplietošana"
+msgstr "Kopīgošana"
 
 #: ui/ConnectionInfo.qml:87
 #, kde-format
 msgid "Share Wi-Fi via QR Code"
-msgstr "Dalīties ar „Wi-Fi“, lietojot kvadrātkodu"
+msgstr "Kopīgot „Wi-Fi“, izmantojot kvadrātkodu"
 
 #: ui/ConnectionInfo.qml:94
 #, kde-format

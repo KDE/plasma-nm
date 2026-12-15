@@ -367,6 +367,7 @@ void ConnectionIcon::setIcons()
             } else if (type == NetworkManager::Device::Bond //
                        || type == NetworkManager::Device::Bridge //
                        || type == NetworkManager::Device::OvsBridge //
+                       || type == NetworkManager::Device::OvsInterface //
                        || type == NetworkManager::Device::Team //
                        || type == NetworkManager::Device::Vlan) {
                 // TODO: use not-yet-created virtual wired network icons here

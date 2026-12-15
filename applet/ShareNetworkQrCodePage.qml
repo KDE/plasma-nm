@@ -4,6 +4,7 @@
     SPDX-License-Identifier: LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL
 */
 
+import QtCore
 import QtQuick
 import QtQuick.Layouts
 
@@ -61,9 +62,15 @@ ColumnLayout {
             onActiveChanged: {
                 if (active) {
                     barcode.grabToImage((result) => {
-                        barcode.Drag.mimeData = {
+                        const fileName = encodeURIComponent(page.ssid.replace(/\//g, "_") + ".png");
+                        const fileUrl = StandardPaths.writableLocation(StandardPaths.RuntimeLocation) + "/" + fileName;
+                        const mimeData = {
                             "image/png": result.image,
                         };
+                        if (result.saveToFile(Qt.url(fileUrl))) {
+                            mimeData["text/uri-list"] = fileUrl;
+                        }
+                        barcode.Drag.mimeData = mimeData;
                         barcode.Drag.active = dragHandler.active;
                     });
                 } else {

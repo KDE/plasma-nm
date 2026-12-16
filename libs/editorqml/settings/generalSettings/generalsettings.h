@@ -29,6 +29,7 @@ class PLASMANM_EDITORQML_EXPORT GeneralSetting : public QObject
     Q_PROPERTY(QString vpnUuid READ vpnUuid WRITE setVpnUuid NOTIFY vpnUuidChanged)
     Q_PROPERTY(QString firewallZone READ firewallZone WRITE setFirewallZone NOTIFY firewallZoneChanged)
     Q_PROPERTY(int metered READ metered WRITE setMetered NOTIFY meteredChanged)
+    Q_PROPERTY(int dnsOverTls READ dnsOverTls WRITE setDnsOverTls NOTIFY dnsOverTlsChanged)
     Q_PROPERTY(QVariantMap permissions READ permissions WRITE setPermissions NOTIFY permissionsChanged)
 
     Q_PROPERTY(bool isVpnConnection READ isVpnConnection NOTIFY isVpnConnectionChanged)
@@ -52,6 +53,8 @@ public:
     void setFirewallZone(const QString &zone);
     int metered() const;
     void setMetered(int value);
+    int dnsOverTls() const;
+    void setDnsOverTls(int value);
     QVariantMap permissions() const;
     void setPermissions(const QVariantMap &permissions);
 
@@ -70,6 +73,7 @@ Q_SIGNALS:
     void vpnUuidChanged();
     void firewallZoneChanged();
     void meteredChanged();
+    void dnsOverTlsChanged();
     void permissionsChanged();
     void isVpnConnectionChanged();
     void vpnConnectionsChanged();
@@ -88,6 +92,7 @@ private:
     QString m_vpnUuid;
     QString m_firewallZone;
     int m_metered = 0;
+    int m_dnsOverTls = NetworkManager::ConnectionSettings::DnsOverTlsDefault;
     QVariantMap m_permissions;
 
     bool m_isVpnConnection = false;

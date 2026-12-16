@@ -87,6 +87,7 @@ void GeneralSetting::loadConfig(const NetworkManager::ConnectionSettings::Ptr &s
     setAutoconnect(settings->autoconnect());
     setAutoconnectPriority(settings->autoconnectPriority());
     setMetered(static_cast<int>(settings->metered()));
+    setDnsOverTls(static_cast<int>(settings->dnsOverTls()));
 
     reloadFirewallZones();
 
@@ -127,6 +128,7 @@ void GeneralSetting::applyTo(const NetworkManager::ConnectionSettings::Ptr &sett
     }
 
     settings->setMetered(static_cast<NetworkManager::ConnectionSettings::Metered>(m_metered));
+    settings->setDnsOverTls(static_cast<NetworkManager::ConnectionSettings::DnsOverTls>(m_dnsOverTls));
 }
 
 bool GeneralSetting::autoconnect() const
@@ -216,6 +218,19 @@ void GeneralSetting::setMetered(int v)
     if (m_metered != v) {
         m_metered = v;
         Q_EMIT meteredChanged();
+        Q_EMIT validChanged();
+    }
+}
+
+int GeneralSetting::dnsOverTls() const
+{
+    return m_dnsOverTls;
+}
+void GeneralSetting::setDnsOverTls(int v)
+{
+    if (m_dnsOverTls != v) {
+        m_dnsOverTls = v;
+        Q_EMIT dnsOverTlsChanged();
         Q_EMIT validChanged();
     }
 }

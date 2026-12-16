@@ -134,6 +134,21 @@ Kirigami.FormLayout {
         onActivated: root.setting.metered = currentIndex
     }
 
+    QQC2.ComboBox {
+        Kirigami.FormData.label: i18n("DNS over TLS:")
+        Layout.fillWidth: true
+
+        model: [
+            i18nc("@item DNS over TLS mode", "Default"),
+            i18nc("@item:inlistbox DNS over TLS mode", "No"),
+            i18nc("@item:inlistbox DNS over TLS mode", "Opportunistic"),
+            i18nc("@item:inlistbox DNS over TLS mode", "Strict")
+        ]
+
+        currentIndex: root.setting.dnsOverTls + 1
+        onActivated: root.setting.dnsOverTls = currentIndex - 1
+    }
+
     Item {
         Layout.fillHeight: true
     }

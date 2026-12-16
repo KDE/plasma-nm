@@ -62,6 +62,7 @@ ConnectionWidget::ConnectionWidget(const NetworkManager::ConnectionSettings::Ptr
     connect(m_widget->vpnCombobox, &QComboBox::currentTextChanged, this, &ConnectionWidget::settingChanged);
     connect(m_widget->prioritySpin, QOverload<int>::of(&QSpinBox::valueChanged), this, &ConnectionWidget::settingChanged);
     connect(m_widget->metered, QOverload<int>::of(&QComboBox::currentIndexChanged), this, &ConnectionWidget::settingChanged);
+    connect(m_widget->dnsOverTls, QOverload<int>::of(&QComboBox::currentIndexChanged), this, &ConnectionWidget::settingChanged);
 
     connect(m_widget->pushButtonPermissions, &QPushButton::clicked, this, &ConnectionWidget::openAdvancedPermissions);
 }
@@ -103,6 +104,7 @@ void ConnectionWidget::loadConfig(const NetworkManager::ConnectionSettings::Ptr 
     }
 
     m_widget->metered->setCurrentIndex(settings->metered());
+    m_widget->dnsOverTls->setCurrentIndex(static_cast<int>(settings->dnsOverTls()) + 1);
 }
 
 NMVariantMapMap ConnectionWidget::setting() const
@@ -138,6 +140,7 @@ NMVariantMapMap ConnectionWidget::setting() const
     }
 
     settings.setMetered(static_cast<NetworkManager::ConnectionSettings::Metered>(m_widget->metered->currentIndex()));
+    settings.setDnsOverTls(static_cast<NetworkManager::ConnectionSettings::DnsOverTls>(m_widget->dnsOverTls->currentIndex() - 1));
 
     return settings.toMap();
 }

@@ -177,6 +177,52 @@ data usage should be restricted.</string>
     </widget>
    </item>
    <item row="5" column="0">
+    <widget class="QLabel" name="dnsOverTlsLabel">
+     <property name="text">
+      <string>DNS over TLS:</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+     <property name="buddy">
+      <cstring>dnsOverTls</cstring>
+     </property>
+    </widget>
+   </item>
+   <item row="5" column="1">
+    <widget class="KComboBox" name="dnsOverTls">
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="MinimumExpanding" vsizetype="Fixed">
+       <horstretch>0</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+     <property name="editable">
+      <bool>false</bool>
+     </property>
+     <item>
+      <property name="text">
+       <string comment="Item in the DNS over TLS: list">Default</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>No</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Opportunistic</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Strict</string>
+      </property>
+     </item>
+    </widget>
+   </item>
+   <item row="6" column="0">
     <spacer name="verticalSpacer">
      <property name="orientation">
       <enum>Qt::Vertical</enum>

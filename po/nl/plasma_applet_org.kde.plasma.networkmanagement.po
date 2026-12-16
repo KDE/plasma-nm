@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 08:19+0000\n"
+"POT-Creation-Date: 2026-12-15 10:12+0000\n"
 "PO-Revision-Date: 2026-11-16 15:02+0100\n"
 "Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -193,14 +193,14 @@ msgctxt "@action:button"
 msgid "Return to Network Connections"
 msgstr "Naar netwerkverbindingen terugkeren"
 
-#: ShareNetworkQrCodePage.qml:33
+#: ShareNetworkQrCodePage.qml:34
 #, kde-format
 msgid "Scan this QR code with another device to connect to the \"%1\" network."
 msgstr ""
 "Deze QR-code scannen met een ander apparaat om te verbinden met het network "
 "\"%1\"."
 
-#: ShareNetworkQrCodePage.qml:108
+#: ShareNetworkQrCodePage.qml:115
 #, kde-format
 msgid "Wi-Fi password:"
 msgstr "Wi-Fi-wachtwoord:"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:08+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-12-01 06:21+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -1136,7 +1136,6 @@ msgstr "დაცული EAP (PEAP)"
 #: editorqml/qml/vpn/sstp/Sstp.qml:43
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:265
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:149
-#: editorqml/qml/vpn/vpnc/VpncAuth.qml:26
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapFast.qml:173
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapLeap.qml:25
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapMd5.qml:22
@@ -1162,12 +1161,12 @@ msgstr "მომხმარებელი:"
 #: editor/settings/ui/pppoe.ui:50 editor/settings/ui/wifisecurity.ui:223
 #: editor/settings/ui/wifisecurity.ui:243 editorqml/qml/PasswordField.qml:15
 #: editorqml/qml/vpn/fortisslvpn/Fortisslvpn.qml:62
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:25
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:24
 #: editorqml/qml/vpn/iodine/Iodine.qml:51
-#: editorqml/qml/vpn/iodine/IodineAuth.qml:23
+#: editorqml/qml/vpn/iodine/IodineAuth.qml:22
 #: editorqml/qml/vpn/l2tp/L2tp.qml:78 editorqml/qml/vpn/openvpn/Openvpn.qml:220
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:37
-#: editorqml/qml/vpn/pptp/Pptp.qml:51 editorqml/qml/vpn/pptp/PptpAuth.qml:23
+#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:35
+#: editorqml/qml/vpn/pptp/Pptp.qml:51 editorqml/qml/vpn/pptp/PptpAuth.qml:22
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:56
 #, kde-format
 msgid "Password:"
@@ -4827,17 +4826,7 @@ msgstr "რეალმი:"
 msgid "Trusted certificate:"
 msgstr "სანდო სერტიფიკატი:"
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:24
-#, kde-format
-msgid "FortiSSLVPN Authentication"
-msgstr "FortiSSLVPN ავთენტიკაცია"
-
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:37
-#, kde-format
-msgid "One Time Password"
-msgstr "ერთჯერადი პაროლი"
-
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:38
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:36
 #, kde-format
 msgid "Token:"
 msgstr "ტოკენი:"
@@ -4895,11 +4884,6 @@ msgid "%1 byte"
 msgid_plural "%1 bytes"
 msgstr[0] "%1 ბაიტი"
 msgstr[1] "%1 ბაიტი"
-
-#: editorqml/qml/vpn/iodine/IodineAuth.qml:22
-#, kde-format
-msgid "Iodine VPN"
-msgstr "Iodine VPN"
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:33
 #, kde-format
@@ -4997,29 +4981,23 @@ msgid "PPP Settings…"
 msgstr "PPP-ის მორგება…"
 
 #: editorqml/qml/vpn/l2tp/L2tpAuth.qml:24
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:36
-#, kde-format
-msgid "L2TP VPN"
-msgstr "L2TP VPN"
-
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:25
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:164
-#: editorqml/qml/vpn/vpnc/VpncAuth.qml:50
+#: editorqml/qml/vpn/vpnc/VpncAuth.qml:25
 #, kde-format
 msgid "User Password:"
 msgstr "მომხმარებლის პაროლი:"
 
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:37
+#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:35
 #, kde-format
 msgid "User Certificate Password:"
 msgstr "მომხმარებლის სერტიფიკატის პაროლი:"
 
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:48
+#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:46
 #, kde-format
 msgid "Machine Certificate Password:"
 msgstr "მანქანის სერტიფიკატის პაროლი:"
 
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:59
+#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:57
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:171
 #, kde-format
 msgid "Pre-shared Key:"
@@ -5357,7 +5335,7 @@ msgstr "IPsec მარშრუტიზატორის IP, ან ჰოს
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:36
 #: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:26
-#: editorqml/qml/vpn/vpnc/Vpnc.qml:67 editorqml/qml/vpn/vpnc/VpncAuth.qml:35
+#: editorqml/qml/vpn/vpnc/Vpnc.qml:67
 #, kde-format
 msgid "Group name:"
 msgstr "ჯგუფის სახელი:"
@@ -5369,14 +5347,14 @@ msgstr ""
 "ჯგუფის სახელი, ან ლოკალური იდენტიფიკატორი, რომელსაც ეს კავშირი ეკუთვნის."
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:51
-#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:39
+#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:38
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:52
 #, kde-format
 msgid "User password:"
 msgstr "მომხმარებლის პაროლი:"
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:64
-#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:50
+#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:49
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:82
 #, kde-format
 msgid "Group password:"
@@ -5412,11 +5390,6 @@ msgstr "ESP ალგორითმები შესათავაზებ�
 #, kde-format
 msgid "(NT-)Domain name for authentication."
 msgstr "(NT-) დომენის სახელი ავთენტიკაციისთვის."
-
-#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:38
-#, kde-format
-msgid "Libreswan VPN"
-msgstr "Libreswan VPN"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:34
 #, kde-format
@@ -6109,19 +6082,13 @@ msgid "Proxy Username:"
 msgstr "პროქსის მომხმარებელი:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:819
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:59
+#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:57
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:54
 #, kde-format
 msgid "Proxy Password:"
 msgstr "პროქსის პაროლი:"
 
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:24
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:36
-#, kde-format
-msgid "OpenVPN VPN"
-msgstr "OpenVPN VPN"
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:48
+#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:46
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:52
 #, kde-format
 msgid "Key Password:"
@@ -6152,16 +6119,6 @@ msgstr "PPTP სერვერი IP ან სახელი."
 #, kde-format
 msgid "Login:"
 msgstr "შესვლა:"
-
-#: editorqml/qml/vpn/pptp/PptpAuth.qml:22
-#, kde-format
-msgid "PPTP VPN"
-msgstr "PPTP VPN"
-
-#: editorqml/qml/vpn/pptp/PptpAuth.qml:24
-#, kde-format
-msgid "Password passed to PPTP when prompted for it."
-msgstr "PPTP-ისთვის მოთხოვნისას გადაცემული პაროლი."
 
 #: editorqml/qml/vpn/ssh/Ssh.qml:43
 #, kde-format
@@ -6230,10 +6187,12 @@ msgstr "დაშორებული მომხმარებლის ს�
 msgid "Do not replace default route"
 msgstr "ნაგულისხმევი რაუტის არ შეცვლა"
 
-#: editorqml/qml/vpn/ssh/SshAuth.qml:23
-#, kde-format
-msgid "SSH VPN"
-msgstr "SSH VPN"
+#: editorqml/qml/vpn/ssh/SshAuth.qml:23 editorqml/qml/vpn/sstp/SstpAuth.qml:22
+#, fuzzy, kde-format
+#| msgid "Password:"
+msgctxt "@label"
+msgid "Password:"
+msgstr "პაროლი:"
 
 #: editorqml/qml/vpn/sstp/Sstp.qml:39
 #, kde-format
@@ -6279,11 +6238,6 @@ msgstr "მისამართი:"
 #, kde-format
 msgid "Credentials"
 msgstr "ავტორიზაციის დეტალები"
-
-#: editorqml/qml/vpn/sstp/SstpAuth.qml:22
-#, kde-format
-msgid "SSTP VPN"
-msgstr "SSTP VPN"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:41
 #, kde-format
@@ -6388,30 +6342,25 @@ msgstr "ESP:"
 msgid "A list of proposals for ESP separated by \";\""
 msgstr "ESP-ის შეთავაზებების \";\"-ით გამოყოფილი სია"
 
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:29
-#, kde-format
-msgid "strongSwan VPN"
-msgstr "strongSwan VPN"
-
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:34
+#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:32
 #, kde-format
 msgctxt "@label:textbox password label for private key password"
 msgid "Private Key Password:"
 msgstr "პირადი გასაღების პაროლი:"
 
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:36
+#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:34
 #, kde-format
 msgctxt "@label:textbox password label for smartcard pin"
 msgid "PIN:"
 msgstr "PIN:"
 
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:38
+#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:36
 #, kde-format
 msgctxt "@label:textbox password label for the pre-shared key"
 msgid "Pre-shared key:"
 msgstr "წინასწარ გაზიარებული გასაღები:"
 
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:40
+#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:38
 #, kde-format
 msgctxt "@label:textbox password label for EAP password"
 msgid "Password:"
@@ -6646,12 +6595,7 @@ msgstr "მკვდარი პარტნიორის გამოვლ�
 msgid "Disable sending DPD packets (set timeout to 0)."
 msgstr "DPD პაკეტების გაგზავნის გათიშვა (ტაიმაუტის განულება)."
 
-#: editorqml/qml/vpn/vpnc/VpncAuth.qml:49
-#, kde-format
-msgid "VPNC Authentication"
-msgstr "VPNC ავთენტიკაცია"
-
-#: editorqml/qml/vpn/vpnc/VpncAuth.qml:61
+#: editorqml/qml/vpn/vpnc/VpncAuth.qml:36
 #, kde-format
 msgid "Group Password:"
 msgstr "ჯგუფის პაროლი:"
@@ -7680,6 +7624,42 @@ msgstr "ატვირთვა"
 #, kde-format
 msgid "Download"
 msgstr "გადმოწერა"
+
+#~ msgid "FortiSSLVPN Authentication"
+#~ msgstr "FortiSSLVPN ავთენტიკაცია"
+
+#~ msgid "One Time Password"
+#~ msgstr "ერთჯერადი პაროლი"
+
+#~ msgid "Iodine VPN"
+#~ msgstr "Iodine VPN"
+
+#~ msgid "L2TP VPN"
+#~ msgstr "L2TP VPN"
+
+#~ msgid "Libreswan VPN"
+#~ msgstr "Libreswan VPN"
+
+#~ msgid "OpenVPN VPN"
+#~ msgstr "OpenVPN VPN"
+
+#~ msgid "PPTP VPN"
+#~ msgstr "PPTP VPN"
+
+#~ msgid "Password passed to PPTP when prompted for it."
+#~ msgstr "PPTP-ისთვის მოთხოვნისას გადაცემული პაროლი."
+
+#~ msgid "SSH VPN"
+#~ msgstr "SSH VPN"
+
+#~ msgid "SSTP VPN"
+#~ msgstr "SSTP VPN"
+
+#~ msgid "strongSwan VPN"
+#~ msgstr "strongSwan VPN"
+
+#~ msgid "VPNC Authentication"
+#~ msgstr "VPNC ავთენტიკაცია"
 
 #~ msgid "0"
 #~ msgstr "0"

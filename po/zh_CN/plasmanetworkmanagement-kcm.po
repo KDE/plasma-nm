@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 01:01+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -80,12 +80,12 @@ msgstr "VPN 连接 (%1)"
 msgid "No file was provided"
 msgstr "没有提供文件"
 
-#: kcm.cpp:682
+#: kcm.cpp:683
 #, kde-format
 msgid "Unknown VPN type"
 msgstr "未知的 VPN 类型"
 
-#: kcm.cpp:725
+#: kcm.cpp:726
 #, kde-format
 msgctxt "Suffix appended to the name of a duplicated connection"
 msgid " (Copy)"

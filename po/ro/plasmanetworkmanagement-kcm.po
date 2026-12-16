@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 01:01+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-03-01 00:20+0000\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
@@ -80,12 +80,12 @@ msgstr "Conexiuni VPN (%1)"
 msgid "No file was provided"
 msgstr "Nu a fost furnizat niciun fișier"
 
-#: kcm.cpp:682
+#: kcm.cpp:683
 #, kde-format
 msgid "Unknown VPN type"
 msgstr "Tip de VPN necunoscut"
 
-#: kcm.cpp:725
+#: kcm.cpp:726
 #, kde-format
 msgctxt "Suffix appended to the name of a duplicated connection"
 msgid " (Copy)"

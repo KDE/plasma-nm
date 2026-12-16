@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:08+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-08-17 14:43+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -1132,7 +1132,6 @@ msgstr "Protected EAP (PEAP)"
 #: editorqml/qml/vpn/sstp/Sstp.qml:43
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:265
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:149
-#: editorqml/qml/vpn/vpnc/VpncAuth.qml:26
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapFast.qml:173
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapLeap.qml:25
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapMd5.qml:22
@@ -1158,12 +1157,12 @@ msgstr "பயனர் பெயர்:"
 #: editor/settings/ui/pppoe.ui:50 editor/settings/ui/wifisecurity.ui:223
 #: editor/settings/ui/wifisecurity.ui:243 editorqml/qml/PasswordField.qml:15
 #: editorqml/qml/vpn/fortisslvpn/Fortisslvpn.qml:62
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:25
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:24
 #: editorqml/qml/vpn/iodine/Iodine.qml:51
-#: editorqml/qml/vpn/iodine/IodineAuth.qml:23
+#: editorqml/qml/vpn/iodine/IodineAuth.qml:22
 #: editorqml/qml/vpn/l2tp/L2tp.qml:78 editorqml/qml/vpn/openvpn/Openvpn.qml:220
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:37
-#: editorqml/qml/vpn/pptp/Pptp.qml:51 editorqml/qml/vpn/pptp/PptpAuth.qml:23
+#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:35
+#: editorqml/qml/vpn/pptp/Pptp.qml:51 editorqml/qml/vpn/pptp/PptpAuth.qml:22
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:56
 #, kde-format
 msgid "Password:"
@@ -4720,19 +4719,7 @@ msgstr "உண்மையான பெயர்"
 msgid "Trusted certificate:"
 msgstr "பயனர் சான்றிதழ்:"
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:24
-#, fuzzy, kde-format
-#| msgid "Authentication"
-msgid "FortiSSLVPN Authentication"
-msgstr "சான்றளித்தல்"
-
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:37
-#, fuzzy, kde-format
-#| msgid "Password:"
-msgid "One Time Password"
-msgstr "கடவுச்சொல்:"
-
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:38
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:36
 #, kde-format
 msgid "Token:"
 msgstr ""
@@ -4791,11 +4778,6 @@ msgid "%1 byte"
 msgid_plural "%1 bytes"
 msgstr[0] " பைட்டுகள்"
 msgstr[1] " பைட்டுகள்"
-
-#: editorqml/qml/vpn/iodine/IodineAuth.qml:22
-#, kde-format
-msgid "Iodine VPN"
-msgstr ""
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:33
 #, kde-format
@@ -4900,32 +4882,26 @@ msgid "PPP Settings…"
 msgstr ""
 
 #: editorqml/qml/vpn/l2tp/L2tpAuth.qml:24
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:36
-#, kde-format
-msgid "L2TP VPN"
-msgstr ""
-
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:25
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:164
-#: editorqml/qml/vpn/vpnc/VpncAuth.qml:50
+#: editorqml/qml/vpn/vpnc/VpncAuth.qml:25
 #, fuzzy, kde-format
 #| msgid "Password:"
 msgid "User Password:"
 msgstr "கடவுச்சொல்:"
 
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:37
+#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:35
 #, fuzzy, kde-format
 #| msgid "User certificate:"
 msgid "User Certificate Password:"
 msgstr "பயனர் சான்றிதழ்:"
 
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:48
+#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:46
 #, fuzzy, kde-format
 #| msgid "User certificate:"
 msgid "Machine Certificate Password:"
 msgstr "பயனர் சான்றிதழ்:"
 
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:59
+#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:57
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:171
 #, fuzzy, kde-format
 #| msgid "Shared Key"
@@ -5255,7 +5231,7 @@ msgstr ""
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:36
 #: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:26
-#: editorqml/qml/vpn/vpnc/Vpnc.qml:67 editorqml/qml/vpn/vpnc/VpncAuth.qml:35
+#: editorqml/qml/vpn/vpnc/Vpnc.qml:67
 #, fuzzy, kde-format
 #| msgid "Username:"
 msgid "Group name:"
@@ -5267,7 +5243,7 @@ msgid "Group name, or local identifier, this connection belongs to."
 msgstr ""
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:51
-#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:39
+#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:38
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:52
 #, fuzzy, kde-format
 #| msgid "Password:"
@@ -5275,7 +5251,7 @@ msgid "User password:"
 msgstr "கடவுச்சொல்:"
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:64
-#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:50
+#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:49
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:82
 #, fuzzy, kde-format
 #| msgid "Password:"
@@ -5314,11 +5290,6 @@ msgstr ""
 #| msgid "Inner authentication:"
 msgid "(NT-)Domain name for authentication."
 msgstr "உள்ளக சான்றளிப்பு:"
-
-#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:38
-#, kde-format
-msgid "Libreswan VPN"
-msgstr ""
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:34
 #, kde-format
@@ -6036,20 +6007,14 @@ msgid "Proxy Username:"
 msgstr "பயனர் பெயர்:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:819
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:59
+#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:57
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:54
 #, fuzzy, kde-format
 #| msgid "Password:"
 msgid "Proxy Password:"
 msgstr "கடவுச்சொல்:"
 
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:24
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:36
-#, kde-format
-msgid "OpenVPN VPN"
-msgstr ""
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:48
+#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:46
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:52
 #, fuzzy, kde-format
 #| msgid "Password:"
@@ -6081,16 +6046,6 @@ msgstr ""
 #: editorqml/qml/vpn/pptp/Pptp.qml:36
 #, kde-format
 msgid "Login:"
-msgstr ""
-
-#: editorqml/qml/vpn/pptp/PptpAuth.qml:22
-#, kde-format
-msgid "PPTP VPN"
-msgstr ""
-
-#: editorqml/qml/vpn/pptp/PptpAuth.qml:24
-#, kde-format
-msgid "Password passed to PPTP when prompted for it."
 msgstr ""
 
 #: editorqml/qml/vpn/ssh/Ssh.qml:43
@@ -6168,10 +6123,12 @@ msgstr "பயனர் பெயர்"
 msgid "Do not replace default route"
 msgstr ""
 
-#: editorqml/qml/vpn/ssh/SshAuth.qml:23
-#, kde-format
-msgid "SSH VPN"
-msgstr ""
+#: editorqml/qml/vpn/ssh/SshAuth.qml:23 editorqml/qml/vpn/sstp/SstpAuth.qml:22
+#, fuzzy, kde-format
+#| msgid "Password:"
+msgctxt "@label"
+msgid "Password:"
+msgstr "கடவுச்சொல்:"
 
 #: editorqml/qml/vpn/sstp/Sstp.qml:39
 #, kde-format
@@ -6218,11 +6175,6 @@ msgstr "முகவரி"
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:261
 #, kde-format
 msgid "Credentials"
-msgstr ""
-
-#: editorqml/qml/vpn/sstp/SstpAuth.qml:22
-#, kde-format
-msgid "SSTP VPN"
 msgstr ""
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:41
@@ -6337,33 +6289,28 @@ msgstr ""
 msgid "A list of proposals for ESP separated by \";\""
 msgstr ""
 
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:29
-#, kde-format
-msgid "strongSwan VPN"
-msgstr ""
-
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:34
+#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:32
 #, fuzzy, kde-format
 #| msgid "Private key password:"
 msgctxt "@label:textbox password label for private key password"
 msgid "Private Key Password:"
 msgstr "கமுக்க சாவிக்கான கடவுச்சொல்:"
 
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:36
+#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:34
 #, fuzzy, kde-format
 #| msgid "PIN:"
 msgctxt "@label:textbox password label for smartcard pin"
 msgid "PIN:"
 msgstr "கடவெண்:"
 
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:38
+#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:36
 #, fuzzy, kde-format
 #| msgid "Shared Key"
 msgctxt "@label:textbox password label for the pre-shared key"
 msgid "Pre-shared key:"
 msgstr "பகிரப்பட்ட சாவி"
 
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:40
+#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:38
 #, fuzzy, kde-format
 #| msgid "Password:"
 msgctxt "@label:textbox password label for EAP password"
@@ -6613,13 +6560,7 @@ msgstr ""
 msgid "Disable sending DPD packets (set timeout to 0)."
 msgstr ""
 
-#: editorqml/qml/vpn/vpnc/VpncAuth.qml:49
-#, fuzzy, kde-format
-#| msgid "Authentication"
-msgid "VPNC Authentication"
-msgstr "சான்றளித்தல்"
-
-#: editorqml/qml/vpn/vpnc/VpncAuth.qml:61
+#: editorqml/qml/vpn/vpnc/VpncAuth.qml:36
 #, fuzzy, kde-format
 #| msgid "Password:"
 msgid "Group Password:"
@@ -7695,6 +7636,21 @@ msgstr ""
 #, kde-format
 msgid "Download"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Authentication"
+#~ msgid "FortiSSLVPN Authentication"
+#~ msgstr "சான்றளித்தல்"
+
+#, fuzzy
+#~| msgid "Password:"
+#~ msgid "One Time Password"
+#~ msgstr "கடவுச்சொல்:"
+
+#, fuzzy
+#~| msgid "Authentication"
+#~ msgid "VPNC Authentication"
+#~ msgstr "சான்றளித்தல்"
 
 #, fuzzy
 #~| msgctxt "Networking is inactive and all devices are disabled"

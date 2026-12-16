@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasmanetworkmanagement-kcm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 01:01+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-07-06 23:18+0900\n"
 "Last-Translator: Ryuichi Yamada <ryuichi_ya220@outlook.jp>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -81,12 +81,12 @@ msgstr "VPN 接続 (%1)"
 msgid "No file was provided"
 msgstr "ファイルが提供されませんでした"
 
-#: kcm.cpp:682
+#: kcm.cpp:683
 #, kde-format
 msgid "Unknown VPN type"
 msgstr "不明の VPN タイプ"
 
-#: kcm.cpp:725
+#: kcm.cpp:726
 #, kde-format
 msgctxt "Suffix appended to the name of a duplicated connection"
 msgid " (Copy)"

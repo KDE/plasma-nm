@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-31 00:53+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-11-14 16:15+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -75,12 +75,12 @@ msgstr "Veza više nije dostupna."
 msgid "No file was provided"
 msgstr "Nije zadat nijedan fajl"
 
-#: kcm.cpp:1343 kcm.cpp:1352
+#: kcm.cpp:1344 kcm.cpp:1353
 #, kde-format
 msgid "Could not read the WireGuard configuration"
 msgstr "Ne mogu da pročitam WireGuard postavu"
 
-#: kcm.cpp:1391
+#: kcm.cpp:1392
 #, kde-format
 msgid "Unknown VPN type"
 msgstr "Nepoznat tip VPN‑a"

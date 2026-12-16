@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 01:01+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2025-11-22 10:08+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic\n"
@@ -80,12 +80,12 @@ msgstr "VPN-tengingar (%1)"
 msgid "No file was provided"
 msgstr "Engin skrá gefin upp"
 
-#: kcm.cpp:682
+#: kcm.cpp:683
 #, kde-format
 msgid "Unknown VPN type"
 msgstr "Óþekkt VPN-gerð"
 
-#: kcm.cpp:725
+#: kcm.cpp:726
 #, kde-format
 msgctxt "Suffix appended to the name of a duplicated connection"
 msgid " (Copy)"

@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasmanetworkmanagement-libs\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:08+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -1152,7 +1152,6 @@ msgstr "PEAP (zaštićeni EAP)"
 #: editorqml/qml/vpn/sstp/Sstp.qml:43
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:265
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:149
-#: editorqml/qml/vpn/vpnc/VpncAuth.qml:26
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapFast.qml:173
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapLeap.qml:25
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapMd5.qml:22
@@ -1178,12 +1177,12 @@ msgstr "Korisničko ime:"
 #: editor/settings/ui/pppoe.ui:50 editor/settings/ui/wifisecurity.ui:223
 #: editor/settings/ui/wifisecurity.ui:243 editorqml/qml/PasswordField.qml:15
 #: editorqml/qml/vpn/fortisslvpn/Fortisslvpn.qml:62
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:25
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:24
 #: editorqml/qml/vpn/iodine/Iodine.qml:51
-#: editorqml/qml/vpn/iodine/IodineAuth.qml:23
+#: editorqml/qml/vpn/iodine/IodineAuth.qml:22
 #: editorqml/qml/vpn/l2tp/L2tp.qml:78 editorqml/qml/vpn/openvpn/Openvpn.qml:220
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:37
-#: editorqml/qml/vpn/pptp/Pptp.qml:51 editorqml/qml/vpn/pptp/PptpAuth.qml:23
+#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:35
+#: editorqml/qml/vpn/pptp/Pptp.qml:51 editorqml/qml/vpn/pptp/PptpAuth.qml:22
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:56
 #, kde-format
 msgid "Password:"
@@ -4861,17 +4860,7 @@ msgstr "Carstvo:"
 msgid "Trusted certificate:"
 msgstr "Pouzdani sertifikat:"
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:24
-#, kde-format
-msgid "FortiSSLVPN Authentication"
-msgstr "Autentifikacija za Fortinetov SSL VPN"
-
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:37
-#, kde-format
-msgid "One Time Password"
-msgstr "Jednokratna lozinka"
-
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:38
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:36
 #, kde-format
 msgid "Token:"
 msgstr "Token:"
@@ -4931,11 +4920,6 @@ msgstr[0] "%1 bajt"
 msgstr[1] "%1 bajta"
 msgstr[2] "%1 bajtova"
 msgstr[3] "%1 bajt"
-
-#: editorqml/qml/vpn/iodine/IodineAuth.qml:22
-#, kde-format
-msgid "Iodine VPN"
-msgstr "VPN preko Iodinea"
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:33
 #, kde-format
@@ -5034,29 +5018,23 @@ msgid "PPP Settings…"
 msgstr "PPP postavke…"
 
 #: editorqml/qml/vpn/l2tp/L2tpAuth.qml:24
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:36
-#, kde-format
-msgid "L2TP VPN"
-msgstr "L2TP VPN"
-
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:25
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:164
-#: editorqml/qml/vpn/vpnc/VpncAuth.qml:50
+#: editorqml/qml/vpn/vpnc/VpncAuth.qml:25
 #, kde-format
 msgid "User Password:"
 msgstr "Korisnička lozinka:"
 
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:37
+#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:35
 #, kde-format
 msgid "User Certificate Password:"
 msgstr "Lozinka korisničkog sertifikata:"
 
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:48
+#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:46
 #, kde-format
 msgid "Machine Certificate Password:"
 msgstr "Lozinka sertifikata mašine:"
 
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:59
+#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:57
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:171
 #, kde-format
 msgid "Pre-shared Key:"
@@ -5391,7 +5369,7 @@ msgstr "IP adresa ili ime domaćina IPsec mrežnog izlaza."
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:36
 #: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:26
-#: editorqml/qml/vpn/vpnc/Vpnc.qml:67 editorqml/qml/vpn/vpnc/VpncAuth.qml:35
+#: editorqml/qml/vpn/vpnc/Vpnc.qml:67
 #, kde-format
 msgid "Group name:"
 msgstr "Ime grupe:"
@@ -5402,14 +5380,14 @@ msgid "Group name, or local identifier, this connection belongs to."
 msgstr "Ime grupe, ili lokalni identifikator, kojoj ova veza pripada."
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:51
-#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:39
+#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:38
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:52
 #, kde-format
 msgid "User password:"
 msgstr "Korisnička lozinka:"
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:64
-#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:50
+#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:49
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:82
 #, kde-format
 msgid "Group password:"
@@ -5445,11 +5423,6 @@ msgstr "Predloženi ESP algoritmi. Ostavite prazno za podrazumijevane."
 #, kde-format
 msgid "(NT-)Domain name for authentication."
 msgstr "Ime (NT-)domena za autentifikaciju."
-
-#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:38
-#, kde-format
-msgid "Libreswan VPN"
-msgstr "VPN preko Libreswan"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:34
 #, kde-format
@@ -6140,19 +6113,13 @@ msgid "Proxy Username:"
 msgstr "Korisničko ime za proksi:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:819
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:59
+#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:57
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:54
 #, kde-format
 msgid "Proxy Password:"
 msgstr "Lozinka proksija:"
 
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:24
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:36
-#, kde-format
-msgid "OpenVPN VPN"
-msgstr "VPN preko OpenVPN‑a"
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:48
+#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:46
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:52
 #, kde-format
 msgid "Key Password:"
@@ -6183,16 +6150,6 @@ msgstr "IP adresa ili ime PPTP servera."
 #, kde-format
 msgid "Login:"
 msgstr "Prijava:"
-
-#: editorqml/qml/vpn/pptp/PptpAuth.qml:22
-#, kde-format
-msgid "PPTP VPN"
-msgstr "PPTP VPN"
-
-#: editorqml/qml/vpn/pptp/PptpAuth.qml:24
-#, kde-format
-msgid "Password passed to PPTP when prompted for it."
-msgstr "Lozinka za prosljeđivanje PPTP‑u kada je zatraži."
 
 #: editorqml/qml/vpn/ssh/Ssh.qml:43
 #, kde-format
@@ -6261,10 +6218,12 @@ msgstr "Udaljeno korisničko ime"
 msgid "Do not replace default route"
 msgstr "Ne mijenjaj podrazumijevanu rutu"
 
-#: editorqml/qml/vpn/ssh/SshAuth.qml:23
-#, kde-format
-msgid "SSH VPN"
-msgstr "SSH VPN"
+#: editorqml/qml/vpn/ssh/SshAuth.qml:23 editorqml/qml/vpn/sstp/SstpAuth.qml:22
+#, fuzzy, kde-format
+#| msgid "Password:"
+msgctxt "@label"
+msgid "Password:"
+msgstr "Lozinka:"
 
 #: editorqml/qml/vpn/sstp/Sstp.qml:39
 #, kde-format
@@ -6310,11 +6269,6 @@ msgstr "Adresa:"
 #, kde-format
 msgid "Credentials"
 msgstr "Akreditivi"
-
-#: editorqml/qml/vpn/sstp/SstpAuth.qml:22
-#, kde-format
-msgid "SSTP VPN"
-msgstr "SSTP VPN"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:41
 #, kde-format
@@ -6419,30 +6373,25 @@ msgstr "ESP:"
 msgid "A list of proposals for ESP separated by \";\""
 msgstr "Spisak prijedloga za ESP, razdvojenih sa „;“"
 
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:29
-#, kde-format
-msgid "strongSwan VPN"
-msgstr "VPN preko strongSwana"
-
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:34
+#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:32
 #, kde-format
 msgctxt "@label:textbox password label for private key password"
 msgid "Private Key Password:"
 msgstr "Lozinka privatnog ključa:"
 
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:36
+#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:34
 #, kde-format
 msgctxt "@label:textbox password label for smartcard pin"
 msgid "PIN:"
 msgstr "PIN:"
 
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:38
+#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:36
 #, kde-format
 msgctxt "@label:textbox password label for the pre-shared key"
 msgid "Pre-shared key:"
 msgstr "Pretpodijeljeni ključ:"
 
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:40
+#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:38
 #, kde-format
 msgctxt "@label:textbox password label for EAP password"
 msgid "Password:"
@@ -6676,12 +6625,7 @@ msgstr "Bez otkrivanja mrtvih parnjaka"
 msgid "Disable sending DPD packets (set timeout to 0)."
 msgstr "Bez slanja DPD paketa (postavlja prekovrijeme na 0)."
 
-#: editorqml/qml/vpn/vpnc/VpncAuth.qml:49
-#, kde-format
-msgid "VPNC Authentication"
-msgstr "Autentifikacija za VPNC"
-
-#: editorqml/qml/vpn/vpnc/VpncAuth.qml:61
+#: editorqml/qml/vpn/vpnc/VpncAuth.qml:36
 #, kde-format
 msgid "Group Password:"
 msgstr "Grupna lozinka:"
@@ -7722,3 +7666,39 @@ msgstr "Otpremanje"
 #, kde-format
 msgid "Download"
 msgstr "Preuzimanje"
+
+#~ msgid "FortiSSLVPN Authentication"
+#~ msgstr "Autentifikacija za Fortinetov SSL VPN"
+
+#~ msgid "One Time Password"
+#~ msgstr "Jednokratna lozinka"
+
+#~ msgid "Iodine VPN"
+#~ msgstr "VPN preko Iodinea"
+
+#~ msgid "L2TP VPN"
+#~ msgstr "L2TP VPN"
+
+#~ msgid "Libreswan VPN"
+#~ msgstr "VPN preko Libreswan"
+
+#~ msgid "OpenVPN VPN"
+#~ msgstr "VPN preko OpenVPN‑a"
+
+#~ msgid "PPTP VPN"
+#~ msgstr "PPTP VPN"
+
+#~ msgid "Password passed to PPTP when prompted for it."
+#~ msgstr "Lozinka za prosljeđivanje PPTP‑u kada je zatraži."
+
+#~ msgid "SSH VPN"
+#~ msgstr "SSH VPN"
+
+#~ msgid "SSTP VPN"
+#~ msgstr "SSTP VPN"
+
+#~ msgid "strongSwan VPN"
+#~ msgstr "VPN preko strongSwana"
+
+#~ msgid "VPNC Authentication"
+#~ msgstr "Autentifikacija za VPNC"

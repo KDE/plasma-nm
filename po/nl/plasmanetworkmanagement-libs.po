@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:08+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-12-01 12:35+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -1134,7 +1134,6 @@ msgstr "Beschermde EAP (PEAP)"
 #: editorqml/qml/vpn/sstp/Sstp.qml:43
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:265
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:149
-#: editorqml/qml/vpn/vpnc/VpncAuth.qml:26
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapFast.qml:173
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapLeap.qml:25
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapMd5.qml:22
@@ -1160,12 +1159,12 @@ msgstr "Gebruikersnaam:"
 #: editor/settings/ui/pppoe.ui:50 editor/settings/ui/wifisecurity.ui:223
 #: editor/settings/ui/wifisecurity.ui:243 editorqml/qml/PasswordField.qml:15
 #: editorqml/qml/vpn/fortisslvpn/Fortisslvpn.qml:62
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:25
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:24
 #: editorqml/qml/vpn/iodine/Iodine.qml:51
-#: editorqml/qml/vpn/iodine/IodineAuth.qml:23
+#: editorqml/qml/vpn/iodine/IodineAuth.qml:22
 #: editorqml/qml/vpn/l2tp/L2tp.qml:78 editorqml/qml/vpn/openvpn/Openvpn.qml:220
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:37
-#: editorqml/qml/vpn/pptp/Pptp.qml:51 editorqml/qml/vpn/pptp/PptpAuth.qml:23
+#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:35
+#: editorqml/qml/vpn/pptp/Pptp.qml:51 editorqml/qml/vpn/pptp/PptpAuth.qml:22
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:56
 #, kde-format
 msgid "Password:"
@@ -4836,17 +4835,7 @@ msgstr "Domein:"
 msgid "Trusted certificate:"
 msgstr "Vertrouwd certificaat:"
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:24
-#, kde-format
-msgid "FortiSSLVPN Authentication"
-msgstr "FortiSSLVPN-authenticatie"
-
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:37
-#, kde-format
-msgid "One Time Password"
-msgstr "Eenmalig wachtwoord"
-
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:38
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:36
 #, kde-format
 msgid "Token:"
 msgstr "Token:"
@@ -4904,11 +4893,6 @@ msgid "%1 byte"
 msgid_plural "%1 bytes"
 msgstr[0] "%1 byte"
 msgstr[1] "%1 bytes"
-
-#: editorqml/qml/vpn/iodine/IodineAuth.qml:22
-#, kde-format
-msgid "Iodine VPN"
-msgstr "Iodine-VPN"
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:33
 #, kde-format
@@ -5009,29 +4993,23 @@ msgid "PPP Settings…"
 msgstr "PPP-instellingen…"
 
 #: editorqml/qml/vpn/l2tp/L2tpAuth.qml:24
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:36
-#, kde-format
-msgid "L2TP VPN"
-msgstr "L2TP VPN"
-
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:25
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:164
-#: editorqml/qml/vpn/vpnc/VpncAuth.qml:50
+#: editorqml/qml/vpn/vpnc/VpncAuth.qml:25
 #, kde-format
 msgid "User Password:"
 msgstr "Gebruikerswachtwoord:"
 
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:37
+#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:35
 #, kde-format
 msgid "User Certificate Password:"
 msgstr "Wachtwoord van gebruikerscertificaat:"
 
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:48
+#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:46
 #, kde-format
 msgid "Machine Certificate Password:"
 msgstr "Wachtwoord van machinecertificaat:"
 
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:59
+#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:57
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:171
 #, kde-format
 msgid "Pre-shared Key:"
@@ -5369,7 +5347,7 @@ msgstr "IP-adres of hostnaam van de IPsec-gateway."
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:36
 #: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:26
-#: editorqml/qml/vpn/vpnc/Vpnc.qml:67 editorqml/qml/vpn/vpnc/VpncAuth.qml:35
+#: editorqml/qml/vpn/vpnc/Vpnc.qml:67
 #, kde-format
 msgid "Group name:"
 msgstr "Groepsnaam:"
@@ -5380,14 +5358,14 @@ msgid "Group name, or local identifier, this connection belongs to."
 msgstr "Groepsnaam of lokale identifier waar deze verbinding toe behoort."
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:51
-#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:39
+#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:38
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:52
 #, kde-format
 msgid "User password:"
 msgstr "Gebruikerswachtwoord:"
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:64
-#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:50
+#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:49
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:82
 #, kde-format
 msgid "Group password:"
@@ -5423,11 +5401,6 @@ msgstr "Voor te stellen ESP-algoritmes. Leeg laten voor de standaarden."
 #, kde-format
 msgid "(NT-)Domain name for authentication."
 msgstr "(NT)-domeinnaam voor authenticatie."
-
-#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:38
-#, kde-format
-msgid "Libreswan VPN"
-msgstr "Libreswan-VPN"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:34
 #, kde-format
@@ -6125,19 +6098,13 @@ msgid "Proxy Username:"
 msgstr "Proxy-gebruikersnaam:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:819
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:59
+#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:57
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:54
 #, kde-format
 msgid "Proxy Password:"
 msgstr "Wachtwoord van proxy:"
 
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:24
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:36
-#, kde-format
-msgid "OpenVPN VPN"
-msgstr "OpenVPN VPN"
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:48
+#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:46
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:52
 #, kde-format
 msgid "Key Password:"
@@ -6168,16 +6135,6 @@ msgstr "PPTP server IP-adres of naam."
 #, kde-format
 msgid "Login:"
 msgstr "Aanmelden:"
-
-#: editorqml/qml/vpn/pptp/PptpAuth.qml:22
-#, kde-format
-msgid "PPTP VPN"
-msgstr "PPTP VPN"
-
-#: editorqml/qml/vpn/pptp/PptpAuth.qml:24
-#, kde-format
-msgid "Password passed to PPTP when prompted for it."
-msgstr "Wachtwoord doorgegeven aan PPTP wanneer er om wordt gevraagd."
 
 #: editorqml/qml/vpn/ssh/Ssh.qml:43
 #, kde-format
@@ -6246,10 +6203,12 @@ msgstr "Gebruikersnaam op afstand"
 msgid "Do not replace default route"
 msgstr "Default route niet vervangen"
 
-#: editorqml/qml/vpn/ssh/SshAuth.qml:23
-#, kde-format
-msgid "SSH VPN"
-msgstr "SSH VPN"
+#: editorqml/qml/vpn/ssh/SshAuth.qml:23 editorqml/qml/vpn/sstp/SstpAuth.qml:22
+#, fuzzy, kde-format
+#| msgid "Password:"
+msgctxt "@label"
+msgid "Password:"
+msgstr "Wachtwoord:"
 
 #: editorqml/qml/vpn/sstp/Sstp.qml:39
 #, kde-format
@@ -6295,11 +6254,6 @@ msgstr "Adres:"
 #, kde-format
 msgid "Credentials"
 msgstr "Credentials"
-
-#: editorqml/qml/vpn/sstp/SstpAuth.qml:22
-#, kde-format
-msgid "SSTP VPN"
-msgstr "SSTP VPN"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:41
 #, kde-format
@@ -6404,30 +6358,25 @@ msgstr "ESP:"
 msgid "A list of proposals for ESP separated by \";\""
 msgstr "Een lijst met voorstellen voor ESP gescheiden door \";\""
 
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:29
-#, kde-format
-msgid "strongSwan VPN"
-msgstr "strongSwan-VPN"
-
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:34
+#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:32
 #, kde-format
 msgctxt "@label:textbox password label for private key password"
 msgid "Private Key Password:"
 msgstr "Wachtwoord van private sleutel:"
 
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:36
+#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:34
 #, kde-format
 msgctxt "@label:textbox password label for smartcard pin"
 msgid "PIN:"
 msgstr "PIN:"
 
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:38
+#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:36
 #, kde-format
 msgctxt "@label:textbox password label for the pre-shared key"
 msgid "Pre-shared key:"
 msgstr "Vooraf gedeelde sleutel:"
 
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:40
+#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:38
 #, kde-format
 msgctxt "@label:textbox password label for EAP password"
 msgid "Password:"
@@ -6663,12 +6612,7 @@ msgstr "Dead-peer-detectie uitschakelen"
 msgid "Disable sending DPD packets (set timeout to 0)."
 msgstr "Zenden van DPD-pakketten uitschakelen (stelt de timeout op 0)."
 
-#: editorqml/qml/vpn/vpnc/VpncAuth.qml:49
-#, kde-format
-msgid "VPNC Authentication"
-msgstr "VPNC-authenticatie"
-
-#: editorqml/qml/vpn/vpnc/VpncAuth.qml:61
+#: editorqml/qml/vpn/vpnc/VpncAuth.qml:36
 #, kde-format
 msgid "Group Password:"
 msgstr "Groepswachtwoord:"
@@ -7700,6 +7644,42 @@ msgstr "Uploaden"
 #, kde-format
 msgid "Download"
 msgstr "Downloaden"
+
+#~ msgid "FortiSSLVPN Authentication"
+#~ msgstr "FortiSSLVPN-authenticatie"
+
+#~ msgid "One Time Password"
+#~ msgstr "Eenmalig wachtwoord"
+
+#~ msgid "Iodine VPN"
+#~ msgstr "Iodine-VPN"
+
+#~ msgid "L2TP VPN"
+#~ msgstr "L2TP VPN"
+
+#~ msgid "Libreswan VPN"
+#~ msgstr "Libreswan-VPN"
+
+#~ msgid "OpenVPN VPN"
+#~ msgstr "OpenVPN VPN"
+
+#~ msgid "PPTP VPN"
+#~ msgstr "PPTP VPN"
+
+#~ msgid "Password passed to PPTP when prompted for it."
+#~ msgstr "Wachtwoord doorgegeven aan PPTP wanneer er om wordt gevraagd."
+
+#~ msgid "SSH VPN"
+#~ msgstr "SSH VPN"
+
+#~ msgid "SSTP VPN"
+#~ msgstr "SSTP VPN"
+
+#~ msgid "strongSwan VPN"
+#~ msgstr "strongSwan-VPN"
+
+#~ msgid "VPNC Authentication"
+#~ msgstr "VPNC-authenticatie"
 
 #~ msgid "0"
 #~ msgstr "0"

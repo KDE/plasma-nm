@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 08:19+0000\n"
+"POT-Creation-Date: 2026-12-15 10:12+0000\n"
 "PO-Revision-Date: 2023-03-03 09:54+0700\n"
 "Last-Translator: Linerly <linerly@protonmail.com>\n"
 "Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
@@ -201,12 +201,12 @@ msgctxt "@action:button"
 msgid "Return to Network Connections"
 msgstr "&Konfigurasikan Koneksi Jaringan..."
 
-#: ShareNetworkQrCodePage.qml:33
+#: ShareNetworkQrCodePage.qml:34
 #, kde-format
 msgid "Scan this QR code with another device to connect to the \"%1\" network."
 msgstr ""
 
-#: ShareNetworkQrCodePage.qml:108
+#: ShareNetworkQrCodePage.qml:115
 #, kde-format
 msgid "Wi-Fi password:"
 msgstr ""

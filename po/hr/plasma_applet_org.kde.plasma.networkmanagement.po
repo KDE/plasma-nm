@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 08:19+0000\n"
+"POT-Creation-Date: 2026-12-15 10:12+0000\n"
 "PO-Revision-Date: 2011-06-27 14:57+0200\n"
 "Last-Translator: Marko Dimjašević <marko@dimjasevic.net>\n"
 "Language-Team: Croatian <kde-croatia-list@lists.sourceforge.net>\n"
@@ -209,12 +209,12 @@ msgctxt "@action:button"
 msgid "Return to Network Connections"
 msgstr "Uredi mrežnu vezu"
 
-#: ShareNetworkQrCodePage.qml:33
+#: ShareNetworkQrCodePage.qml:34
 #, kde-format
 msgid "Scan this QR code with another device to connect to the \"%1\" network."
 msgstr ""
 
-#: ShareNetworkQrCodePage.qml:108
+#: ShareNetworkQrCodePage.qml:115
 #, fuzzy, kde-format
 #| msgid "Password:"
 msgid "Wi-Fi password:"

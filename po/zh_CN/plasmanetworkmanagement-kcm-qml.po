@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-31 00:53+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-07-17 18:51\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -76,12 +76,12 @@ msgstr "此连接已不可用。"
 msgid "No file was provided"
 msgstr "没有提供文件"
 
-#: kcm.cpp:1343 kcm.cpp:1352
+#: kcm.cpp:1344 kcm.cpp:1353
 #, kde-format
 msgid "Could not read the WireGuard configuration"
 msgstr "无法读取 WireGuard 配置"
 
-#: kcm.cpp:1391
+#: kcm.cpp:1392
 #, kde-format
 msgid "Unknown VPN type"
 msgstr "未知的 VPN 类型"

@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:02+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2015-04-29 08:46+0200\n"
 "Last-Translator: Bjørn Steensrud <bjornst@skogkatt.homelinux.org>\n"
 "Language-Team: Norwegian Bokmål <l10n-no@nuug.no>\n"
@@ -80,62 +80,62 @@ msgctxt "Mobile Connection Wizard"
 msgid "APN: %1"
 msgstr ""
 
-#: ../kdedqml/passwordprompt.cpp:54
+#: ../kdedqml/passwordprompt.cpp:80
 #, fuzzy, kde-format
 msgctxt "@info:status"
 msgid "No secrets were requested"
 msgstr "Ingen hemmeligheter ble oppgitt"
 
-#: ../kdedqml/passwordprompt.cpp:62 passworddialog.cpp:90
+#: ../kdedqml/passwordprompt.cpp:88 passworddialog.cpp:90
 #, fuzzy, kde-format
 msgctxt "@info:status 'secrets' means the authentication needed for a VPN"
 msgid "No secrets were requested"
 msgstr "Ingen hemmeligheter ble oppgitt"
 
-#: ../kdedqml/passwordprompt.cpp:74 passworddialog.cpp:99
+#: ../kdedqml/passwordprompt.cpp:100 passworddialog.cpp:99
 #, kde-format
 msgid "Incorrect password for the Wi-Fi network \"%1\". Please try again."
 msgstr ""
 
-#: ../kdedqml/passwordprompt.cpp:75 passworddialog.cpp:101
+#: ../kdedqml/passwordprompt.cpp:101 passworddialog.cpp:101
 #, kde-format
 msgid "Enter the password for the Wi-Fi network \"%1\":"
 msgstr ""
 
-#: ../kdedqml/passwordprompt.cpp:77 passworddialog.cpp:105
+#: ../kdedqml/passwordprompt.cpp:103 passworddialog.cpp:105
 #, kde-format
 msgid "Incorrect password for the connection \"%1\". Please try again."
 msgstr ""
 
-#: ../kdedqml/passwordprompt.cpp:78 passworddialog.cpp:107
+#: ../kdedqml/passwordprompt.cpp:104 passworddialog.cpp:107
 #, kde-format
 msgid "Enter the password for the connection \"%1\":"
 msgstr ""
 
-#: ../kdedqml/passwordprompt.cpp:83 passworddialog.cpp:114
+#: ../kdedqml/passwordprompt.cpp:109 passworddialog.cpp:114
 #, fuzzy, kde-format
 #| msgid "Password:"
 msgctxt "@title:dialog The placeholder is the type of connection, e.g. 'Wi-Fi'"
 msgid "%1 Password"
 msgstr "Passord:"
 
-#: ../kdedqml/passwordprompt.cpp:94 passworddialog.cpp:121
+#: ../kdedqml/passwordprompt.cpp:118 passworddialog.cpp:121
 #, kde-format
 msgctxt "@info:status"
 msgid "VPN settings are missing"
 msgstr ""
 
-#: ../kdedqml/passwordprompt.cpp:103
+#: ../kdedqml/passwordprompt.cpp:149
 #, kde-format
 msgid "Cannot ask for the secrets of a %1 connection."
 msgstr ""
 
-#: ../kdedqml/passwordprompt.cpp:107 passworddialog.cpp:135
+#: ../kdedqml/passwordprompt.cpp:153 passworddialog.cpp:135
 #, kde-format
 msgid "Provide the secrets for the VPN connection \"%1\":"
 msgstr ""
 
-#: ../kdedqml/passwordprompt.cpp:108 passworddialog.cpp:136
+#: ../kdedqml/passwordprompt.cpp:154 passworddialog.cpp:136
 #, kde-format
 msgid "VPN secrets (%1) dialog"
 msgstr ""

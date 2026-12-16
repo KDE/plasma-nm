@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: networkmanagement_openvpnui\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 08:19+0000\n"
+"POT-Creation-Date: 2026-12-15 10:12+0000\n"
 "PO-Revision-Date: 2026-12-02 19:12+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -196,12 +196,12 @@ msgctxt "@action:button"
 msgid "Return to Network Connections"
 msgstr "回到網路連線"
 
-#: ShareNetworkQrCodePage.qml:33
+#: ShareNetworkQrCodePage.qml:34
 #, kde-format
 msgid "Scan this QR code with another device to connect to the \"%1\" network."
 msgstr "用另一個裝置掃描這個 QR 碼來連線到「%1」網路。"
 
-#: ShareNetworkQrCodePage.qml:108
+#: ShareNetworkQrCodePage.qml:115
 #, kde-format
 msgid "Wi-Fi password:"
 msgstr "Wi-Fi 密碼："

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-31 00:53+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-11-03 22:18+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -75,12 +75,12 @@ msgstr "Bağlantı artık kullanılabilir değil."
 msgid "No file was provided"
 msgstr "Sağlanan dosya yok."
 
-#: kcm.cpp:1343 kcm.cpp:1352
+#: kcm.cpp:1344 kcm.cpp:1353
 #, kde-format
 msgid "Could not read the WireGuard configuration"
 msgstr "WireGuard yapılandırması okunamadı."
 
-#: kcm.cpp:1391
+#: kcm.cpp:1392
 #, kde-format
 msgid "Unknown VPN type"
 msgstr "Bilinmeyen VPN türü"

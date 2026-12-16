@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-31 00:53+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-11-21 18:22+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -77,12 +77,12 @@ msgstr "Η σύνδεση δεν είναι πλέον διαθέσιμη."
 msgid "No file was provided"
 msgstr "Δεν δόθηκε αρχείο"
 
-#: kcm.cpp:1343 kcm.cpp:1352
+#: kcm.cpp:1344 kcm.cpp:1353
 #, kde-format
 msgid "Could not read the WireGuard configuration"
 msgstr "Αδυναμία ανάγνωσης των ρυθμίσεων WireGuard"
 
-#: kcm.cpp:1391
+#: kcm.cpp:1392
 #, kde-format
 msgid "Unknown VPN type"
 msgstr "Άγνωστος τύπος VPN"

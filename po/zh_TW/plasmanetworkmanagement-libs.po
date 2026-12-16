@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:08+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-12-09 00:01+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -1132,7 +1132,6 @@ msgstr "保護模式 EAP (PEAP)"
 #: editorqml/qml/vpn/sstp/Sstp.qml:43
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:265
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:149
-#: editorqml/qml/vpn/vpnc/VpncAuth.qml:26
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapFast.qml:173
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapLeap.qml:25
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapMd5.qml:22
@@ -1158,12 +1157,12 @@ msgstr "使用者名稱："
 #: editor/settings/ui/pppoe.ui:50 editor/settings/ui/wifisecurity.ui:223
 #: editor/settings/ui/wifisecurity.ui:243 editorqml/qml/PasswordField.qml:15
 #: editorqml/qml/vpn/fortisslvpn/Fortisslvpn.qml:62
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:25
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:24
 #: editorqml/qml/vpn/iodine/Iodine.qml:51
-#: editorqml/qml/vpn/iodine/IodineAuth.qml:23
+#: editorqml/qml/vpn/iodine/IodineAuth.qml:22
 #: editorqml/qml/vpn/l2tp/L2tp.qml:78 editorqml/qml/vpn/openvpn/Openvpn.qml:220
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:37
-#: editorqml/qml/vpn/pptp/Pptp.qml:51 editorqml/qml/vpn/pptp/PptpAuth.qml:23
+#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:35
+#: editorqml/qml/vpn/pptp/Pptp.qml:51 editorqml/qml/vpn/pptp/PptpAuth.qml:22
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:56
 #, kde-format
 msgid "Password:"
@@ -4751,17 +4750,7 @@ msgstr "領域："
 msgid "Trusted certificate:"
 msgstr "受認可的憑證："
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:24
-#, kde-format
-msgid "FortiSSLVPN Authentication"
-msgstr "FortiSSLVPN 認證"
-
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:37
-#, kde-format
-msgid "One Time Password"
-msgstr "一次性密碼"
-
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:38
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:36
 #, kde-format
 msgid "Token:"
 msgstr "權杖："
@@ -4814,11 +4803,6 @@ msgstr "自動"
 msgid "%1 byte"
 msgid_plural "%1 bytes"
 msgstr[0] "%1 位元組"
-
-#: editorqml/qml/vpn/iodine/IodineAuth.qml:22
-#, kde-format
-msgid "Iodine VPN"
-msgstr "Iodine VPN"
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:33
 #, kde-format
@@ -4915,29 +4899,23 @@ msgid "PPP Settings…"
 msgstr "PPP 設定…"
 
 #: editorqml/qml/vpn/l2tp/L2tpAuth.qml:24
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:36
-#, kde-format
-msgid "L2TP VPN"
-msgstr "L2TP VPN"
-
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:25
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:164
-#: editorqml/qml/vpn/vpnc/VpncAuth.qml:50
+#: editorqml/qml/vpn/vpnc/VpncAuth.qml:25
 #, kde-format
 msgid "User Password:"
 msgstr "使用者密碼："
 
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:37
+#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:35
 #, kde-format
 msgid "User Certificate Password:"
 msgstr "使用者憑證密碼："
 
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:48
+#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:46
 #, kde-format
 msgid "Machine Certificate Password:"
 msgstr "機器憑證密碼："
 
-#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:59
+#: editorqml/qml/vpn/l2tp/L2tpAuth.qml:57
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:171
 #, kde-format
 msgid "Pre-shared Key:"
@@ -5262,7 +5240,7 @@ msgstr "IPsec 閘道器的 IP 位址或主機名稱。"
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:36
 #: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:26
-#: editorqml/qml/vpn/vpnc/Vpnc.qml:67 editorqml/qml/vpn/vpnc/VpncAuth.qml:35
+#: editorqml/qml/vpn/vpnc/Vpnc.qml:67
 #, kde-format
 msgid "Group name:"
 msgstr "群組名稱："
@@ -5273,14 +5251,14 @@ msgid "Group name, or local identifier, this connection belongs to."
 msgstr "這個連線所屬的群組名稱或本地識別子。"
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:51
-#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:39
+#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:38
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:52
 #, kde-format
 msgid "User password:"
 msgstr "使用者密碼："
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:64
-#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:50
+#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:49
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:82
 #, kde-format
 msgid "Group password:"
@@ -5316,11 +5294,6 @@ msgstr "要提案使用的 ESP 演算法。留空以使用預設值。"
 #, kde-format
 msgid "(NT-)Domain name for authentication."
 msgstr "驗證用的 (NT) 網域的名稱。"
-
-#: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:38
-#, kde-format
-msgid "Libreswan VPN"
-msgstr "Libreswan VPN"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:34
 #, kde-format
@@ -5997,19 +5970,13 @@ msgid "Proxy Username:"
 msgstr "代理伺服器使用者名稱："
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:819
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:59
+#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:57
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:54
 #, kde-format
 msgid "Proxy Password:"
 msgstr "代理伺服器密碼："
 
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:24
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:36
-#, kde-format
-msgid "OpenVPN VPN"
-msgstr "OpenVPN VPN"
-
-#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:48
+#: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:46
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:52
 #, kde-format
 msgid "Key Password:"
@@ -6040,16 +6007,6 @@ msgstr "PPTP 伺服器 IP 或名稱。"
 #, kde-format
 msgid "Login:"
 msgstr "登入："
-
-#: editorqml/qml/vpn/pptp/PptpAuth.qml:22
-#, kde-format
-msgid "PPTP VPN"
-msgstr "PPTP VPN"
-
-#: editorqml/qml/vpn/pptp/PptpAuth.qml:24
-#, kde-format
-msgid "Password passed to PPTP when prompted for it."
-msgstr "當提示輸入密碼時，傳遞給 PPTP 的密碼。"
 
 #: editorqml/qml/vpn/ssh/Ssh.qml:43
 #, kde-format
@@ -6118,10 +6075,12 @@ msgstr "遠端使用者名稱"
 msgid "Do not replace default route"
 msgstr "不要取代預設路由"
 
-#: editorqml/qml/vpn/ssh/SshAuth.qml:23
-#, kde-format
-msgid "SSH VPN"
-msgstr "SSH VPN"
+#: editorqml/qml/vpn/ssh/SshAuth.qml:23 editorqml/qml/vpn/sstp/SstpAuth.qml:22
+#, fuzzy, kde-format
+#| msgid "Password:"
+msgctxt "@label"
+msgid "Password:"
+msgstr "密碼："
 
 #: editorqml/qml/vpn/sstp/Sstp.qml:39
 #, kde-format
@@ -6167,11 +6126,6 @@ msgstr "位址："
 #, kde-format
 msgid "Credentials"
 msgstr "認證資訊"
-
-#: editorqml/qml/vpn/sstp/SstpAuth.qml:22
-#, kde-format
-msgid "SSTP VPN"
-msgstr "SSTP VPN"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:41
 #, kde-format
@@ -6276,30 +6230,25 @@ msgstr "ESP："
 msgid "A list of proposals for ESP separated by \";\""
 msgstr "ESP 提案列表（使用「;」分隔）"
 
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:29
-#, kde-format
-msgid "strongSwan VPN"
-msgstr "strongSwan VPN"
-
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:34
+#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:32
 #, kde-format
 msgctxt "@label:textbox password label for private key password"
 msgid "Private Key Password:"
 msgstr "私鑰密碼："
 
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:36
+#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:34
 #, kde-format
 msgctxt "@label:textbox password label for smartcard pin"
 msgid "PIN:"
 msgstr "PIN 碼："
 
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:38
+#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:36
 #, kde-format
 msgctxt "@label:textbox password label for the pre-shared key"
 msgid "Pre-shared key:"
 msgstr "預共享金鑰："
 
-#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:40
+#: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:38
 #, kde-format
 msgctxt "@label:textbox password label for EAP password"
 msgid "Password:"
@@ -6533,12 +6482,7 @@ msgstr "關閉已死端點偵測（Dead Peer Detection）"
 msgid "Disable sending DPD packets (set timeout to 0)."
 msgstr "關閉傳送 DPD 封包（將逾時設為 0）。"
 
-#: editorqml/qml/vpn/vpnc/VpncAuth.qml:49
-#, kde-format
-msgid "VPNC Authentication"
-msgstr "VPNC 認證"
-
-#: editorqml/qml/vpn/vpnc/VpncAuth.qml:61
+#: editorqml/qml/vpn/vpnc/VpncAuth.qml:36
 #, kde-format
 msgid "Group Password:"
 msgstr "群組密碼："
@@ -7546,6 +7490,42 @@ msgstr "上傳"
 #, kde-format
 msgid "Download"
 msgstr "下載"
+
+#~ msgid "FortiSSLVPN Authentication"
+#~ msgstr "FortiSSLVPN 認證"
+
+#~ msgid "One Time Password"
+#~ msgstr "一次性密碼"
+
+#~ msgid "Iodine VPN"
+#~ msgstr "Iodine VPN"
+
+#~ msgid "L2TP VPN"
+#~ msgstr "L2TP VPN"
+
+#~ msgid "Libreswan VPN"
+#~ msgstr "Libreswan VPN"
+
+#~ msgid "OpenVPN VPN"
+#~ msgstr "OpenVPN VPN"
+
+#~ msgid "PPTP VPN"
+#~ msgstr "PPTP VPN"
+
+#~ msgid "Password passed to PPTP when prompted for it."
+#~ msgstr "當提示輸入密碼時，傳遞給 PPTP 的密碼。"
+
+#~ msgid "SSH VPN"
+#~ msgstr "SSH VPN"
+
+#~ msgid "SSTP VPN"
+#~ msgstr "SSTP VPN"
+
+#~ msgid "strongSwan VPN"
+#~ msgstr "strongSwan VPN"
+
+#~ msgid "VPNC Authentication"
+#~ msgstr "VPNC 認證"
 
 #~ msgid "0"
 #~ msgstr "0"

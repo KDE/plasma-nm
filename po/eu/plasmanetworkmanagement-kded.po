@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasman-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:02+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-07-15 22:39+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -84,7 +84,7 @@ msgctxt "Mobile Connection Wizard"
 msgid "APN: %1"
 msgstr ""
 
-#: ../kdedqml/passwordprompt.cpp:54
+#: ../kdedqml/passwordprompt.cpp:80
 #, fuzzy, kde-format
 #| msgctxt "@info:status 'secrets' means the authentication needed for a VPN"
 #| msgid "No secrets were requested"
@@ -92,55 +92,55 @@ msgctxt "@info:status"
 msgid "No secrets were requested"
 msgstr "Ez da isilpekorik eskatu"
 
-#: ../kdedqml/passwordprompt.cpp:62 passworddialog.cpp:90
+#: ../kdedqml/passwordprompt.cpp:88 passworddialog.cpp:90
 #, kde-format
 msgctxt "@info:status 'secrets' means the authentication needed for a VPN"
 msgid "No secrets were requested"
 msgstr "Ez da isilpekorik eskatu"
 
-#: ../kdedqml/passwordprompt.cpp:74 passworddialog.cpp:99
+#: ../kdedqml/passwordprompt.cpp:100 passworddialog.cpp:99
 #, kde-format
 msgid "Incorrect password for the Wi-Fi network \"%1\". Please try again."
 msgstr "\"%1\" Wi-Fi sarerako pasahitz okerra. Mesedez, berriz saiatu."
 
-#: ../kdedqml/passwordprompt.cpp:75 passworddialog.cpp:101
+#: ../kdedqml/passwordprompt.cpp:101 passworddialog.cpp:101
 #, kde-format
 msgid "Enter the password for the Wi-Fi network \"%1\":"
 msgstr "Sartu \"%1\" Wi-Fi sarerako pasahitza:"
 
-#: ../kdedqml/passwordprompt.cpp:77 passworddialog.cpp:105
+#: ../kdedqml/passwordprompt.cpp:103 passworddialog.cpp:105
 #, kde-format
 msgid "Incorrect password for the connection \"%1\". Please try again."
 msgstr "\"%1\" konexiorako pasahitz okerra Mesedez, berriz saiatu."
 
-#: ../kdedqml/passwordprompt.cpp:78 passworddialog.cpp:107
+#: ../kdedqml/passwordprompt.cpp:104 passworddialog.cpp:107
 #, kde-format
 msgid "Enter the password for the connection \"%1\":"
 msgstr "Sartu \"%1\" konexiorako pasahitza:"
 
-#: ../kdedqml/passwordprompt.cpp:83 passworddialog.cpp:114
+#: ../kdedqml/passwordprompt.cpp:109 passworddialog.cpp:114
 #, kde-format
 msgctxt "@title:dialog The placeholder is the type of connection, e.g. 'Wi-Fi'"
 msgid "%1 Password"
 msgstr "%1(a)ren pasahitza"
 
-#: ../kdedqml/passwordprompt.cpp:94 passworddialog.cpp:121
+#: ../kdedqml/passwordprompt.cpp:118 passworddialog.cpp:121
 #, kde-format
 msgctxt "@info:status"
 msgid "VPN settings are missing"
 msgstr "VPN ezarpenak falta dira"
 
-#: ../kdedqml/passwordprompt.cpp:103
+#: ../kdedqml/passwordprompt.cpp:149
 #, kde-format
 msgid "Cannot ask for the secrets of a %1 connection."
 msgstr ""
 
-#: ../kdedqml/passwordprompt.cpp:107 passworddialog.cpp:135
+#: ../kdedqml/passwordprompt.cpp:153 passworddialog.cpp:135
 #, kde-format
 msgid "Provide the secrets for the VPN connection \"%1\":"
 msgstr "Hornitu \"%1\" VPN konexiorako isilpekoak:"
 
-#: ../kdedqml/passwordprompt.cpp:108 passworddialog.cpp:136
+#: ../kdedqml/passwordprompt.cpp:154 passworddialog.cpp:136
 #, kde-format
 msgid "VPN secrets (%1) dialog"
 msgstr "(%1) VPN isilpekoen elkarrizketa-koadroa"

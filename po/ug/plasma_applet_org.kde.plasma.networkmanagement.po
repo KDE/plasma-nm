@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libknetworkmanager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-18 22:03+0000\n"
+"POT-Creation-Date: 2026-12-15 10:13+0000\n"
 "PO-Revision-Date: 2026-06-01 18:05-0400\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur Computer Science Association <UKIJ@yahoogroups.com>\n"
@@ -188,12 +188,12 @@ msgctxt "@action:button"
 msgid "Return to Network Connections"
 msgstr "تور باغلىنىشىغا قايت"
 
-#: ShareNetworkQrCodePage.qml:33
+#: ShareNetworkQrCodePage.qml:34
 #, kde-format
 msgid "Scan this QR code with another device to connect to the \"%1\" network."
 msgstr "«%1» تورغا باغلىنىش ئۈچۈن باشقا بىر ئۈسكۈنىدە بۇ QR كودى تارىلىدۇ."
 
-#: ShareNetworkQrCodePage.qml:108
+#: ShareNetworkQrCodePage.qml:115
 #, kde-format
 msgid "Wi-Fi password:"
 msgstr "Wi-Fi ئىم:"

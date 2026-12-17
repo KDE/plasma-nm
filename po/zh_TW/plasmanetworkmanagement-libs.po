@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:05+0000\n"
+"POT-Creation-Date: 2026-12-17 01:02+0000\n"
 "PO-Revision-Date: 2026-12-09 00:01+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -328,8 +328,10 @@ msgid "Yes"
 msgstr "是"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, metered)
+#. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
 #: cellular/cellularmodemdetails.cpp:437
 #: editor/settings/ui/connectionwidget.ui:174
+#: editor/settings/ui/connectionwidget.ui:210
 #, kde-format
 msgid "No"
 msgstr "否"
@@ -913,7 +915,7 @@ msgstr "PAN（個人區域網路）"
 msgid "Disconnected"
 msgstr "已斷線"
 
-#: editor/settings/connectionwidget.cpp:158
+#: editor/settings/connectionwidget.cpp:161
 #, kde-format
 msgctxt "@title:window advanced permissions editor"
 msgid "Advanced Permissions Editor"
@@ -1662,6 +1664,36 @@ msgstr "告訴應用程式這個連線是否為計量連線而應限制資料用
 msgctxt "Item in the Metered: list"
 msgid "Automatic"
 msgstr "自動"
+
+#. i18n: ectx: property (text), widget (QLabel, dnsOverTlsLabel)
+#: editor/settings/ui/connectionwidget.ui:182
+#: editorqml/qml/generalSettings/GeneralSettings.qml:138
+#, fuzzy, kde-format
+#| msgid "DNS Servers:"
+msgid "DNS over TLS:"
+msgstr "域名伺服器："
+
+#. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
+#: editor/settings/ui/connectionwidget.ui:205
+#, fuzzy, kde-format
+#| msgid "Default"
+msgctxt "Item in the DNS over TLS: list"
+msgid "Default"
+msgstr "預設"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
+#: editor/settings/ui/connectionwidget.ui:215
+#, kde-format
+msgid "Opportunistic"
+msgstr ""
+
+#. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
+#: editor/settings/ui/connectionwidget.ui:220
+#, fuzzy, kde-format
+#| msgctxt "Header text for IPv4 route metric"
+#| msgid "Metric"
+msgid "Strict"
+msgstr "權值"
 
 #. i18n: ectx: property (title), widget (QGroupBox, basicGroup)
 #: editor/settings/ui/gsm.ui:18
@@ -4276,6 +4308,34 @@ msgstr "是"
 msgctxt "@item:inlistbox"
 msgid "No"
 msgstr "否"
+
+#: editorqml/qml/generalSettings/GeneralSettings.qml:142
+#, fuzzy, kde-format
+#| msgid "Default"
+msgctxt "@item DNS over TLS mode"
+msgid "Default"
+msgstr "預設"
+
+#: editorqml/qml/generalSettings/GeneralSettings.qml:143
+#, fuzzy, kde-format
+#| msgid "No"
+msgctxt "@item:inlistbox DNS over TLS mode"
+msgid "No"
+msgstr "否"
+
+#: editorqml/qml/generalSettings/GeneralSettings.qml:144
+#, kde-format
+msgctxt "@item:inlistbox DNS over TLS mode"
+msgid "Opportunistic"
+msgstr ""
+
+#: editorqml/qml/generalSettings/GeneralSettings.qml:145
+#, fuzzy, kde-format
+#| msgctxt "Header text for IPv4 route metric"
+#| msgid "Metric"
+msgctxt "@item:inlistbox DNS over TLS mode"
+msgid "Strict"
+msgstr "權值"
 
 #: editorqml/qml/ipv4/IPv4Advance.qml:18
 #, kde-format

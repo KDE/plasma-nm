@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasmanetworkmanagement-libs\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:05+0000\n"
+"POT-Creation-Date: 2026-12-17 01:02+0000\n"
 "PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -329,8 +329,10 @@ msgid "Yes"
 msgstr "da"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, metered)
+#. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
 #: cellular/cellularmodemdetails.cpp:437
 #: editor/settings/ui/connectionwidget.ui:174
+#: editor/settings/ui/connectionwidget.ui:210
 #, kde-format
 msgid "No"
 msgstr "ne"
@@ -928,7 +930,7 @@ msgstr "⁠PAN (lična oblasna mreža)"
 msgid "Disconnected"
 msgstr "Nepovezano"
 
-#: editor/settings/connectionwidget.cpp:158
+#: editor/settings/connectionwidget.cpp:161
 #, kde-format
 msgctxt "@title:window advanced permissions editor"
 msgid "Advanced Permissions Editor"
@@ -1692,6 +1694,36 @@ msgstr ""
 msgctxt "Item in the Metered: list"
 msgid "Automatic"
 msgstr "automatski"
+
+#. i18n: ectx: property (text), widget (QLabel, dnsOverTlsLabel)
+#: editor/settings/ui/connectionwidget.ui:182
+#: editorqml/qml/generalSettings/GeneralSettings.qml:138
+#, fuzzy, kde-format
+#| msgid "DNS Servers:"
+msgid "DNS over TLS:"
+msgstr "DNS serveri:"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
+#: editor/settings/ui/connectionwidget.ui:205
+#, fuzzy, kde-format
+#| msgid "Default"
+msgctxt "Item in the DNS over TLS: list"
+msgid "Default"
+msgstr "podrazumevano"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
+#: editor/settings/ui/connectionwidget.ui:215
+#, kde-format
+msgid "Opportunistic"
+msgstr ""
+
+#. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
+#: editor/settings/ui/connectionwidget.ui:220
+#, fuzzy, kde-format
+#| msgctxt "Header text for IPv4 route metric"
+#| msgid "Metric"
+msgid "Strict"
+msgstr "metrika"
 
 #. i18n: ectx: property (title), widget (QGroupBox, basicGroup)
 #: editor/settings/ui/gsm.ui:18
@@ -4371,6 +4403,34 @@ msgstr "da"
 msgctxt "@item:inlistbox"
 msgid "No"
 msgstr "ne"
+
+#: editorqml/qml/generalSettings/GeneralSettings.qml:142
+#, fuzzy, kde-format
+#| msgid "Default"
+msgctxt "@item DNS over TLS mode"
+msgid "Default"
+msgstr "podrazumevano"
+
+#: editorqml/qml/generalSettings/GeneralSettings.qml:143
+#, fuzzy, kde-format
+#| msgid "No"
+msgctxt "@item:inlistbox DNS over TLS mode"
+msgid "No"
+msgstr "ne"
+
+#: editorqml/qml/generalSettings/GeneralSettings.qml:144
+#, kde-format
+msgctxt "@item:inlistbox DNS over TLS mode"
+msgid "Opportunistic"
+msgstr ""
+
+#: editorqml/qml/generalSettings/GeneralSettings.qml:145
+#, fuzzy, kde-format
+#| msgctxt "Header text for IPv4 route metric"
+#| msgid "Metric"
+msgctxt "@item:inlistbox DNS over TLS mode"
+msgid "Strict"
+msgstr "metrika"
 
 #: editorqml/qml/ipv4/IPv4Advance.qml:18
 #, kde-format

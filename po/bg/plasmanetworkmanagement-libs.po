@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libplasmanetworkmanagement-editor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:02+0000\n"
-"PO-Revision-Date: 2026-12-16 21:15+0100\n"
+"PO-Revision-Date: 2026-12-17 20:10+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 
 #: cellular/cellularmodem.cpp:148
@@ -1681,15 +1681,13 @@ msgstr "Автоматично"
 #. i18n: ectx: property (text), widget (QLabel, dnsOverTlsLabel)
 #: editor/settings/ui/connectionwidget.ui:182
 #: editorqml/qml/generalSettings/GeneralSettings.qml:138
-#, fuzzy, kde-format
-#| msgid "DNS Servers:"
+#, kde-format
 msgid "DNS over TLS:"
-msgstr "DNS сървъри:"
+msgstr "DNS върху TLS:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
 #: editor/settings/ui/connectionwidget.ui:205
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "Item in the DNS over TLS: list"
 msgid "Default"
 msgstr "По подразбиране"
@@ -1698,15 +1696,13 @@ msgstr "По подразбиране"
 #: editor/settings/ui/connectionwidget.ui:215
 #, kde-format
 msgid "Opportunistic"
-msgstr ""
+msgstr "Опортюнистичен"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
 #: editor/settings/ui/connectionwidget.ui:220
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 route metric"
-#| msgid "Metric"
+#, kde-format
 msgid "Strict"
-msgstr "Метрична"
+msgstr "Строг"
 
 #. i18n: ectx: property (title), widget (QGroupBox, basicGroup)
 #: editor/settings/ui/gsm.ui:18
@@ -4382,15 +4378,13 @@ msgid "No"
 msgstr "Не"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:142
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item DNS over TLS mode"
 msgid "Default"
 msgstr "По подразбиране"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:143
-#, fuzzy, kde-format
-#| msgid "No"
+#, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "No"
 msgstr "Не"
@@ -4399,15 +4393,13 @@ msgstr "Не"
 #, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "Opportunistic"
-msgstr ""
+msgstr "Опортюнистичен"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:145
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 route metric"
-#| msgid "Metric"
+#, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "Strict"
-msgstr "Метрична"
+msgstr "Строг"
 
 #: editorqml/qml/ipv4/IPv4Advance.qml:18
 #, kde-format

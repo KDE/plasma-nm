@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: plasmanetworkmanagement-libs\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:02+0000\n"
-"PO-Revision-Date: 2026-11-26 09:01+0200\n"
+"PO-Revision-Date: 2026-12-17 09:55+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -1672,15 +1672,13 @@ msgstr "אוטומטית"
 #. i18n: ectx: property (text), widget (QLabel, dnsOverTlsLabel)
 #: editor/settings/ui/connectionwidget.ui:182
 #: editorqml/qml/generalSettings/GeneralSettings.qml:138
-#, fuzzy, kde-format
-#| msgid "DNS Servers:"
+#, kde-format
 msgid "DNS over TLS:"
-msgstr "שרתי DNS:"
+msgstr "DNS על גבי TLS:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
 #: editor/settings/ui/connectionwidget.ui:205
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "Item in the DNS over TLS: list"
 msgid "Default"
 msgstr "ברירת מחדל"
@@ -1689,15 +1687,13 @@ msgstr "ברירת מחדל"
 #: editor/settings/ui/connectionwidget.ui:215
 #, kde-format
 msgid "Opportunistic"
-msgstr ""
+msgstr "אופורטוניסטי"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
 #: editor/settings/ui/connectionwidget.ui:220
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 route metric"
-#| msgid "Metric"
+#, kde-format
 msgid "Strict"
-msgstr "עדיפות"
+msgstr "קפדני"
 
 #. i18n: ectx: property (title), widget (QGroupBox, basicGroup)
 #: editor/settings/ui/gsm.ui:18
@@ -4326,8 +4322,7 @@ msgid "Wi-Fi Security"
 msgstr "אבטחת רשת אלחוטית"
 
 #: editorqml/qml/generalSettings/AdvancedPermissionsDialog.qml:18
-#, fuzzy, kde-format
-#| msgid "Allowed Users"
+#, kde-format
 msgctxt "@title:window"
 msgid "Allowed Users"
 msgstr "משתמשים מורשים"
@@ -4339,29 +4334,25 @@ msgid "Automatic"
 msgstr "אוטומטית"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:131
-#, fuzzy, kde-format
-#| msgid "Yes"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Yes"
 msgstr "כן"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:131
-#, fuzzy, kde-format
-#| msgid "No"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "No"
 msgstr "לא"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:142
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item DNS over TLS mode"
 msgid "Default"
 msgstr "ברירת מחדל"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:143
-#, fuzzy, kde-format
-#| msgid "No"
+#, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "No"
 msgstr "לא"
@@ -4370,19 +4361,16 @@ msgstr "לא"
 #, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "Opportunistic"
-msgstr ""
+msgstr "אופורטוניסטי"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:145
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 route metric"
-#| msgid "Metric"
+#, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "Strict"
-msgstr "עדיפות"
+msgstr "קפדני"
 
 #: editorqml/qml/ipv4/IPv4Advance.qml:18
-#, fuzzy, kde-format
-#| msgid "Advanced IPv4 Settings"
+#, kde-format
 msgctxt "@title:window"
 msgid "Advanced IPv4 Settings"
 msgstr "הגדרות IPv4 מתקדמות"
@@ -4428,8 +4416,7 @@ msgstr ""
 "0 משביתה את הבדיקה, ‎-1 מאפשרת ל־NetworkManager להחליט."
 
 #: editorqml/qml/ipv4/IPv4Routes.qml:18
-#, fuzzy, kde-format
-#| msgid "Edit IPv4 Routes"
+#, kde-format
 msgctxt "@title:window"
 msgid "Edit IPv4 Routes"
 msgstr "עריכת ניתובי IPv4"
@@ -4471,8 +4458,7 @@ msgstr "הסרה"
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:26
 #: editorqml/qml/ipv6/IPv6Settings.qml:26
-#, fuzzy, kde-format
-#| msgid "Method:"
+#, kde-format
 msgctxt "@label"
 msgid "Method:"
 msgstr "שיטה:"
@@ -4535,8 +4521,7 @@ msgstr ""
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:129
 #: editorqml/qml/ipv6/IPv6Settings.qml:132
-#, fuzzy, kde-format
-#| msgid "Route Metric:"
+#, kde-format
 msgctxt "@label"
 msgid "Route Metric:"
 msgstr "מדד נתיב:"
@@ -4559,8 +4544,7 @@ msgstr ""
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:162
 #: editorqml/qml/ipv6/IPv6Settings.qml:165
-#, fuzzy, kde-format
-#| msgid "Addresses"
+#, kde-format
 msgctxt "@title:group"
 msgid "Addresses"
 msgstr "כתובות"
@@ -4570,8 +4554,7 @@ msgstr "כתובות"
 #: editorqml/qml/ipv6/IPv6Settings.qml:293
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:91
 #: editorqml/qml/wifisecurity/DnsList.qml:91
-#, fuzzy, kde-format
-#| msgid "Add"
+#, kde-format
 msgctxt "@action:button Add an entry"
 msgid "Add"
 msgstr "הוספה"
@@ -4581,8 +4564,7 @@ msgstr "הוספה"
 #: editorqml/qml/ipv6/IPv6Settings.qml:301
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:105
 #: editorqml/qml/wifisecurity/DnsList.qml:105
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button Remove an entry"
 msgid "Remove"
 msgstr "הסרה"
@@ -4619,8 +4601,7 @@ msgstr "שמות תחום לחיפוש"
 #: editorqml/qml/ipv4/SearchDomainList.qml:107
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:113
 #: editorqml/qml/wifisecurity/DnsList.qml:113
-#, fuzzy, kde-format
-#| msgid "Move Up"
+#, kde-format
 msgctxt "@action:button Move an entry up"
 msgid "Move Up"
 msgstr "הגבהה"
@@ -4628,15 +4609,13 @@ msgstr "הגבהה"
 #: editorqml/qml/ipv4/SearchDomainList.qml:120
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:126
 #: editorqml/qml/wifisecurity/DnsList.qml:126
-#, fuzzy, kde-format
-#| msgid "Move Down"
+#, kde-format
 msgctxt "@action:button Move an entry down"
 msgid "Move Down"
 msgstr "הנמכה"
 
 #: editorqml/qml/ipv6/IPv6Routes.qml:18
-#, fuzzy, kde-format
-#| msgid "Edit IPv6 Routes"
+#, kde-format
 msgctxt "@title:window"
 msgid "Edit IPv6 Routes"
 msgstr "עריכת ניתובי IPv6"
@@ -4685,8 +4664,7 @@ msgid "Ignored"
 msgstr "התעלמות"
 
 #: editorqml/qml/ipv6/IPv6Settings.qml:115
-#, fuzzy, kde-format
-#| msgid "Privacy:"
+#, kde-format
 msgctxt "@label"
 msgid "Privacy:"
 msgstr "פרטיות:"
@@ -4946,16 +4924,14 @@ msgstr "נא לבחור מצב אימות."
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:49 editorqml/qml/vpn/openvpn/Openvpn.qml:54
 #: editorqml/qml/vpn/ssh/Ssh.qml:143
-#, fuzzy, kde-format
-#| msgid "Password"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Password"
 msgstr "סיסמה"
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:49 editorqml/qml/vpn/l2tp/L2tpIpsec.qml:86
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:54
-#, fuzzy, kde-format
-#| msgid "Certificates (TLS)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Certificates (TLS)"
 msgstr "אישור (TLS)"
@@ -5063,8 +5039,7 @@ msgid "Type:"
 msgstr "סוג:"
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:86
-#, fuzzy, kde-format
-#| msgid "Pre-shared Key (PSK)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Pre-shared Key (PSK)"
 msgstr "מפתח ששותף מראש (PSK)"
@@ -5262,8 +5237,7 @@ msgstr "כלשהי"
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:139
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:121
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:148
-#, fuzzy, kde-format
-#| msgid "128 bit"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "128 bit"
 msgstr "128 סיביות"
@@ -5271,8 +5245,7 @@ msgstr "128 סיביות"
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:139
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:121
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:148
-#, fuzzy, kde-format
-#| msgid "40 bit"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "40 bit"
 msgstr "40 סיביות"
@@ -5447,50 +5420,43 @@ msgid "Which VPN the gateway speaks. All of these are handled by openconnect."
 msgstr "באיזה סוג של VPN מדבר שער הגישה. כל אלו מטופלים על ידי openconnect."
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "Cisco AnyConnect"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Cisco AnyConnect"
 msgstr "Cisco AnyConnect"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "Juniper Network Connect"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Juniper Network Connect"
 msgstr "Juniper Network Connect"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "PAN Global Protect"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "PAN Global Protect"
 msgstr "PAN Global Protect"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "Pulse Connect Secure"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Pulse Connect Secure"
 msgstr "Pulse Connect Secure"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "F5 BIG-IP SSL VPN"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "F5 BIG-IP SSL VPN"
 msgstr "F5 BIG-IP SSL VPN"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "Fortinet SSL VPN"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Fortinet SSL VPN"
 msgstr "Fortinet SSL VPN"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "Array SSL VPN"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Array SSL VPN"
 msgstr "Array SSL VPN"
@@ -5549,43 +5515,37 @@ msgid "Default"
 msgstr "ברירת מחדל"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
-#, fuzzy, kde-format
-#| msgid "GNU/Linux"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "GNU/Linux"
 msgstr "גנו/לינוקס"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
-#, fuzzy, kde-format
-#| msgid "GNU/Linux 64-bit"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "GNU/Linux 64-bit"
 msgstr "גנו/לינוקס 64 סיביות"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
-#, fuzzy, kde-format
-#| msgid "Windows"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Windows"
 msgstr "Windows"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
-#, fuzzy, kde-format
-#| msgid "Mac OS X"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Mac OS X"
 msgstr "Mac OS X"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
-#, fuzzy, kde-format
-#| msgid "Android"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Android"
 msgstr "Android"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
-#, fuzzy, kde-format
-#| msgid "Apple iOS"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Apple iOS"
 msgstr "Apple iOS"
@@ -5649,36 +5609,31 @@ msgid "Disabled"
 msgstr "מושבת"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
-#, fuzzy, kde-format
-#| msgid "RSA SecurID — read from ~/.stokenrc"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "RSA SecurID — read from ~/.stokenrc"
-msgstr "RSA SecurID — קריאה מ־‎~/.stokenrc"
+msgstr "RSA SecurID — נקרא מ־‎~/.stokenrc"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
-#, fuzzy, kde-format
-#| msgid "RSA SecurID — manually entered"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "RSA SecurID — manually entered"
 msgstr "RSA SecurID — הוזן ידנית"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
-#, fuzzy, kde-format
-#| msgid "TOTP — manually entered"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "TOTP — manually entered"
 msgstr "TOTP — הוזן ידנית"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
-#, fuzzy, kde-format
-#| msgid "HOTP — manually entered"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "HOTP — manually entered"
 msgstr "HOTP — הוזן ידנית"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
-#, fuzzy, kde-format
-#| msgid "Yubikey"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Yubikey"
 msgstr "Yubikey"
@@ -5714,15 +5669,13 @@ msgstr ""
 "שערי גישה מרוחקים, עם פרוטוקול ופתחה כרשות (למשל: ovpn.corp.com:1194:udp)."
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:54
-#, fuzzy, kde-format
-#| msgid "Static Key"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Static Key"
 msgstr "מפתח קבוע"
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:54
-#, fuzzy, kde-format
-#| msgid "Password with Certificates (TLS)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Password with Certificates (TLS)"
 msgstr "סיסמה עם אישורים (TLS)"
@@ -5778,8 +5731,7 @@ msgstr ""
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:525
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:617
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:650
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "None"
 msgstr "ללא"
@@ -5982,8 +5934,7 @@ msgid "HMAC Authentication:"
 msgstr "אימות HMAC:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:525
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Default"
 msgstr "ברירת מחדל"
@@ -6049,15 +6000,13 @@ msgid "Remote peer certificate nsCert designation:"
 msgstr "ציון nsCert באישור עמית מרוחק:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:607
-#, fuzzy, kde-format
-#| msgid "Server"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Server"
 msgstr "שרת"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:607
-#, fuzzy, kde-format
-#| msgid "Client"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Client"
 msgstr "לקוח"
@@ -6103,11 +6052,10 @@ msgid "Proxy Type:"
 msgstr "סוג מתווך:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:758
-#, fuzzy, kde-format
-#| msgid "Not Required"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Not Required"
-msgstr "לא דרוש"
+msgstr "לא חובה"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:767
 #, kde-format
@@ -6204,15 +6152,13 @@ msgid "Prefix:"
 msgstr "קידומת:"
 
 #: editorqml/qml/vpn/ssh/Ssh.qml:143
-#, fuzzy, kde-format
-#| msgid "SSH Agent"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "SSH Agent"
 msgstr "סוכן SSH"
 
 #: editorqml/qml/vpn/ssh/Ssh.qml:143
-#, fuzzy, kde-format
-#| msgid "Key authentication"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Key authentication"
 msgstr "אימות מפתח"
@@ -6248,8 +6194,7 @@ msgid "Do not replace default route"
 msgstr "לא להחליף את ניתוב ברירת המחדל"
 
 #: editorqml/qml/vpn/ssh/SshAuth.qml:23 editorqml/qml/vpn/sstp/SstpAuth.qml:22
-#, fuzzy, kde-format
-#| msgid "Password:"
+#, kde-format
 msgctxt "@label"
 msgid "Password:"
 msgstr "סיסמה:"
@@ -6311,50 +6256,43 @@ msgid "Certificate:"
 msgstr "אישור:"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "Certificate/private key"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Certificate/private key"
 msgstr "אישור/מפתח פרטי"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "Certificate/ssh-agent"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Certificate/ssh-agent"
 msgstr "אישור/ssh-agent"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "Smartcard"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Smartcard"
 msgstr "כרטיס חכם"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "EAP"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "EAP"
 msgstr "EAP"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "EAP-TTLS"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "EAP-TTLS"
 msgstr "EAP-TTLS"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "Pre-shared key"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Pre-shared key"
 msgstr "מפתח ששותף מראש"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:90
-#, fuzzy, kde-format
-#| msgid "Unknown (%1)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Unknown (%1)"
 msgstr "לא ידוע (%1)"
@@ -6749,36 +6687,31 @@ msgid "Remove this Peer"
 msgstr "הסרת העמית הזה"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:27
-#, fuzzy, kde-format
-#| msgid "Connection"
+#, kde-format
 msgctxt "@title:group"
 msgid "Connection"
 msgstr "חיבור"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
-#, fuzzy, kde-format
-#| msgid "Infrastructure"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Infrastructure"
 msgstr "תשתית"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
-#, fuzzy, kde-format
-#| msgid "Ad-hoc"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Ad-hoc"
 msgstr "נקודה לנקודה"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
-#, fuzzy, kde-format
-#| msgid "Access Point"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Access Point"
 msgstr "נקודת גישה"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:90
-#, fuzzy, kde-format
-#| msgid "Advanced"
+#, kde-format
 msgctxt "@title:group"
 msgid "Advanced"
 msgstr "מתקדם"
@@ -6806,15 +6739,13 @@ msgid "Automatic"
 msgstr "אוטומטית"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
-#, fuzzy, kde-format
-#| msgid "A (5 GHz)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "A (5 GHz)"
 msgstr "A (5 גה״ץ)"
 
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
-#, fuzzy, kde-format
-#| msgid "B/G (2.4 GHz)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "B/G (2.4 GHz)"
 msgstr "B/G (2.4 גה״ץ)"
@@ -6886,22 +6817,19 @@ msgid "*.der *.pem *.crt *.cer"
 msgstr "*.der *.pem *.crt *.cer"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:133
-#, fuzzy, kde-format
-#| msgid "Automatic"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Automatic"
 msgstr "אוטומטית"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:133
-#, fuzzy, kde-format
-#| msgid "Version 0"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Version 0"
 msgstr "גרסה 0"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:133
-#, fuzzy, kde-format
-#| msgid "Version 1"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Version 1"
 msgstr "גרסה 1"
@@ -6926,47 +6854,41 @@ msgstr "מפתחות (‎*.der‏ ‎*.pem‏ ‎*.p12‏ ‎*.key)"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
-#, fuzzy, kde-format
-#| msgid "TLS"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "TLS"
 msgstr "TLS"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
-#, fuzzy, kde-format
-#| msgid "PWD"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "PWD"
 msgstr "PWD (סיסמה)"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
-#, fuzzy, kde-format
-#| msgid "FAST"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "FAST"
 msgstr "FAST"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
-#, fuzzy, kde-format
-#| msgid "Tunneled TLS (TTLS)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Tunneled TLS (TTLS)"
 msgstr "TLS מתועל (TTLS)"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
-#, fuzzy, kde-format
-#| msgid "Protected EAP (PEAP)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Protected EAP (PEAP)"
 msgstr "EAP מאובטח (PEAP)"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
-#, fuzzy, kde-format
-#| msgid "LEAP"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "LEAP"
 msgstr "LEAP"
@@ -6984,22 +6906,19 @@ msgid "Key index:"
 msgstr "מצביע מפתח:"
 
 #: editorqml/qml/wifisecurity/authentication/WepKey.qml:44
-#, fuzzy, kde-format
-#| msgid "Open System"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Open System"
 msgstr "מערכת פתוחה"
 
 #: editorqml/qml/wifisecurity/authentication/WepKey.qml:44
-#, fuzzy, kde-format
-#| msgid "Shared Key"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Shared Key"
 msgstr "מפתח משותף"
 
 #: editorqml/qml/wifisecurity/DnsList.qml:15
-#, fuzzy, kde-format
-#| msgid "DNS Servers"
+#, kde-format
 msgctxt "@title:window"
 msgid "DNS Servers"
 msgstr "שרתי DNS"

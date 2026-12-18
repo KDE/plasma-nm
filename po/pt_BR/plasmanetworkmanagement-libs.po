@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: pplasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:02+0000\n"
-"PO-Revision-Date: 2026-12-16 07:39-0300\n"
+"PO-Revision-Date: 2026-12-17 07:27-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -1685,15 +1685,13 @@ msgstr "Automático"
 #. i18n: ectx: property (text), widget (QLabel, dnsOverTlsLabel)
 #: editor/settings/ui/connectionwidget.ui:182
 #: editorqml/qml/generalSettings/GeneralSettings.qml:138
-#, fuzzy, kde-format
-#| msgid "DNS Servers:"
+#, kde-format
 msgid "DNS over TLS:"
-msgstr "Servidores DNS:"
+msgstr "DNS sobre TLS:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
 #: editor/settings/ui/connectionwidget.ui:205
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "Item in the DNS over TLS: list"
 msgid "Default"
 msgstr "Padrão"
@@ -1702,15 +1700,13 @@ msgstr "Padrão"
 #: editor/settings/ui/connectionwidget.ui:215
 #, kde-format
 msgid "Opportunistic"
-msgstr ""
+msgstr "Oportunista"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
 #: editor/settings/ui/connectionwidget.ui:220
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 route metric"
-#| msgid "Metric"
+#, kde-format
 msgid "Strict"
-msgstr "Métrica"
+msgstr "Rígido"
 
 #. i18n: ectx: property (title), widget (QGroupBox, basicGroup)
 #: editor/settings/ui/gsm.ui:18
@@ -4383,15 +4379,13 @@ msgid "No"
 msgstr "Não"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:142
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item DNS over TLS mode"
 msgid "Default"
 msgstr "Padrão"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:143
-#, fuzzy, kde-format
-#| msgid "No"
+#, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "No"
 msgstr "Não"
@@ -4400,15 +4394,13 @@ msgstr "Não"
 #, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "Opportunistic"
-msgstr ""
+msgstr "Oportunista"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:145
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 route metric"
-#| msgid "Metric"
+#, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "Strict"
-msgstr "Métrica"
+msgstr "Rígido"
 
 #: editorqml/qml/ipv4/IPv4Advance.qml:18
 #, kde-format

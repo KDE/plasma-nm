@@ -6251,8 +6251,7 @@ msgid "Do not replace default route"
 msgstr "Nevyměňovat výchozí trasu"
 
 #: editorqml/qml/vpn/ssh/SshAuth.qml:23 editorqml/qml/vpn/sstp/SstpAuth.qml:22
-#, fuzzy, kde-format
-#| msgid "Password:"
+#, kde-format
 msgctxt "@label"
 msgid "Password:"
 msgstr "Heslo:"

@@ -1668,15 +1668,13 @@ msgstr "自动"
 #. i18n: ectx: property (text), widget (QLabel, dnsOverTlsLabel)
 #: editor/settings/ui/connectionwidget.ui:182
 #: editorqml/qml/generalSettings/GeneralSettings.qml:138
-#, fuzzy, kde-format
-#| msgid "DNS Servers:"
+#, kde-format
 msgid "DNS over TLS:"
-msgstr "DNS 服务器："
+msgstr "DNS over TLS："
 
 #. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
 #: editor/settings/ui/connectionwidget.ui:205
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "Item in the DNS over TLS: list"
 msgid "Default"
 msgstr "默认"
@@ -1685,15 +1683,13 @@ msgstr "默认"
 #: editor/settings/ui/connectionwidget.ui:215
 #, kde-format
 msgid "Opportunistic"
-msgstr ""
+msgstr "机会性"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
 #: editor/settings/ui/connectionwidget.ui:220
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 route metric"
-#| msgid "Metric"
+#, kde-format
 msgid "Strict"
-msgstr "跃点数"
+msgstr "严格"
 
 #. i18n: ectx: property (title), widget (QGroupBox, basicGroup)
 #: editor/settings/ui/gsm.ui:18
@@ -4318,32 +4314,28 @@ msgid "No"
 msgstr "否"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:142
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item DNS over TLS mode"
 msgid "Default"
 msgstr "默认"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:143
-#, fuzzy, kde-format
-#| msgid "No"
+#, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "No"
-msgstr "否"
+msgstr "无"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:144
 #, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "Opportunistic"
-msgstr ""
+msgstr "机会性"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:145
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 route metric"
-#| msgid "Metric"
+#, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "Strict"
-msgstr "跃点数"
+msgstr "严格"
 
 #: editorqml/qml/ipv4/IPv4Advance.qml:18
 #, kde-format
@@ -6152,8 +6144,7 @@ msgid "Do not replace default route"
 msgstr "不替换默认路由"
 
 #: editorqml/qml/vpn/ssh/SshAuth.qml:23 editorqml/qml/vpn/sstp/SstpAuth.qml:22
-#, fuzzy, kde-format
-#| msgid "Password:"
+#, kde-format
 msgctxt "@label"
 msgid "Password:"
 msgstr "密码："
@@ -7564,39 +7555,3 @@ msgstr "上行"
 #, kde-format
 msgid "Download"
 msgstr "下行"
-
-#~ msgid "FortiSSLVPN Authentication"
-#~ msgstr "FortiSSLVPN 身份验证"
-
-#~ msgid "One Time Password"
-#~ msgstr "一次性密码"
-
-#~ msgid "Iodine VPN"
-#~ msgstr "Iodine VPN"
-
-#~ msgid "L2TP VPN"
-#~ msgstr "L2TP VPN"
-
-#~ msgid "Libreswan VPN"
-#~ msgstr "Libreswan VPN"
-
-#~ msgid "OpenVPN VPN"
-#~ msgstr "OpenVPN VPN"
-
-#~ msgid "PPTP VPN"
-#~ msgstr "PPTP VPN"
-
-#~ msgid "Password passed to PPTP when prompted for it."
-#~ msgstr "PPTP 请求密码时传递的密码"
-
-#~ msgid "SSH VPN"
-#~ msgstr "SSH VPN"
-
-#~ msgid "SSTP VPN"
-#~ msgstr "SSTP VPN"
-
-#~ msgid "strongSwan VPN"
-#~ msgstr "strongSwan VPN"
-
-#~ msgid "VPNC Authentication"
-#~ msgstr "VPNC 身份验证"

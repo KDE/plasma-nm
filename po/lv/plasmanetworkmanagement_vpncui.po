@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-nm package.
 #
 # SPDX-FileCopyrightText: 2024, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-02-01 00:45+0000\n"
-"PO-Revision-Date: 2026-03-03 18:54+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -123,7 +124,7 @@ msgstr "CA sertifikāts PEM formātā."
 #: vpnc.ui:194
 #, kde-format
 msgid "Advanced…"
-msgstr "Papildu..."
+msgstr "Papildu…"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: vpncadvanced.ui:18
@@ -147,13 +148,13 @@ msgstr "(NT-)Autentifikācijas domēna nosaukums."
 #: vpncadvanced.ui:44
 #, kde-format
 msgid "Vendor:"
-msgstr "Piegādātājs:"
+msgstr "Ražotājs:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, vendor)
 #: vpncadvanced.ui:60
 #, kde-format
 msgid "Vendor of your IPsec gateway."
-msgstr "„IPsec“ vārtejas piegādātājs."
+msgstr "„IPsec“ vārtejas ražotājs."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #: vpncadvanced.ui:70

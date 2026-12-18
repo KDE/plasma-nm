@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: plasmanetworkmanagement-libs\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:02+0000\n"
-"PO-Revision-Date: 2026-12-01 22:34+0100\n"
+"PO-Revision-Date: 2026-12-17 16:07+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: cellular/cellularmodem.cpp:148
 #, kde-format
@@ -1684,32 +1684,28 @@ msgstr "Automático"
 #. i18n: ectx: property (text), widget (QLabel, dnsOverTlsLabel)
 #: editor/settings/ui/connectionwidget.ui:182
 #: editorqml/qml/generalSettings/GeneralSettings.qml:138
-#, fuzzy, kde-format
-#| msgid "DNS Servers:"
+#, kde-format
 msgid "DNS over TLS:"
-msgstr "Servidores DNS:"
+msgstr "DNS sobre TLS:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
 #: editor/settings/ui/connectionwidget.ui:205
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "Item in the DNS over TLS: list"
 msgid "Default"
-msgstr "Por omisión"
+msgstr "Predeterminado"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
 #: editor/settings/ui/connectionwidget.ui:215
 #, kde-format
 msgid "Opportunistic"
-msgstr ""
+msgstr "Oportunista"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
 #: editor/settings/ui/connectionwidget.ui:220
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 route metric"
-#| msgid "Metric"
+#, kde-format
 msgid "Strict"
-msgstr "Métrico"
+msgstr "Estricto"
 
 #. i18n: ectx: property (title), widget (QGroupBox, basicGroup)
 #: editor/settings/ui/gsm.ui:18
@@ -4389,15 +4385,13 @@ msgid "No"
 msgstr "No"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:142
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item DNS over TLS mode"
 msgid "Default"
-msgstr "Por omisión"
+msgstr "Predeterminado"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:143
-#, fuzzy, kde-format
-#| msgid "No"
+#, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "No"
 msgstr "No"
@@ -4406,15 +4400,13 @@ msgstr "No"
 #, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "Opportunistic"
-msgstr ""
+msgstr "Oportunista"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:145
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 route metric"
-#| msgid "Metric"
+#, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "Strict"
-msgstr "Métrico"
+msgstr "Estricto"
 
 #: editorqml/qml/ipv4/IPv4Advance.qml:18
 #, kde-format
@@ -6276,8 +6268,7 @@ msgid "Do not replace default route"
 msgstr "No sustituir la ruta predeterminada"
 
 #: editorqml/qml/vpn/ssh/SshAuth.qml:23 editorqml/qml/vpn/sstp/SstpAuth.qml:22
-#, fuzzy, kde-format
-#| msgid "Password:"
+#, kde-format
 msgctxt "@label"
 msgid "Password:"
 msgstr "Contraseña:"
@@ -7717,39 +7708,3 @@ msgstr "Enviado"
 #, kde-format
 msgid "Download"
 msgstr "Recibido"
-
-#~ msgid "FortiSSLVPN Authentication"
-#~ msgstr "Autenticación FortiSSLVPN"
-
-#~ msgid "One Time Password"
-#~ msgstr "Contraseña de un solo uso"
-
-#~ msgid "Iodine VPN"
-#~ msgstr "VPN iodine"
-
-#~ msgid "L2TP VPN"
-#~ msgstr "VPN L2TP"
-
-#~ msgid "Libreswan VPN"
-#~ msgstr "VPN de Libreswan"
-
-#~ msgid "OpenVPN VPN"
-#~ msgstr "VPN OpenVPN"
-
-#~ msgid "PPTP VPN"
-#~ msgstr "VPN PPTP"
-
-#~ msgid "Password passed to PPTP when prompted for it."
-#~ msgstr "Contraseña pasada a PPTP cuando se le solicite una."
-
-#~ msgid "SSH VPN"
-#~ msgstr "VPN sobre SSH"
-
-#~ msgid "SSTP VPN"
-#~ msgstr "VPN SSTP"
-
-#~ msgid "strongSwan VPN"
-#~ msgstr "VPN strongSwan"
-
-#~ msgid "VPNC Authentication"
-#~ msgstr "Autenticación VPNC"

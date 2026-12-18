@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:05+0000\n"
-"PO-Revision-Date: 2026-12-13 10:39+0200\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -249,7 +249,7 @@ msgid ""
 "\n"
 "If you are unsure of your plan please ask your provider for your plan's APN."
 msgstr ""
-"Uzmanību: nepareiza plāna izvēle var radīt problēmas ar jūsu platjoslas "
+"Brīdinājums: nepareiza plāna izvēle var radīt problēmas ar jūsu platjoslas "
 "konta rēķiniem vai liegt savienojumu.\n"
 "\n"
 "Ja nezināt, kāds ir jūsu plāns, jautājiet operatoram tā APN."
@@ -437,7 +437,7 @@ msgstr "PIN kods ir par īsu. Tam ir jābūt vismaz četrus ciparus garam."
 #: bluetoothmonitor.cpp:77
 #, kde-format
 msgid "Only 'dun' and 'nap' services are supported."
-msgstr "Tiek atbalstīti tikai „dun“ un „nap“ servisi."
+msgstr "Tiek atbalstīti tikai „dun“ un „nap“ pakalpojumi."
 
 #: connectivitymonitor.cpp:61
 #, kde-format
@@ -603,14 +603,14 @@ msgctxt ""
 "@info:status Notification when the device failed due to "
 "AutoIpStartFailedReason"
 msgid "The auto IP service failed to start"
-msgstr "Neizdevās palaist automātisko IP servisu"
+msgstr "Neizdevās palaist automātisko IP pakalpojumu"
 
 #: notification.cpp:150
 #, kde-format
 msgctxt ""
 "@info:status Notification when the device failed due to AutoIpErrorReason"
 msgid "The auto IP service reported an error"
-msgstr "Automātiskais IP serviss atbildēja ar kļūdu"
+msgstr "Automātiskais IP pakalpojums atbildēja ar kļūdu"
 
 #: notification.cpp:153
 #, kde-format
@@ -910,7 +910,7 @@ msgstr ""
 #: notification.cpp:458
 #, kde-format
 msgid "The service providing the VPN connection '%1' was stopped."
-msgstr "Serviss, kas nodrošina VPN savienojumu „%1“, ir apturēts."
+msgstr "Pakalpojums, kas nodrošina VPN savienojumu „%1“, ir apturēts."
 
 #: notification.cpp:461
 #, kde-format
@@ -920,7 +920,7 @@ msgstr "VPN savienojuma „%1“ IP konfigurācija ir nederīga."
 #: notification.cpp:464
 #, kde-format
 msgid "The connection attempt to the VPN service timed out."
-msgstr "Savienojuma mēģinājumam ar VPN servisu iestājās noildze."
+msgstr "Savienojuma mēģinājumam ar VPN pakalpojumu iestājās noildze."
 
 #: notification.cpp:467
 #, kde-format
@@ -928,12 +928,12 @@ msgid ""
 "A timeout occurred while starting the service providing the VPN connection "
 "'%1'."
 msgstr ""
-"Iestājās noildze, palaižot servisu, kas nodrošina VPN savienojumu „%1“."
+"Iestājās noildze, palaižot pakalpojumu, kas nodrošina VPN savienojumu „%1“."
 
 #: notification.cpp:470
 #, kde-format
 msgid "Starting the service providing the VPN connection '%1' failed."
-msgstr "Neizdevās palaist servisu, kas nodrošina VPN savienojumu „%1“."
+msgstr "Neizdevās palaist pakalpojumu, kas nodrošina VPN savienojumu „%1“."
 
 #: notification.cpp:473
 #, kde-format

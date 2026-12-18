@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-nm package.
 #
 # SPDX-FileCopyrightText: 2024, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 03:00+0000\n"
-"PO-Revision-Date: 2026-03-03 19:19+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -272,13 +273,13 @@ msgstr "Uz OpenVPN padotā parole, kad tiek prasīta."
 #: openvpn.ui:643
 #, kde-format
 msgid "Advanced…"
-msgstr "Papildu..."
+msgstr "Papildu…"
 
 #. i18n: ectx: attribute (title), widget (QWidget, generalTab)
 #: openvpnadvanced.ui:28
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkCustomPort)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, sbCustomPort)
@@ -715,7 +716,7 @@ msgstr "Šifrs:"
 #: openvpnadvanced.ui:638 openvpnadvanced.ui:670 openvpnadvanced.ui:702
 #, kde-format
 msgid "Obtaining available ciphers…"
-msgstr "Iegūst pieejamos šifrus..."
+msgstr "Iegūst pieejamos šifrus…"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, labelDataCiphers)
 #: openvpnadvanced.ui:650
@@ -951,8 +952,8 @@ msgid ""
 "extended\n"
 "key usage based on RFC3280 TLS rules."
 msgstr ""
-"Pieprasīt otras puses sertifikāta parakstīšanu ar precīzu atslēgas lietošanu "
-"un paplašinātu\n"
+"Pieprasīt otras puses sertifikāta parakstīšanu ar eksplicītu atslēgas "
+"lietošanu un paplašinātu\n"
 "atslēgas lietošanu, ievērojot RFC3280 TLS noteikumus."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkRemoteCertTls)
@@ -1337,7 +1338,7 @@ msgstr "kods"
 #: openvpnauth.cpp:95
 #, kde-format
 msgid "token"
-msgstr "žetons"
+msgstr "marķieris"
 
 #: openvpnauth.cpp:95
 #, kde-format

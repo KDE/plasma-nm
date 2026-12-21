@@ -51,6 +51,7 @@
                 "Name[tr]": "Jan Grulich",
                 "Name[ug]": "Jan Grulich",
                 "Name[uk]": "Jan Grulich",
+                "Name[uz]": "Jan Grulich",
                 "Name[zh_CN]": "Jan Grulich",
                 "Name[zh_TW]": "Jan Grulich"
             }
@@ -104,6 +105,7 @@
         "Description[tr]": "Fortinet SSLVPN sanal özel ağları",
         "Description[ug]": "Fortinet SSLVPN مەۋھۇم خۇسۇسىي تور",
         "Description[uk]": "Віртуальні приватні мережі SSLVPN Fortinet",
+        "Description[uz]": "Fortinet SSLVPN virtual xususiy tarmoqlari",
         "Description[zh_CN]": "Fortinet SSLVPN 虛拟私有网络",
         "Description[zh_TW]": "Fortinet SSLVPN 虛擬私人網路",
         "EnabledByDefault": false,
@@ -160,6 +162,7 @@
         "Name[tr]": "Fortinet SSLVPN (fortisslvpn)",
         "Name[ug]": "Fortinet SSLVPN (fortisslvpn)",
         "Name[uk]": "Fortinet SSLVPN (fortisslvpn)",
+        "Name[uz]": "Fortinet SSLVPN (fortisslvpn)",
         "Name[zh_CN]": "Fortinet SSLVPN (fortisslvpn)",
         "Name[zh_TW]": "Fortinet SSLVPN (fortisslvpn)",
         "Version": "0.1",

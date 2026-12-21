@@ -51,6 +51,7 @@
                 "Name[tr]": "Jan Grulich",
                 "Name[ug]": "Jan Grulich",
                 "Name[uk]": "Jan Grulich",
+                "Name[uz]": "Jan Grulich",
                 "Name[zh_CN]": "Jan Grulich",
                 "Name[zh_TW]": "Jan Grulich"
             }
@@ -104,6 +105,7 @@
         "Description[tr]": "L2TP VPN sunucuları ile uyumlu",
         "Description[ug]": "L2TP VPN مۇلازىمېتىر بىلەن ماسلىشىدۇ",
         "Description[uk]": "Сумісні з L2TP сервери VPN",
+        "Description[uz]": "L2TP VPN serverlari bilan mos keladi",
         "Description[zh_CN]": "兼容 L2TP VPN 服务器",
         "Description[zh_TW]": "與 L2TP VPN 伺服器相容",
         "EnabledByDefault": false,
@@ -160,6 +162,7 @@
         "Name[tr]": "Katman 2 Tünel Protokolü (L2TP)",
         "Name[ug]": "2-قەۋەت قانال كېلىشىمى (L2TP)",
         "Name[uk]": "Протокол тунелювання, шар 2 (L2TP)",
+        "Name[uz]": "Layer 2 Tunneling Protocol (L2TP)",
         "Name[zh_CN]": "第二层隧道协议 (L2TP)",
         "Name[zh_TW]": "第二層通道協定（L2TP）",
         "Version": "0.1",

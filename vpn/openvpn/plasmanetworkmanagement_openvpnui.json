@@ -53,6 +53,7 @@
                 "Name[tr]": "Lukáš Tinkl",
                 "Name[ug]": "Lukáš Tinkl",
                 "Name[uk]": "Lukáš Tinkl",
+                "Name[uz]": "Lukáš Tinkl",
                 "Name[zh_CN]": "Lukáš Tinkl",
                 "Name[zh_TW]": "Lukáš Tinkl"
             }
@@ -105,6 +106,7 @@
         "Description[tr]": "OpenVPN sunucusuyla uyumlu",
         "Description[ug]": "OpenVPN مۇلازىمېتىرى بىلەن ماسلىشىدۇ",
         "Description[uk]": "Сумісний із сервером OpenVPN",
+        "Description[uz]": "OpenVPN serveri bilan mos keladi",
         "Description[zh_CN]": "兼容 OpenVPN 服务器",
         "Description[zh_TW]": "與 OpenVPN 伺服器相容",
         "EnabledByDefault": false,
@@ -165,6 +167,7 @@
         "Name[tr]": "OpenVPN",
         "Name[ug]": "OpenVPN",
         "Name[uk]": "OpenVPN",
+        "Name[uz]": "OpenVPN",
         "Name[zh_CN]": "OpenVPN",
         "Name[zh_TW]": "OpenVPN",
         "Version": "0.1",

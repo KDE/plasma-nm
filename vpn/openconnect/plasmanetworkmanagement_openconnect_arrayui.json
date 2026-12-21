@@ -52,6 +52,7 @@
                 "Name[tr]": "KDE Plasma",
                 "Name[ug]": "KDE plasma",
                 "Name[uk]": "Плазма KDE",
+                "Name[uz]": "KDE plasma",
                 "Name[zh_CN]": "KDE plasma",
                 "Name[zh_TW]": "KDE plasma"
             }
@@ -105,6 +106,7 @@
         "Description[tr]": "Array Networks SSL VPN ile uyumlu",
         "Description[ug]": "Array Networks SSL VPN بىلەن ماسلىشىدۇ",
         "Description[uk]": "Сумісний із VPN Array Networks",
+        "Description[uz]": "Array Networks SSL VPN bilan mos keladi",
         "Description[zh_CN]": "兼容 Array Networks SSL VPN",
         "Description[zh_TW]": "與 Array Networks SSL VPN 相容",
         "EnabledByDefault": false,
@@ -158,6 +160,7 @@
         "Name[tr]": "Array Networks Uyumlu VPN (openconnect)",
         "Name[ug]": "Array Networks بىلەن ماسلىشىدىغان VPN (openconnect)",
         "Name[uk]": "VPN, сумісний з Array Networks (openconnect)",
+        "Name[uz]": "Array Networks mos VPN (openconnect)",
         "Name[zh_CN]": "Array Networks 兼容 VPN (openconnect)",
         "Name[zh_TW]": "與 Array Networks 相容的 VPN (openconnect)",
         "Version": "0.1",

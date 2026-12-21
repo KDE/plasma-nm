@@ -51,6 +51,7 @@
                 "Name[tr]": "Jan Grulich,Lukáš Tinkl",
                 "Name[ug]": "Jan Grulich,Lukáš Tinkl",
                 "Name[uk]": "Jan Grulich, Lukáš Tinkl",
+                "Name[uz]": "Jan Grulich, Lukáš Tinkl",
                 "Name[zh_CN]": "Jan Grulich,Lukáš Tinkl",
                 "Name[zh_TW]": "Jan Grulich,Lukáš Tinkl"
             }
@@ -106,6 +107,7 @@
         "Description[tr]": "Ağ denetim ve durum izleme",
         "Description[ug]": "تور ھالىتى ۋە تىزگىنى",
         "Description[uk]": "Стеження за станом і керування мережею",
+        "Description[uz]": "Tarmoq holati va boşqaruvi",
         "Description[zh_CN]": "网络状态和控制",
         "Description[zh_TW]": "網路狀態與控制",
         "EnabledByDefault": true,
@@ -172,6 +174,7 @@
         "Name[tr]": "Ağlar",
         "Name[ug]": "تور",
         "Name[uk]": "Мережі",
+        "Name[uz]": "Tarmoqlar",
         "Name[zh_CN]": "网络",
         "Name[zh_TW]": "網路",
         "Website": "https://projects.kde.org/projects/kde/workspace/plasma-nm"
@@ -222,6 +225,7 @@
     "X-KDE-Keywords[tr]": "ağ,internet,ethernet,kablosuz,wireless,wifi,wi-fi,wlan,vpn,network",
     "X-KDE-Keywords[ug]": "network,internet,ethernet,wireless,wifi,wlan,vpn,تور,ئىنتېرنېت,يەرلىك تور,دائىرىلىك تور,مەۋھۇم تور,سىمسىز تور,سىملىق تور",
     "X-KDE-Keywords[uk]": "network,internet,ethernet,wireless,wifi,wlan,vpn,мережа,інтернет,езернет,бездротова,вайфай,влан,віпіен",
+    "X-KDE-Keywords[uz]": "tarmoq,internet,ethernet,simsiz,wifi,wlan,vpn",
     "X-KDE-Keywords[zh_CN]": "network,internet,ethernet,wireless,wifi,wlan,vpn,wangluo,hulianwang,yitaiwang,juyuwang,wuxianwangluo,xunizhuanyongwangluo,网络,互联网,以太网,局域网,无线网络,虚拟专用网络",
     "X-KDE-Keywords[zh_TW]": "網路,網絡,網際網路,乙太網路,以太網路,無線",
     "X-Plasma-API-Minimum-Version": "6.0",

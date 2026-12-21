@@ -52,6 +52,7 @@
                 "Name[tr]": "KDE Plasma",
                 "Name[ug]": "KDE plasma",
                 "Name[uk]": "Плазма KDE",
+                "Name[uz]": "KDE plasma",
                 "Name[zh_CN]": "KDE plasma",
                 "Name[zh_TW]": "KDE plasma"
             }
@@ -105,6 +106,7 @@
         "Description[tr]": "F5 BIG-IP SSL VPN ile uyumlu",
         "Description[ug]": "F5 BIG-IP SSL VPN بىلەن ماسلىشىدۇ",
         "Description[uk]": "Сумісний із F5 BIG-IP SSL VPN",
+        "Description[uz]": "F5 BIG-IP SSL VPN bilan mos keladi",
         "Description[zh_CN]": "兼容 F5 BIG-IP SSL VPN ",
         "Description[zh_TW]": "與 F5 BIG-IP SSL VPN 相容",
         "EnabledByDefault": false,
@@ -158,6 +160,7 @@
         "Name[tr]": "F5 BIG-IP Uyumlu VPN (openconnect)",
         "Name[ug]": "F5 BIG-IP بىلەن ماسلىشىدىغان VPN (openconnect)",
         "Name[uk]": "VPN, сумісний з F5 BIG-IP (openconnect)",
+        "Name[uz]": "F5 BIG-IP mos VPN (openconnect)",
         "Name[zh_CN]": "F5 BIG-IP 兼容 VPN (openconnect)",
         "Name[zh_TW]": "與 F5 BIG-IP 相容的 VPN (openconnect)",
         "Version": "0.1",

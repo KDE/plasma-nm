@@ -1,0 +1,141 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasmanetworkmanagement_fortisslvpnui\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. i18n: ectx: property (text), widget (QPushButton, advancedButton)
+#: fortisslvpn.ui:36
+#, kde-format
+msgid "Advanced"
+msgstr "Qöşimça"
+
+#. i18n: ectx: property (title), widget (QGroupBox, generalGroupBox)
+#: fortisslvpn.ui:56
+#, kde-format
+msgid "General"
+msgstr "Umumiy"
+
+#. i18n: ectx: property (text), widget (QLabel, gatewayLabel)
+#: fortisslvpn.ui:64
+#, kde-format
+msgid "Gateway:"
+msgstr "Şlyuz:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, gateway)
+#: fortisslvpn.ui:74
+#, kde-format
+msgid "SSLVPN server IP or name."
+msgstr "SSLVPN serverining IP manzili yoki nomi."
+
+#. i18n: ectx: property (title), widget (QGroupBox, authenticationGroupBox)
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: fortisslvpn.ui:86 fortisslvpnadvanced.ui:35
+#, kde-format
+msgid "Authentication"
+msgstr "Autentifikatsiya"
+
+#. i18n: ectx: property (text), widget (QLabel, usernameLabel)
+#: fortisslvpn.ui:92
+#, kde-format
+msgid "User name:"
+msgstr "Foydalanuvçi nomi:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, username)
+#: fortisslvpn.ui:102
+#, kde-format
+msgid ""
+"Set the name used for authenticating the local system to the peer to <name>."
+msgstr ""
+"Mahalliy tizimni autentifikatsiya qiliş uçun foydalaniladigan nomni <name> "
+"ga örnating."
+
+#. i18n: ectx: property (text), widget (QLabel, passwordLabel)
+#: fortisslvpn.ui:109 fortisslvpnauth.ui:26
+#, kde-format
+msgid "Password:"
+msgstr "Parol:"
+
+#. i18n: ectx: property (toolTip), widget (PasswordField, password)
+#: fortisslvpn.ui:119
+#, kde-format
+msgid "Password passed to SSLVPN when prompted for it."
+msgstr "Söralganda SSLVPN-ga uzatiladigan parol."
+
+#. i18n: ectx: property (text), widget (QLabel, caCertLabel)
+#: fortisslvpn.ui:129
+#, kde-format
+msgid "CA Certificate:"
+msgstr "CA sertifikati:"
+
+#. i18n: ectx: property (text), widget (QLabel, userCertLabel)
+#: fortisslvpn.ui:142
+#, kde-format
+msgid "User Certificate:"
+msgstr "Foydalanuvçi sertifikati:"
+
+#. i18n: ectx: property (text), widget (QLabel, userKeyLabel)
+#: fortisslvpn.ui:155
+#, kde-format
+msgid "User Key:"
+msgstr "Foydalanuvçi kaliti:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, otp)
+#: fortisslvpnadvanced.ui:43
+#, kde-format
+msgid "Use a One-Time Password"
+msgstr "Bir martalik paroldan (OTP) foydalaniş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, tfa)
+#: fortisslvpnadvanced.ui:50
+#, kde-format
+msgid "2FA"
+msgstr "2FA (Ikki bosqiçli autentifikatsiya)"
+
+#. i18n: ectx: property (text), widget (QLabel, realmLabel)
+#: fortisslvpnadvanced.ui:68
+#, kde-format
+msgid "Realm:"
+msgstr "Soha (Realm):"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: fortisslvpnadvanced.ui:87
+#, kde-format
+msgid "Security"
+msgstr "Xavfsizlik"
+
+#. i18n: ectx: property (text), widget (QLabel, trustedCertLabel)
+#: fortisslvpnadvanced.ui:93
+#, kde-format
+msgid "Trusted certificate:"
+msgstr "Işonçli sertifikat:"
+
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, trustedCert)
+#: fortisslvpnadvanced.ui:106
+#, kde-format
+msgid "0123456789abcdef0123456789abcdef0123456789abcdef0123456789"
+msgstr "0123456789abcdef0123456789abcdef0123456789abcdef0123456789"
+
+#. i18n: ectx: property (text), widget (QLabel, labelOtp)
+#: fortisslvpnauth.ui:61
+#, kde-format
+msgid "One Time Password"
+msgstr "Bir martalik parol"
+
+#. i18n: ectx: property (text), widget (QLabel, otpLabel)
+#: fortisslvpnauth.ui:68
+#, kde-format
+msgid "Token:"
+msgstr "Token:"

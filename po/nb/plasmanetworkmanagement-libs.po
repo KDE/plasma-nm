@@ -7826,18 +7826,3 @@ msgstr ""
 #, kde-format
 msgid "Download"
 msgstr ""
-
-#, fuzzy
-#~| msgid "Authentication"
-#~ msgid "FortiSSLVPN Authentication"
-#~ msgstr "Autentisering"
-
-#, fuzzy
-#~| msgid "Password:"
-#~ msgid "One Time Password"
-#~ msgstr "Passord:"
-
-#, fuzzy
-#~| msgid "Authentication"
-#~ msgid "VPNC Authentication"
-#~ msgstr "Autentisering"

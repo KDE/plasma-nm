@@ -7910,24 +7910,3 @@ msgstr "Last opp"
 #, kde-format
 msgid "Download"
 msgstr "Last ned"
-
-#, fuzzy
-#~| msgid "Authentication"
-#~ msgid "FortiSSLVPN Authentication"
-#~ msgstr "Autentisering"
-
-#, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "Enter Password"
-#~ msgid "One Time Password"
-#~ msgstr "Skriv inn passord"
-
-#, fuzzy
-#~| msgid "WireGuard VPN"
-#~ msgid "Libreswan VPN"
-#~ msgstr "WireGuard-VPN"
-
-#, fuzzy
-#~| msgid "Authentication"
-#~ msgid "VPNC Authentication"
-#~ msgstr "Autentisering"

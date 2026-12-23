@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: libplasmanetworkmanagement-editor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:02+0000\n"
-"PO-Revision-Date: 2026-12-02 06:26+0100\n"
+"PO-Revision-Date: 2026-12-19 08:27+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: cellular/cellularmodem.cpp:148
 #, kde-format
@@ -1000,7 +1000,7 @@ msgstr "Nome host DHCP:"
 #: editor/settings/ipv4widget.cpp:440 editor/settings/ui/ipv6.ui:191
 #, kde-format
 msgid "Default"
-msgstr "Predefinita"
+msgstr "Predefinito"
 
 #: editor/settings/ipv4widget.cpp:441
 #, kde-format
@@ -1684,32 +1684,28 @@ msgstr "Automatico"
 #. i18n: ectx: property (text), widget (QLabel, dnsOverTlsLabel)
 #: editor/settings/ui/connectionwidget.ui:182
 #: editorqml/qml/generalSettings/GeneralSettings.qml:138
-#, fuzzy, kde-format
-#| msgid "DNS Servers:"
+#, kde-format
 msgid "DNS over TLS:"
-msgstr "Server DNS:"
+msgstr "DNS su TLS:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
 #: editor/settings/ui/connectionwidget.ui:205
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "Item in the DNS over TLS: list"
 msgid "Default"
-msgstr "Predefinita"
+msgstr "Predefinito"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
 #: editor/settings/ui/connectionwidget.ui:215
 #, kde-format
 msgid "Opportunistic"
-msgstr ""
+msgstr "Opportunistico"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
 #: editor/settings/ui/connectionwidget.ui:220
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 route metric"
-#| msgid "Metric"
+#, kde-format
 msgid "Strict"
-msgstr "Metrica"
+msgstr "Rigoroso"
 
 #. i18n: ectx: property (title), widget (QGroupBox, basicGroup)
 #: editor/settings/ui/gsm.ui:18
@@ -1913,10 +1909,10 @@ msgid ""
 msgstr ""
 "Come configurare l'indirizzo IPv4:• Automatico: ottieni indirizzo e DNS "
 "automaticamente tramite DHCP• Automatico (solo indirizzi): ottieni indirizzo "
-"tramite DHCP, ma configura il DNSmanualmente• Link-Local: utilizza "
+"tramite DHCP, ma configura il DNS manualmente• Link-Local: utilizza "
 "l'indirizzamento link-local automatico (169.254.x.x)• Manuale: inserisci un "
 "indirizzo IP statico• Condiviso: trasforma questo computer in un router per "
-"condividere Internet con altridispositivi• Disabilitato: disattiva IPv4"
+"condividere Internet con altri dispositivi• Disabilitato: disattiva IPv4"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, method)
 #: editor/settings/ui/ipv4.ui:263 editor/settings/ui/ipv6.ui:231
@@ -2047,7 +2043,7 @@ msgid ""
 "a temporary IPv6 address in addition to the public one generated from MAC "
 "address via modified EUI-64."
 msgstr ""
-"Configurara le estensioni della privacy IPv6 per SLAAC, descritte nella "
+"Configura le estensioni della privacy IPv6 per SLAAC, descritte nella "
 "RFC4941. Se abilitata, permette al kernel di\n"
 "generare un indirizzo IPv6 temporaneo in aggiunta a quello pubblico generato "
 "dall'indirizzo MAC tramite EUI-64."
@@ -2088,9 +2084,9 @@ msgid ""
 msgstr ""
 "Come configurare l'indirizzo IPv6:• Automatico: ottieni indirizzo e DNS "
 "automaticamente (tramite SLAAC e/o DHCPv6)• Automatico (solo indirizzi): "
-"ottieni indirizzo automaticamente ma configura DNSmanualmente• Automatico "
-"(solo DHCP): ottieni indirizzo e DNS solo tramite DHCPv6 (ignoraSLAAC)• Link-"
-"Local: usa l'indirizzamento link-local automatico (fe80::/10)• Manuale: "
+"ottieni indirizzo automaticamente ma configura DNS manualmente• Automatico "
+"(solo DHCP): ottieni indirizzo e DNS solo tramite DHCPv6 (ignora SLAAC)• "
+"Link-Local: usa l'indirizzamento link-local automatico (fe80::/10)• Manuale: "
 "inserisci un indirizzo IP statico• Ignorato: salta la configurazione IPv6 ma "
 "consenti la connessione• Disabilitato: disattiva completamente IPv6"
 
@@ -4387,15 +4383,13 @@ msgid "No"
 msgstr "No"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:142
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item DNS over TLS mode"
 msgid "Default"
-msgstr "Predefinita"
+msgstr "Predefinito"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:143
-#, fuzzy, kde-format
-#| msgid "No"
+#, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "No"
 msgstr "No"
@@ -4404,15 +4398,13 @@ msgstr "No"
 #, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "Opportunistic"
-msgstr ""
+msgstr "Opportunistico"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:145
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 route metric"
-#| msgid "Metric"
+#, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "Strict"
-msgstr "Metrica"
+msgstr "Rigoroso"
 
 #: editorqml/qml/ipv4/IPv4Advance.qml:18
 #, kde-format
@@ -5453,7 +5445,7 @@ msgstr "Nome utente per l'autenticazione XAUTH."
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:90
 #, kde-format
 msgid "Phase1 algorithms:"
-msgstr "Algoritimi della fase 1:"
+msgstr "Algoritmi della fase 1:"
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:93
 #, kde-format
@@ -5784,7 +5776,7 @@ msgstr "Chiave statica:"
 #, kde-format
 msgid "Pre-shared file for Static Key encryption mode (non-TLS)."
 msgstr ""
-"File precondiviso per la modalità di cifratura con chiave statica (non TLS)."
+"File pre-condiviso per la modalità di cifratura con chiave statica (non TLS)."
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:157
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:644
@@ -6278,8 +6270,7 @@ msgid "Do not replace default route"
 msgstr "Non sostituire la rotta predefinita"
 
 #: editorqml/qml/vpn/ssh/SshAuth.qml:23 editorqml/qml/vpn/sstp/SstpAuth.qml:22
-#, fuzzy, kde-format
-#| msgid "Password:"
+#, kde-format
 msgctxt "@label"
 msgid "Password:"
 msgstr "Password:"
@@ -6602,7 +6593,7 @@ msgstr "Gruppo DH IKE:"
 #: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:100
 #, kde-format
 msgid "Name of the IKE DH group."
-msgstr "Nome del gruppo DH IKDE."
+msgstr "Nome del gruppo DH IKE."
 
 #: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:104
 #, kde-format

@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: libplasmanetworkmanagement-editor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 03:16+0000\n"
-"PO-Revision-Date: 2026-10-27 09:12+0100\n"
+"PO-Revision-Date: 2026-12-19 08:27+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: cellular/cellularmodem.cpp:148
 #, kde-format
@@ -992,7 +992,7 @@ msgstr "Nome host DHCP:"
 #: editor/settings/ipv4widget.cpp:441 editor/settings/ui/ipv6.ui:191
 #, kde-format
 msgid "Default"
-msgstr "Predefinita"
+msgstr "Predefinito"
 
 #: editor/settings/ipv4widget.cpp:442
 #, kde-format
@@ -1865,10 +1865,10 @@ msgid ""
 msgstr ""
 "Come configurare l'indirizzo IPv4:• Automatico: ottieni indirizzo e DNS "
 "automaticamente tramite DHCP• Automatico (solo indirizzi): ottieni indirizzo "
-"tramite DHCP, ma configura il DNSmanualmente• Link-Local: utilizza "
+"tramite DHCP, ma configura il DNS manualmente• Link-Local: utilizza "
 "l'indirizzamento link-local automatico (169.254.x.x)• Manuale: inserisci un "
 "indirizzo IP statico• Condiviso: trasforma questo computer in un router per "
-"condividere Internet con altridispositivi• Disabilitato: disattiva IPv4"
+"condividere Internet con altri dispositivi• Disabilitato: disattiva IPv4"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, method)
 #: editor/settings/ui/ipv4.ui:263 editor/settings/ui/ipv6.ui:231
@@ -2014,7 +2014,7 @@ msgid ""
 "a temporary IPv6 address in addition to the public one generated from MAC "
 "address via modified EUI-64."
 msgstr ""
-"Configurara le estensioni della privacy IPv6 per SLAAC, descritte nella "
+"Configura le estensioni della privacy IPv6 per SLAAC, descritte nella "
 "RFC4941. Se abilitata, permette al kernel di\n"
 "generare un indirizzo IPv6 temporaneo in aggiunta a quello pubblico generato "
 "dall'indirizzo MAC tramite EUI-64."
@@ -2055,9 +2055,9 @@ msgid ""
 msgstr ""
 "Come configurare l'indirizzo IPv6:• Automatico: ottieni indirizzo e DNS "
 "automaticamente (tramite SLAAC e/o DHCPv6)• Automatico (solo indirizzi): "
-"ottieni indirizzo automaticamente ma configura DNSmanualmente• Automatico "
-"(solo DHCP): ottieni indirizzo e DNS solo tramite DHCPv6 (ignoraSLAAC)• Link-"
-"Local: usa l'indirizzamento link-local automatico (fe80::/10)• Manuale: "
+"ottieni indirizzo automaticamente ma configura DNS manualmente• Automatico "
+"(solo DHCP): ottieni indirizzo e DNS solo tramite DHCPv6 (ignora SLAAC)• "
+"Link-Local: usa l'indirizzamento link-local automatico (fe80::/10)• Manuale: "
 "inserisci un indirizzo IP statico• Ignorato: salta la configurazione IPv6 ma "
 "consenti la connessione• Disabilitato: disattiva completamente IPv6"
 

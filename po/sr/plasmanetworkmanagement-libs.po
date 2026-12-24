@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: plasmanetworkmanagement-libs\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:02+0000\n"
-"PO-Revision-Date: 2026-12-11 18:18+0100\n"
+"PO-Revision-Date: 2026-12-23 11:35+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
@@ -1698,15 +1698,13 @@ msgstr "аутоматски"
 #. i18n: ectx: property (text), widget (QLabel, dnsOverTlsLabel)
 #: editor/settings/ui/connectionwidget.ui:182
 #: editorqml/qml/generalSettings/GeneralSettings.qml:138
-#, fuzzy, kde-format
-#| msgid "DNS Servers:"
+#, kde-format
 msgid "DNS over TLS:"
-msgstr "ДНС сервери:"
+msgstr "ДНС преко ТЛС‑а:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
 #: editor/settings/ui/connectionwidget.ui:205
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "Item in the DNS over TLS: list"
 msgid "Default"
 msgstr "подразумевано"
@@ -1715,15 +1713,13 @@ msgstr "подразумевано"
 #: editor/settings/ui/connectionwidget.ui:215
 #, kde-format
 msgid "Opportunistic"
-msgstr ""
+msgstr "по могућству"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
 #: editor/settings/ui/connectionwidget.ui:220
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 route metric"
-#| msgid "Metric"
+#, kde-format
 msgid "Strict"
-msgstr "метрика"
+msgstr "строго"
 
 #. i18n: ectx: property (title), widget (QGroupBox, basicGroup)
 #: editor/settings/ui/gsm.ui:18
@@ -4403,15 +4399,13 @@ msgid "No"
 msgstr "не"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:142
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item DNS over TLS mode"
 msgid "Default"
 msgstr "подразумевано"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:143
-#, fuzzy, kde-format
-#| msgid "No"
+#, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "No"
 msgstr "не"
@@ -4420,15 +4414,13 @@ msgstr "не"
 #, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "Opportunistic"
-msgstr ""
+msgstr "по могућству"
 
 #: editorqml/qml/generalSettings/GeneralSettings.qml:145
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 route metric"
-#| msgid "Metric"
+#, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "Strict"
-msgstr "метрика"
+msgstr "строго"
 
 #: editorqml/qml/ipv4/IPv4Advance.qml:18
 #, kde-format
@@ -6271,8 +6263,7 @@ msgid "Do not replace default route"
 msgstr "Не мењај подразумевану руту"
 
 #: editorqml/qml/vpn/ssh/SshAuth.qml:23 editorqml/qml/vpn/sstp/SstpAuth.qml:22
-#, fuzzy, kde-format
-#| msgid "Password:"
+#, kde-format
 msgctxt "@label"
 msgid "Password:"
 msgstr "Лозинка:"
@@ -7716,39 +7707,3 @@ msgstr "Отпремање"
 #, kde-format
 msgid "Download"
 msgstr "Преузимање"
-
-#~ msgid "FortiSSLVPN Authentication"
-#~ msgstr "Аутентификација за Фортинетов ССЛ ВПН"
-
-#~ msgid "One Time Password"
-#~ msgstr "Једнократна лозинка"
-
-#~ msgid "Iodine VPN"
-#~ msgstr "ВПН преко Ајодина"
-
-#~ msgid "L2TP VPN"
-#~ msgstr "Л2ТП ВПН"
-
-#~ msgid "Libreswan VPN"
-#~ msgstr "ВПН преко Libreswan"
-
-#~ msgid "OpenVPN VPN"
-#~ msgstr "ВПН преко ОпенВПН‑а"
-
-#~ msgid "PPTP VPN"
-#~ msgstr "ППТП ВПН"
-
-#~ msgid "Password passed to PPTP when prompted for it."
-#~ msgstr "Лозинка за прослеђивање ППТП‑у када је затражи."
-
-#~ msgid "SSH VPN"
-#~ msgstr "ССХ ВПН"
-
-#~ msgid "SSTP VPN"
-#~ msgstr "ССТП ВПН"
-
-#~ msgid "strongSwan VPN"
-#~ msgstr "ВПН преко Стронгсвона"
-
-#~ msgid "VPNC Authentication"
-#~ msgstr "Аутентификација за ВПНЦ"

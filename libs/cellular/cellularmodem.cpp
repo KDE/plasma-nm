@@ -400,9 +400,13 @@ QCoro::Task<void> CellularModem::activateProfile(QString connectionUni)
     }
 
     setProfileOperationInProgress(true);
-    const bool allowRoaming = roamingAllowed();
-    if (!(co_await m_profiles->setRoamingAllowed(con->uuid(), allowRoaming))) {
-        addError(i18n("Could not apply the roaming preference. Activating the access point with its existing setting."));
+    // Only transfer the roaming preference if there is an active profile to
+    // inherit it from. Otherwise keep the selected profile's existing value.
+    if (activeProfile()) {
+        const bool allowRoaming = roamingAllowed();
+        if (!(co_await m_profiles->setRoamingAllowed(con->uuid(), allowRoaming))) {
+            addError(i18n("Could not apply the roaming preference. Activating the access point with its existing setting."));
+        }
     }
 
     // despite the documentation saying otherwise, activateConnection seems to need the DBus path, not uuid of the connection
@@ -453,7 +457,9 @@ QCoro::Task<void> CellularModem::addProfile(QString name, QString apn, QString u
     }
 
     setProfileOperationInProgress(true);
-    const bool allowRoaming = roamingAllowed();
+    // Inherit the active profile's roaming preference if there is one.
+    // New profiles without an active profile allow roaming by default.
+    const bool allowRoaming = activeProfile() ? roamingAllowed() : true;
 
     NetworkManager::ConnectionSettings::Ptr settings{new NetworkManager::ConnectionSettings(NetworkManager::ConnectionSettings::Gsm)};
     settings->setId(name);

@@ -48,13 +48,13 @@ SimpleKCM {
         showSavedMode: false
     }
 
-    Component.onCompleted: handler.requestScan()
-
     Timer {
         id: scanTimer
         interval: 10200
         repeat: true
-        running: parent.visible
+        // The page stays visible while its window is in the background.
+        running: root.visible && root.Window.active
+        triggeredOnStart: true
 
         onTriggered: handler.requestScan()
     }

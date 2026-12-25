@@ -86,10 +86,7 @@ SimpleKCM {
                 id: wifiSwitch
                 text: i18n("Wi-Fi")
                 checked: enabledConnections.wirelessEnabled
-                onCheckedChanged: {
-                    handler.enableWireless(checked);
-                    checked = Qt.binding(() => enabledConnections.wirelessEnabled);
-                }
+                onToggled: handler.enableWireless(checked)
             }
 
             FormCard.FormDelegateSeparator {}

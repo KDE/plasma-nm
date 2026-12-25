@@ -104,6 +104,7 @@ void CellularModem::findNetworkManagerDevice()
     }
 
     Q_EMIT nmModemChanged();
+    Q_EMIT roamingAllowedChanged();
     Q_EMIT mobileDataEnabledChanged();
     Q_EMIT mobileDataSupportedChanged();
 }
@@ -208,19 +209,7 @@ void CellularModem::setMobileDataEnabled(bool enabled)
         m_nmModem->setAutoconnect(true);
 
         // activate the connection that was last used
-        QDateTime latestTimestamp;
-        NetworkManager::Connection::Ptr latestCon;
-        for (NetworkManager::Connection::Ptr con : m_nmModem->availableConnections()) {
-            QDateTime timestamp = con->settings()->timestamp();
-            // if con was not used yet, skip it, otherwise:
-            // if we have no latestTimestamp yet, con is the latest
-            // otherwise, compare the timestamps
-            // in case of a tie, use the first connection that was found
-            if (!timestamp.isNull() && (latestTimestamp.isNull() || timestamp > latestTimestamp)) {
-                latestTimestamp = timestamp;
-                latestCon = con;
-            }
-        }
+        NetworkManager::Connection::Ptr latestCon = lastUsedProfile();
 
         // if we found the last used connection, set it to autoconnect and connect it immediately
         if (!latestCon.isNull()) {
@@ -264,13 +253,18 @@ bool CellularModem::simEmpty() const
 
 bool CellularModem::roamingAllowed() const
 {
-    NetworkManager::Connection::Ptr connection = activeProfile();
+    NetworkManager::Connection::Ptr connection = roamingProfile();
     if (!connection || !connection->settings()) {
         return false;
     }
 
     NetworkManager::GsmSetting::Ptr gsmSetting = connection->settings()->setting(NetworkManager::Setting::Gsm).dynamicCast<NetworkManager::GsmSetting>();
     return gsmSetting && !gsmSetting->homeOnly();
+}
+
+bool CellularModem::roamingConfigurable() const
+{
+    return !roamingProfile().isNull();
 }
 
 bool CellularModem::profileOperationInProgress() const
@@ -348,14 +342,53 @@ void CellularModem::refreshProfiles()
     Q_EMIT roamingAllowedChanged();
 }
 
-NetworkManager::Connection::Ptr CellularModem::activeProfile() const
+NetworkManager::Connection::Ptr CellularModem::lastUsedProfile() const
 {
-    const QString connectionUni = activeConnectionUni();
-    if (connectionUni.isEmpty()) {
+    if (!m_nmModem) {
         return {};
     }
 
-    return NetworkManager::findConnectionByUuid(connectionUni);
+    QDateTime latestTimestamp;
+    NetworkManager::Connection::Ptr latestCon;
+    for (NetworkManager::Connection::Ptr con : m_nmModem->availableConnections()) {
+        QDateTime timestamp = con->settings()->timestamp();
+        // if con was not used yet, skip it, otherwise:
+        // if we have no latestTimestamp yet, con is the latest
+        // otherwise, compare the timestamps
+        // in case of a tie, use the first connection that was found
+        if (!timestamp.isNull() && (latestTimestamp.isNull() || timestamp > latestTimestamp)) {
+            latestTimestamp = timestamp;
+            latestCon = con;
+        }
+    }
+    return latestCon;
+}
+
+NetworkManager::Connection::Ptr CellularModem::roamingProfile() const
+{
+    if (!m_nmModem) {
+        return {};
+    }
+
+    const QString activeUni = activeConnectionUni();
+    if (!activeUni.isEmpty()) {
+        if (NetworkManager::Connection::Ptr con = NetworkManager::findConnectionByUuid(activeUni)) {
+            return con;
+        }
+    }
+
+    if (NetworkManager::Connection::Ptr con = lastUsedProfile()) {
+        return con;
+    }
+
+    // No profile has ever connected: prefer the selected one (see activateProfile()), otherwise use the first
+    const NetworkManager::Connection::List connections = m_nmModem->availableConnections();
+    for (const NetworkManager::Connection::Ptr &con : connections) {
+        if (con->settings()->autoconnect()) {
+            return con;
+        }
+    }
+    return connections.isEmpty() ? NetworkManager::Connection::Ptr{} : connections.first();
 }
 
 void CellularModem::setProfileOperationInProgress(bool inProgress)
@@ -382,6 +415,9 @@ QCoro::Task<void> CellularModem::activateProfile(QString connectionUni)
 
     qCDebug(PLASMA_NM_CELLULAR_LOG) << "Activating profile on modem" << m_nmModem->uni() << "for connection" << connectionUni;
 
+    // Read this before changing autoconnect below, since that can affect which profile holds the preference
+    const bool allowRoaming = roamingAllowed();
+
     NetworkManager::Connection::Ptr con;
 
     // activate connection manually, disable autoconnect for all other connections
@@ -400,13 +436,8 @@ QCoro::Task<void> CellularModem::activateProfile(QString connectionUni)
     }
 
     setProfileOperationInProgress(true);
-    // Only transfer the roaming preference if there is an active profile to
-    // inherit it from. Otherwise keep the selected profile's existing value.
-    if (activeProfile()) {
-        const bool allowRoaming = roamingAllowed();
-        if (!(co_await m_profiles->setRoamingAllowed(con->uuid(), allowRoaming))) {
-            addError(i18n("Could not apply the roaming preference. Activating the access point with its existing setting."));
-        }
+    if (!(co_await m_profiles->setRoamingAllowed(con->uuid(), allowRoaming))) {
+        addError(i18n("Could not apply the roaming preference. Activating the access point with its existing setting."));
     }
 
     // despite the documentation saying otherwise, activateConnection seems to need the DBus path, not uuid of the connection
@@ -430,7 +461,7 @@ QCoro::Task<void> CellularModem::setRoamingAllowed(bool allowed)
     }
 
     setProfileOperationInProgress(true);
-    NetworkManager::Connection::Ptr connection = activeProfile();
+    NetworkManager::Connection::Ptr connection = roamingProfile();
     if (!connection) {
         addError(i18n("Cannot change roaming because no access point is available."));
         Q_EMIT roamingAllowedChanged();
@@ -457,9 +488,9 @@ QCoro::Task<void> CellularModem::addProfile(QString name, QString apn, QString u
     }
 
     setProfileOperationInProgress(true);
-    // Inherit the active profile's roaming preference if there is one.
-    // New profiles without an active profile allow roaming by default.
-    const bool allowRoaming = activeProfile() ? roamingAllowed() : true;
+    // Inherit the current roaming preference. The first profile defaults to roaming disabled,
+    // which can be changed afterwards even if the profile fails to connect.
+    const bool allowRoaming = roamingAllowed();
 
     NetworkManager::ConnectionSettings::Ptr settings{new NetworkManager::ConnectionSettings(NetworkManager::ConnectionSettings::Gsm)};
     settings->setId(name);
@@ -473,7 +504,6 @@ QCoro::Task<void> CellularModem::addProfile(QString name, QString apn, QString u
     gsmSetting->setPassword(password);
     gsmSetting->setPasswordFlags(password.isEmpty() ? NetworkManager::Setting::NotRequired : NetworkManager::Setting::AgentOwned);
     gsmSetting->setNetworkType(CellularConnectionProfile::networkTypeFlag(networkType));
-    // New profiles inherit the active profile's roaming preference.
     gsmSetting->setHomeOnly(!allowRoaming);
 
     gsmSetting->setInitialized(true);

@@ -49,6 +49,7 @@ class PLASMANM_CELLULAR_EXPORT CellularModem : public QObject
     Q_PROPERTY(bool simEmpty READ simEmpty NOTIFY simEmptyChanged)
     Q_PROPERTY(QString activeConnectionUni READ activeConnectionUni NOTIFY activeConnectionUniChanged)
     Q_PROPERTY(bool roamingAllowed READ roamingAllowed NOTIFY roamingAllowedChanged)
+    Q_PROPERTY(bool roamingConfigurable READ roamingConfigurable NOTIFY roamingAllowedChanged)
     Q_PROPERTY(bool profileOperationInProgress READ profileOperationInProgress NOTIFY profileOperationInProgressChanged)
 
     Q_PROPERTY(bool mobileDataEnabled READ mobileDataEnabled WRITE setMobileDataEnabled NOTIFY mobileDataEnabledChanged)
@@ -81,6 +82,7 @@ public:
     bool simLocked() const;
     bool simEmpty() const;
     bool roamingAllowed() const;
+    bool roamingConfigurable() const; // whether there is a profile to read and store the roaming preference on
     bool profileOperationInProgress() const;
 
     int signalStrength() const;
@@ -130,7 +132,11 @@ private:
     void refreshSims();
     void refreshProfiles();
     void addError(const QString &message);
-    NetworkManager::Connection::Ptr activeProfile() const;
+
+    NetworkManager::Connection::Ptr lastUsedProfile() const;
+    // The profile holding the current roaming preference, also works while disconnected
+    NetworkManager::Connection::Ptr roamingProfile() const;
+
     void setProfileOperationInProgress(bool inProgress);
 
     CellularModemDetails *m_details = nullptr;

@@ -62,7 +62,7 @@ FormCard.FormCardPage {
             property Cellular.CellularModem modem: sim ? sim.modem : null
             property bool shouldBeChecked: modem && modem.roamingAllowed
 
-            enabled: modem && modem.activeConnectionUni.length > 0 && !modem.profileOperationInProgress
+            enabled: modem && modem.roamingConfigurable && !modem.profileOperationInProgress
             checked: shouldBeChecked
 
             onToggled: {

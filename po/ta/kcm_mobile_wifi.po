@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-06 00:46+0000\n"
+"POT-Creation-Date: 2026-12-25 19:19+0000\n"
 "PO-Revision-Date: 2026-08-17 14:25+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -72,24 +72,24 @@ msgstr "திருத்து"
 msgid "Wi-Fi"
 msgstr "அருகலை"
 
-#: ui/main.qml:98
+#: ui/main.qml:95
 #, kde-format
 msgid "Settings"
 msgstr "அமைப்புகள்"
 
-#: ui/main.qml:107
+#: ui/main.qml:104
 #, fuzzy, kde-format
 #| msgid "Available Networks"
 msgctxt "@title:group"
 msgid "Saved Networks"
 msgstr "கிடைக்கிற பிணையங்கள்"
 
-#: ui/main.qml:144
+#: ui/main.qml:141
 #, kde-format
 msgid "Available Networks"
 msgstr "கிடைக்கிற பிணையங்கள்"
 
-#: ui/main.qml:178
+#: ui/main.qml:175
 #, kde-format
 msgid "Add Custom Connection"
 msgstr "விருப்ப இணைப்பை சேர்"

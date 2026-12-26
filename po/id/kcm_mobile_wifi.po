@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-06 00:46+0000\n"
+"POT-Creation-Date: 2026-12-25 19:19+0000\n"
 "PO-Revision-Date: 2020-04-24 22:01+0700\n"
 "Last-Translator: Wantoyo <wantoyek@gmail.com>\n"
 "Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
@@ -71,26 +71,26 @@ msgstr ""
 msgid "Wi-Fi"
 msgstr ""
 
-#: ui/main.qml:98
+#: ui/main.qml:95
 #, fuzzy, kde-format
 #| msgid "IP settings"
 msgid "Settings"
 msgstr "Pengaturan IP"
 
-#: ui/main.qml:107
+#: ui/main.qml:104
 #, fuzzy, kde-format
 #| msgid "Saved networks"
 msgctxt "@title:group"
 msgid "Saved Networks"
 msgstr "Jaringan yang disimpan"
 
-#: ui/main.qml:144
+#: ui/main.qml:141
 #, fuzzy, kde-format
 #| msgid "Available networks"
 msgid "Available Networks"
 msgstr "Jaringan yang tersedia"
 
-#: ui/main.qml:178
+#: ui/main.qml:175
 #, fuzzy, kde-format
 #| msgid "Add custom connection"
 msgid "Add Custom Connection"

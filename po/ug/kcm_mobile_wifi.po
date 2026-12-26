@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-06 00:46+0000\n"
+"POT-Creation-Date: 2026-12-25 19:19+0000\n"
 "PO-Revision-Date: 2026-07-22 17:10-0400\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -72,25 +72,25 @@ msgstr "تەھرىر"
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
-#: ui/main.qml:98
+#: ui/main.qml:95
 #, fuzzy, kde-format
 #| msgctxt "@title:group"
 #| msgid "IP Settings"
 msgid "Settings"
 msgstr "IP تەڭشەك"
 
-#: ui/main.qml:107
+#: ui/main.qml:104
 #, kde-format
 msgctxt "@title:group"
 msgid "Saved Networks"
 msgstr "ساقلانغان تور"
 
-#: ui/main.qml:144
+#: ui/main.qml:141
 #, kde-format
 msgid "Available Networks"
 msgstr "ئىشلىتىلىشچان تور"
 
-#: ui/main.qml:178
+#: ui/main.qml:175
 #, kde-format
 msgid "Add Custom Connection"
 msgstr "ئىختىيارى باغلىنىش قوش"

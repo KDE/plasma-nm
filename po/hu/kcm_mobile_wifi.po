@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-06 00:46+0000\n"
+"POT-Creation-Date: 2026-12-25 19:19+0000\n"
 "PO-Revision-Date: 2026-06-02 22:55+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -72,25 +72,25 @@ msgstr "Szerkesztés"
 msgid "Wi-Fi"
 msgstr "WiFi"
 
-#: ui/main.qml:98
+#: ui/main.qml:95
 #, fuzzy, kde-format
 #| msgctxt "@title:group"
 #| msgid "IP Settings"
 msgid "Settings"
 msgstr "IP beállítások"
 
-#: ui/main.qml:107
+#: ui/main.qml:104
 #, kde-format
 msgctxt "@title:group"
 msgid "Saved Networks"
 msgstr "Mentett hálózatok"
 
-#: ui/main.qml:144
+#: ui/main.qml:141
 #, kde-format
 msgid "Available Networks"
 msgstr "Elérhető hálózatok"
 
-#: ui/main.qml:178
+#: ui/main.qml:175
 #, kde-format
 msgid "Add Custom Connection"
 msgstr "Saját kapcsolat hozzáadása"

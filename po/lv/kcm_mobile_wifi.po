@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-06 00:46+0000\n"
+"POT-Creation-Date: 2026-12-25 19:19+0000\n"
 "PO-Revision-Date: 2026-08-15 23:47+0300\n"
 "Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -72,23 +72,23 @@ msgstr "Rediģēt"
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
-#: ui/main.qml:98
+#: ui/main.qml:95
 #, kde-format
 msgid "Settings"
 msgstr "Iestatījumi"
 
-#: ui/main.qml:107
+#: ui/main.qml:104
 #, kde-format
 msgctxt "@title:group"
 msgid "Saved Networks"
 msgstr "Saglabātie tīkli"
 
-#: ui/main.qml:144
+#: ui/main.qml:141
 #, kde-format
 msgid "Available Networks"
 msgstr "Pieejamie tīkli"
 
-#: ui/main.qml:178
+#: ui/main.qml:175
 #, kde-format
 msgid "Add Custom Connection"
 msgstr "Pievienot pielāgotu savienojumu"

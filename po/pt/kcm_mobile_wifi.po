@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-06 00:46+0000\n"
+"POT-Creation-Date: 2026-12-25 19:19+0000\n"
 "PO-Revision-Date: 2021-06-21 19:45+0100\n"
 "Last-Translator: José Nuno Coelho Pires <zepires@gmail.com>\n"
 "Language-Team: Portuguese <kde-i18n-pt@kde.org>\n"
@@ -69,26 +69,26 @@ msgstr ""
 msgid "Wi-Fi"
 msgstr ""
 
-#: ui/main.qml:98
+#: ui/main.qml:95
 #, fuzzy, kde-format
 #| msgid "IP settings"
 msgid "Settings"
 msgstr "Configuração do IP"
 
-#: ui/main.qml:107
+#: ui/main.qml:104
 #, fuzzy, kde-format
 #| msgid "Hidden Network:"
 msgctxt "@title:group"
 msgid "Saved Networks"
 msgstr "Rede Escondida:"
 
-#: ui/main.qml:144
+#: ui/main.qml:141
 #, fuzzy, kde-format
 #| msgid "Hidden Network:"
 msgid "Available Networks"
 msgstr "Rede Escondida:"
 
-#: ui/main.qml:178
+#: ui/main.qml:175
 #, kde-format
 msgid "Add Custom Connection"
 msgstr "Adicionar uma Ligação Personalizada"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-06 00:46+0000\n"
+"POT-Creation-Date: 2026-12-25 19:19+0000\n"
 "PO-Revision-Date: 2019-11-12 21:55+0500\n"
 "Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>\n"
 "Language-Team: English <kde-i18n-doc@kde.org>\n"
@@ -72,26 +72,26 @@ msgstr ""
 msgid "Wi-Fi"
 msgstr ""
 
-#: ui/main.qml:98
+#: ui/main.qml:95
 #, fuzzy, kde-format
 #| msgid "IP settings"
 msgid "Settings"
 msgstr "Танзимоти IP"
 
-#: ui/main.qml:107
+#: ui/main.qml:104
 #, fuzzy, kde-format
 #| msgid "Hide this network"
 msgctxt "@title:group"
 msgid "Saved Networks"
 msgstr "Пинҳон кардани шабакаи ҷорӣ"
 
-#: ui/main.qml:144
+#: ui/main.qml:141
 #, fuzzy, kde-format
 #| msgid "Hide this network"
 msgid "Available Networks"
 msgstr "Пинҳон кардани шабакаи ҷорӣ"
 
-#: ui/main.qml:178
+#: ui/main.qml:175
 #, fuzzy, kde-format
 #| msgid "Add custom connection"
 msgid "Add Custom Connection"

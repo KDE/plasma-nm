@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-06 00:51+0000\n"
+"POT-Creation-Date: 2026-12-25 20:32+0000\n"
 "PO-Revision-Date: 2026-08-07 11:17+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -51,12 +51,12 @@ msgstr "Partager"
 msgid "Share Wi-Fi via QR Code"
 msgstr "Partager le Wifi grâce à un QR code"
 
-#: ui/ConnectionInfo.qml:94
+#: ui/ConnectionInfo.qml:96
 #, kde-format
 msgid "Wi-Fi QR Code"
 msgstr "QR code pour le Wifi"
 
-#: ui/ConnectionInfo.qml:114
+#: ui/ConnectionInfo.qml:115
 #, kde-format
 msgctxt "@title:group"
 msgid "Connection Details"
@@ -72,23 +72,23 @@ msgstr "Modifier"
 msgid "Wi-Fi"
 msgstr "Wifi"
 
-#: ui/main.qml:98
+#: ui/main.qml:95
 #, kde-format
 msgid "Settings"
 msgstr "Configuration"
 
-#: ui/main.qml:107
+#: ui/main.qml:104
 #, kde-format
 msgctxt "@title:group"
 msgid "Saved Networks"
 msgstr "Réseaux enregistrés"
 
-#: ui/main.qml:144
+#: ui/main.qml:141
 #, kde-format
 msgid "Available Networks"
 msgstr "Réseaux disponibles"
 
-#: ui/main.qml:178
+#: ui/main.qml:175
 #, kde-format
 msgid "Add Custom Connection"
 msgstr "Ajouter une connexion personnalisée"

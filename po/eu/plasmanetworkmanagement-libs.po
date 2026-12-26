@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:02+0000\n"
+"POT-Creation-Date: 2026-12-26 01:14+0000\n"
 "PO-Revision-Date: 2026-10-06 22:57+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -27,7 +27,7 @@ msgstr ""
 msgid "Error resetting the modem: %1"
 msgstr "Errorea modema berrezartzean: %1"
 
-#: cellular/cellularmodem.cpp:405
+#: cellular/cellularmodem.cpp:408
 #, kde-format
 msgid ""
 "Could not apply the roaming preference. Activating the access point with its "
@@ -36,34 +36,34 @@ msgstr ""
 "Ibiltaritza hobespenak ezin izan dira aplikatu. Sarbide-puntua dituen "
 "ezarpenekin aktibatzen ari da."
 
-#: cellular/cellularmodem.cpp:412
+#: cellular/cellularmodem.cpp:416
 #, kde-format
 msgid "Error activating connection: %1"
 msgstr "Errorea konexioa aktibatzean: %1"
 
-#: cellular/cellularmodem.cpp:431
+#: cellular/cellularmodem.cpp:435
 #, kde-format
 msgid "Cannot change roaming because no access point is available."
 msgstr ""
 "Ibiltaritza ezin da aldatu erabilgarri dagoen sarbide-punturik ez dagoelako."
 
-#: cellular/cellularmodem.cpp:438
+#: cellular/cellularmodem.cpp:442
 #, kde-format
 msgid "Error applying roaming preference to the selected access point."
 msgstr ""
 "Errorea hautatutako sarbide-puntuari ibiltaritza hobespenak aplikatzean."
 
-#: cellular/cellularmodem.cpp:482
+#: cellular/cellularmodem.cpp:488
 #, kde-format
 msgid "Error adding connection: %1"
 msgstr "Errorea konexioa gehitzean: %1"
 
-#: cellular/cellularmodem.cpp:502
+#: cellular/cellularmodem.cpp:508
 #, kde-format
 msgid "Error removing connection: %1"
 msgstr "Errorea konexioa kentzean: %1"
 
-#: cellular/cellularmodem.cpp:539
+#: cellular/cellularmodem.cpp:545
 #, kde-format
 msgid "Error updating connection settings for %1: %2."
 msgstr "Errorea %1(e)ren konexio ezarpenak eguneratzean: %2"
@@ -684,7 +684,7 @@ msgstr "Gailua"
 #: editorqml/qml/components/Wired.qml:30
 #: editorqml/qml/components/WireGuard.qml:31
 #: editorqml/qml/components/Wireless.qml:30
-#: editorqml/qml/ConfigurationDialog.qml:34
+#: editorqml/qml/ConfigurationDialog.qml:44
 #: editorqml/qml/vpn/fortisslvpn/Fortisslvpn.qml:26
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:26
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:69
@@ -1194,7 +1194,7 @@ msgstr "Nortasuna:"
 #: editor/settings/ui/802-1x.ui:134 editor/settings/ui/802-1x.ui:572
 #: editor/settings/ui/802-1x.ui:714
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:114
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:38
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:74
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:101
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapTls.qml:30
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapTtls.qml:102
@@ -1453,7 +1453,7 @@ msgstr "Ezabatu"
 #. i18n: ectx: property (text), widget (QLabel, modeLabel)
 #: editor/settings/ui/bond.ui:110 editor/settings/ui/wificonnectionwidget.ui:68
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:614
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:70
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:65
 #, kde-format
 msgid "Mode:"
 msgstr "Modua:"
@@ -1576,7 +1576,7 @@ msgstr "Zenbakia:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, autoconnect)
 #: editor/settings/ui/connectionwidget.ui:17
-#: editorqml/qml/generalSettings/GeneralSettings.qml:24
+#: editorqml/qml/generalSettings/GeneralSettings.qml:33
 #, kde-format
 msgid "Connect automatically with priority"
 msgstr "Konektatu automatikoki lehentasunarekin"
@@ -1597,7 +1597,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, allUsers)
 #: editor/settings/ui/connectionwidget.ui:47
-#: editorqml/qml/generalSettings/GeneralSettings.qml:60
+#: editorqml/qml/generalSettings/GeneralSettings.qml:62
 #, kde-format
 msgid "All users may connect to this network"
 msgstr "Erabiltzaile guztiak konektatu daitezke sare honetara"
@@ -1621,14 +1621,14 @@ msgstr ""
 #. i18n: ectx: property (text), widget (QPushButton, pushButtonPermissions)
 #. i18n: ectx: property (text), widget (QPushButton, btnAdvanced)
 #: editor/settings/ui/connectionwidget.ui:69 editor/settings/ui/ipv4.ui:38
-#: editorqml/qml/generalSettings/GeneralSettings.qml:69
+#: editorqml/qml/generalSettings/GeneralSettings.qml:71
 #, kde-format
 msgid "Advanced…"
 msgstr "Aurreratua..."
 
 #. i18n: ectx: property (text), widget (QCheckBox, autoconnectVpn)
 #: editor/settings/ui/connectionwidget.ui:79
-#: editorqml/qml/generalSettings/GeneralSettings.qml:91
+#: editorqml/qml/generalSettings/GeneralSettings.qml:95
 #, kde-format
 msgid "Automatically connect to VPN"
 msgstr "Automatikoki konektatu VPNra"
@@ -1645,7 +1645,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, firewallZoneLabel)
 #: editor/settings/ui/connectionwidget.ui:102
-#: editorqml/qml/generalSettings/GeneralSettings.qml:114
+#: editorqml/qml/generalSettings/GeneralSettings.qml:119
 #, kde-format
 msgid "Firewall zone:"
 msgstr "Suhesi eremua:"
@@ -1662,7 +1662,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, meteredLabel)
 #: editor/settings/ui/connectionwidget.ui:134
-#: editorqml/qml/generalSettings/GeneralSettings.qml:128
+#: editorqml/qml/generalSettings/GeneralSettings.qml:135
 #, kde-format
 msgid "Metered:"
 msgstr "Tarifatua:"
@@ -1686,7 +1686,7 @@ msgstr "Automatikoa"
 
 #. i18n: ectx: property (text), widget (QLabel, dnsOverTlsLabel)
 #: editor/settings/ui/connectionwidget.ui:182
-#: editorqml/qml/generalSettings/GeneralSettings.qml:138
+#: editorqml/qml/generalSettings/GeneralSettings.qml:147
 #, fuzzy, kde-format
 #| msgid "DNS Servers:"
 msgid "DNS over TLS:"
@@ -1763,7 +1763,7 @@ msgstr "Garraio modua:"
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: editor/settings/ui/infiniband.ui:41
 #: editor/settings/ui/wiredconnectionwidget.ui:23
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:21
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:53
 #, kde-format
 msgid "Restrict to device:"
 msgstr "Murriztu gailu honetara:"
@@ -1776,9 +1776,9 @@ msgstr "Murriztu gailu honetara:"
 #: editor/settings/ui/wiredconnectionwidget.ui:89
 #: editor/settings/ui/wireguardinterfacewidget.ui:89
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:276
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:102
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:219
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:85
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:155
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:223
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:126
 #, kde-format
 msgid "MTU:"
 msgstr "MTU:"
@@ -1831,8 +1831,8 @@ msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, dnsSearch)
 #: editor/settings/ui/ipv4.ui:89 editor/settings/ui/ipv6.ui:277
-#: editorqml/qml/ipv4/IPv4Settings.qml:96
-#: editorqml/qml/ipv6/IPv6Settings.qml:96
+#: editorqml/qml/ipv4/IPv4Settings.qml:102
+#: editorqml/qml/ipv6/IPv6Settings.qml:102
 #, kde-format
 msgid ""
 "Use this field to specify one or more DNS domains to search. Use ',' to "
@@ -1843,8 +1843,8 @@ msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, dnsSearchMorePushButton)
 #: editor/settings/ui/ipv4.ui:96 editor/settings/ui/ipv6.ui:284
-#: editorqml/qml/ipv4/IPv4Settings.qml:110
-#: editorqml/qml/ipv6/IPv6Settings.qml:110
+#: editorqml/qml/ipv4/IPv4Settings.qml:116
+#: editorqml/qml/ipv6/IPv6Settings.qml:116
 #, kde-format
 msgid "Edit the list of DNS domains being searched"
 msgstr "Editatu bilatu behar diren DNS domeinuen zerrenda"
@@ -1889,7 +1889,7 @@ msgstr ""
 "bidearen benetako metrika aukeratzen eta kudeatzen duela."
 
 #. i18n: ectx: property (text), widget (QLabel, labelDhcpClientId)
-#: editor/settings/ui/ipv4.ui:215 editorqml/qml/ipv4/IPv4Settings.qml:115
+#: editor/settings/ui/ipv4.ui:215 editorqml/qml/ipv4/IPv4Settings.qml:122
 #, kde-format
 msgid "DHCP Client ID:"
 msgstr "DHCP bezeroaren ID:"
@@ -1901,7 +1901,7 @@ msgid "Route Metric:"
 msgstr "Bidearen metrika:"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, method)
-#: editor/settings/ui/ipv4.ui:259 editorqml/qml/ipv4/IPv4Settings.qml:37
+#: editor/settings/ui/ipv4.ui:259 editorqml/qml/ipv4/IPv4Settings.qml:39
 #, kde-format
 msgid ""
 "How to configure the IPv4 address:\n"
@@ -1966,8 +1966,8 @@ msgstr "Desgaituta"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, dns)
 #: editor/settings/ui/ipv4.ui:310 editor/settings/ui/ipv6.ui:76
-#: editorqml/qml/ipv4/IPv4Settings.qml:59
-#: editorqml/qml/ipv6/IPv6Settings.qml:59
+#: editorqml/qml/ipv4/IPv4Settings.qml:63
+#: editorqml/qml/ipv6/IPv6Settings.qml:63
 #, kde-format
 msgid ""
 "Use this field to specify the IP address(es) of one or more DNS servers. Use "
@@ -1978,8 +1978,8 @@ msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, dnsMorePushButton)
 #: editor/settings/ui/ipv4.ui:317 editor/settings/ui/ipv6.ui:83
-#: editorqml/qml/ipv4/IPv4Settings.qml:73
-#: editorqml/qml/ipv6/IPv6Settings.qml:73
+#: editorqml/qml/ipv4/IPv4Settings.qml:77
+#: editorqml/qml/ipv6/IPv6Settings.qml:77
 #, kde-format
 msgid "Edit the list of DNS servers"
 msgstr "Editatu DNS zerbitzarien zerrenda"
@@ -1995,7 +1995,7 @@ msgstr ""
 "konfigurazioa ondo egiten bada"
 
 #. i18n: ectx: property (text), widget (QCheckBox, ipv4RequiredCB)
-#: editor/settings/ui/ipv4.ui:333 editorqml/qml/ipv4/IPv4Settings.qml:302
+#: editor/settings/ui/ipv4.ui:333 editorqml/qml/ipv4/IPv4Settings.qml:305
 #, kde-format
 msgid "IPv4 is required for this connection"
 msgstr "IPv4 behar da konexio honetarako"
@@ -2036,7 +2036,7 @@ msgstr ""
 "IPv6 konfigurazioak huts egin arren IPv4 konfigurazioa ondo egiten bada"
 
 #. i18n: ectx: property (text), widget (QCheckBox, ipv6RequiredCB)
-#: editor/settings/ui/ipv6.ui:33 editorqml/qml/ipv6/IPv6Settings.qml:320
+#: editor/settings/ui/ipv6.ui:33 editorqml/qml/ipv6/IPv6Settings.qml:317
 #, kde-format
 msgid "IPv6 is required for this connection"
 msgstr "IPv6 behar da konexio honetarako"
@@ -2075,7 +2075,7 @@ msgid "Enabled (prefer temporary addresses)"
 msgstr "Gaituta (hobetsi behin-behineko helbideak)"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, method)
-#: editor/settings/ui/ipv6.ui:227 editorqml/qml/ipv6/IPv6Settings.qml:37
+#: editor/settings/ui/ipv6.ui:227 editorqml/qml/ipv6/IPv6Settings.qml:39
 #, kde-format
 msgid ""
 "How to configure the IPv6 address:\n"
@@ -2124,7 +2124,7 @@ msgstr "Pribatutasuna:"
 #. i18n: ectx: property (title), widget (QGroupBox, authGroup)
 #: editor/settings/ui/ppp.ui:23
 #: editorqml/qml/vpn/fortisslvpn/Fortisslvpn.qml:43
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:34
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:69
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:57
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:51 editorqml/qml/vpn/ssh/Ssh.qml:136
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:81
@@ -2290,7 +2290,7 @@ msgstr "Konexioa"
 
 #. i18n: ectx: property (text), widget (QLabel, SSIDLabel)
 #: editor/settings/ui/wificonnectionwidget.ui:39
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:34
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:25
 #, kde-format
 msgid "SSID:"
 msgstr "SSID:"
@@ -2335,7 +2335,7 @@ msgstr "Sarbide-puntua"
 
 #. i18n: ectx: property (text), widget (QLabel, BSSIDLabel)
 #: editor/settings/ui/wificonnectionwidget.ui:128
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:97
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:83
 #, kde-format
 msgid "Restrict to BSSID:"
 msgstr "Murriztu BSSIDra:"
@@ -2352,7 +2352,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, bandLabel)
 #: editor/settings/ui/wificonnectionwidget.ui:163
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:133
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:127
 #, kde-format
 msgid "Band:"
 msgstr "Banda:"
@@ -2391,7 +2391,7 @@ msgstr "B/G (2.4 GHz)"
 
 #. i18n: ectx: property (text), widget (QLabel, channelLabel)
 #: editor/settings/ui/wificonnectionwidget.ui:205
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:145
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:141
 #, kde-format
 msgid "Channel:"
 msgstr "Kanala:"
@@ -2410,7 +2410,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: editor/settings/ui/wificonnectionwidget.ui:232
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:164
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:160
 #, kde-format
 msgid "Restrict to network adapter:"
 msgstr "Murriztu sare-egokigailura:"
@@ -2429,7 +2429,7 @@ msgstr ""
 #: editor/settings/ui/wificonnectionwidget.ui:258
 #: editor/settings/ui/wiredconnectionwidget.ui:47
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:197
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:60
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:96
 #, kde-format
 msgid "Cloned MAC address:"
 msgstr "Klonatutako MAC helbidea:"
@@ -2445,8 +2445,8 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, btnRandomMacAddr)
 #: editor/settings/ui/wificonnectionwidget.ui:292
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:212
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:78
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:215
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:118
 #, kde-format
 msgid "Random…"
 msgstr "Ausazkoa..."
@@ -2472,21 +2472,21 @@ msgstr "Sortu ezkutuko sare baterako konexio bat"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: editor/settings/ui/wificonnectionwidget.ui:345
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:242
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:248
 #, kde-format
 msgid "Visibility:"
 msgstr "Ikusgaitasuna"
 
 #. i18n: ectx: property (text), widget (QCheckBox, hiddenNetwork)
 #: editor/settings/ui/wificonnectionwidget.ui:361
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:243
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:250
 #, kde-format
 msgid "Hidden network"
 msgstr "Ezkutuko sarea"
 
 #. i18n: ectx: property (text), widget (QLabel, securitySectionLabel)
 #: editor/settings/ui/wificonnectionwidget.ui:368
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:73
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:113
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:73
 #, kde-format
 msgid "Security"
@@ -2638,8 +2638,8 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, btnRandomMacAddr)
 #: editor/settings/ui/wiredconnectionwidget.ui:80
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:135
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:136
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:182
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:183
 #, kde-format
 msgid "Random"
 msgstr "Ausazkoa"
@@ -2668,7 +2668,7 @@ msgstr "Abiadura-muga:"
 
 #. i18n: ectx: property (text), widget (QLabel, duplexLabel)
 #: editor/settings/ui/wiredconnectionwidget.ui:132
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:154
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:201
 #, kde-format
 msgid "Duplex:"
 msgstr "Duplex:"
@@ -2697,7 +2697,7 @@ msgstr "Osoa"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: editor/settings/ui/wiredconnectionwidget.ui:174
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:111
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:154
 #, kde-format
 msgid "Link negotiation:"
 msgstr "Loturaren negoziazioa:"
@@ -2811,7 +2811,7 @@ msgstr "WireGuard ezarpenak"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: editor/settings/ui/wireguardinterfacewidget.ui:20
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:31
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:78
 #, kde-format
 msgid "Interface"
 msgstr "Interfazea"
@@ -2854,7 +2854,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, fwmarkLabel)
 #: editor/settings/ui/wireguardinterfacewidget.ui:72
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:88
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:140
 #, kde-format
 msgid "fwmark:"
 msgstr "fwmark:"
@@ -4284,17 +4284,17 @@ msgctxt "@title:window"
 msgid "Configuration"
 msgstr "Konfigurazioa"
 
-#: editorqml/qml/ConfigurationDialog.qml:42
+#: editorqml/qml/ConfigurationDialog.qml:51
 #, kde-format
 msgid "Ask for PIN on modem detection"
 msgstr "Eskatu PINa modem bat antzematean"
 
-#: editorqml/qml/ConfigurationDialog.qml:49
+#: editorqml/qml/ConfigurationDialog.qml:60
 #, kde-format
 msgid "Show virtual connections"
 msgstr "Erakutsi alegiazko konexioak"
 
-#: editorqml/qml/ConfigurationDialog.qml:55
+#: editorqml/qml/ConfigurationDialog.qml:68
 #, kde-format
 msgid "Create new connections as system connections"
 msgstr "Sortu konexio berriak sistemaren konexio gisa"
@@ -4306,7 +4306,7 @@ msgctxt "@title:window"
 msgid "New Connection"
 msgstr "Konexio berria (%1)"
 
-#: editorqml/qml/CreateConnectionDialog.qml:84
+#: editorqml/qml/CreateConnectionDialog.qml:88
 #, fuzzy, kde-format
 #| msgid "Connection name:"
 msgctxt "@label"
@@ -4389,47 +4389,47 @@ msgctxt "@title:window"
 msgid "Allowed Users"
 msgstr "Baimendutako erabiltzaileak"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:131
+#: editorqml/qml/generalSettings/GeneralSettings.qml:139
 #, kde-format
 msgctxt "@item metered mode"
 msgid "Automatic"
 msgstr "Automatikoa"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:131
+#: editorqml/qml/generalSettings/GeneralSettings.qml:139
 #, fuzzy, kde-format
 #| msgid "Yes"
 msgctxt "@item:inlistbox"
 msgid "Yes"
 msgstr "Bai"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:131
+#: editorqml/qml/generalSettings/GeneralSettings.qml:139
 #, fuzzy, kde-format
 #| msgid "No"
 msgctxt "@item:inlistbox"
 msgid "No"
 msgstr "Ez"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:142
+#: editorqml/qml/generalSettings/GeneralSettings.qml:152
 #, fuzzy, kde-format
 #| msgid "Default"
 msgctxt "@item DNS over TLS mode"
 msgid "Default"
 msgstr "Lehenetsia"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:143
+#: editorqml/qml/generalSettings/GeneralSettings.qml:153
 #, fuzzy, kde-format
 #| msgid "No"
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "No"
 msgstr "Ez"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:144
+#: editorqml/qml/generalSettings/GeneralSettings.qml:154
 #, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "Opportunistic"
 msgstr ""
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:145
+#: editorqml/qml/generalSettings/GeneralSettings.qml:155
 #, fuzzy, kde-format
 #| msgctxt "Header text for IPv4 route metric"
 #| msgid "Metric"
@@ -4494,21 +4494,21 @@ msgid "Edit IPv4 Routes"
 msgstr "Editatu IPv4 bideak"
 
 #: editorqml/qml/ipv4/IPv4Routes.qml:125
-#: editorqml/qml/ipv4/IPv4Settings.qml:254
+#: editorqml/qml/ipv4/IPv4Settings.qml:255
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "10.0.0.0"
 msgstr "10.0.0.0"
 
 #: editorqml/qml/ipv4/IPv4Routes.qml:127
-#: editorqml/qml/ipv4/IPv4Settings.qml:256
+#: editorqml/qml/ipv4/IPv4Settings.qml:257
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "255.255.255.0"
 msgstr "255.255.255.0"
 
 #: editorqml/qml/ipv4/IPv4Routes.qml:129
-#: editorqml/qml/ipv4/IPv4Settings.qml:258
+#: editorqml/qml/ipv4/IPv4Settings.qml:259
 #: editorqml/qml/ipv6/IPv6Routes.qml:133
 #: editorqml/qml/ipv6/IPv6Settings.qml:261
 #, kde-format
@@ -4528,60 +4528,60 @@ msgctxt "@action:button Remove a selected row"
 msgid "Remove"
 msgstr "Kendu"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:26
-#: editorqml/qml/ipv6/IPv6Settings.qml:26
+#: editorqml/qml/ipv4/IPv4Settings.qml:27
+#: editorqml/qml/ipv6/IPv6Settings.qml:27
 #, fuzzy, kde-format
 #| msgid "Method:"
 msgctxt "@label"
 msgid "Method:"
 msgstr "Metodoa:"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv4 method"
 msgid "Automatic"
 msgstr "Automatikoa"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv4 method"
 msgid "Automatic (Only addresses)"
 msgstr "Automatikoa (helbideak bakarrik)"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv4 method"
 msgid "Link-Local"
 msgstr "Lotura-lokala"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox like in use Manual configuration"
 msgid "Manual"
 msgstr "Eskuz"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv4 method"
 msgid "Shared to other computers"
 msgstr "Beste ordenagailu batzuekin partekatuta"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox like in this setting is Disabled"
 msgid "Disabled"
 msgstr "Desgaituta"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:78
-#: editorqml/qml/ipv6/IPv6Settings.qml:78
+#: editorqml/qml/ipv4/IPv4Settings.qml:83
+#: editorqml/qml/ipv6/IPv6Settings.qml:83
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Search Domains:"
 msgstr "Bilaketa-domeinuak:"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:126
+#: editorqml/qml/ipv4/IPv4Settings.qml:134
 #, kde-format
 msgid ""
 "Use this field to specify the DHCP client ID which is a string sent to the "
@@ -4592,16 +4592,16 @@ msgstr ""
 "lokala identifikatzeko bidaltzen zaion kate bat da, zerbitzariak DHCP "
 "alokairua eta aukerak pertsonalizatzeko baliatu dezakeena."
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:129
-#: editorqml/qml/ipv6/IPv6Settings.qml:132
+#: editorqml/qml/ipv4/IPv4Settings.qml:139
+#: editorqml/qml/ipv6/IPv6Settings.qml:141
 #, fuzzy, kde-format
 #| msgid "Route Metric:"
 msgctxt "@label"
 msgid "Route Metric:"
 msgstr "Bidearen metrika:"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:155
-#: editorqml/qml/ipv6/IPv6Settings.qml:158
+#: editorqml/qml/ipv4/IPv4Settings.qml:166
+#: editorqml/qml/ipv6/IPv6Settings.qml:168
 #, kde-format
 msgid ""
 "A score that helps choose the best path for data packets to reach their "
@@ -4617,8 +4617,8 @@ msgstr ""
 "-1 balio lehenetsiak, NetworkManager-rek bidearen benetako metrika aukeratu "
 "eta kudeatzen duela esan nahi du."
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:162
-#: editorqml/qml/ipv6/IPv6Settings.qml:165
+#: editorqml/qml/ipv4/IPv4Settings.qml:172
+#: editorqml/qml/ipv6/IPv6Settings.qml:174
 #, fuzzy, kde-format
 #| msgid "Addresses"
 msgctxt "@title:group"
@@ -4627,7 +4627,7 @@ msgstr "Helbideak"
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:281
 #: editorqml/qml/ipv4/SearchDomainList.qml:85
-#: editorqml/qml/ipv6/IPv6Settings.qml:293
+#: editorqml/qml/ipv6/IPv6Settings.qml:292
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:91
 #: editorqml/qml/wifisecurity/DnsList.qml:91
 #, fuzzy, kde-format
@@ -4636,9 +4636,9 @@ msgctxt "@action:button Add an entry"
 msgid "Add"
 msgstr "Gehitu"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:289
+#: editorqml/qml/ipv4/IPv4Settings.qml:288
 #: editorqml/qml/ipv4/SearchDomainList.qml:99
-#: editorqml/qml/ipv6/IPv6Settings.qml:301
+#: editorqml/qml/ipv6/IPv6Settings.qml:299
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:105
 #: editorqml/qml/wifisecurity/DnsList.qml:105
 #, fuzzy, kde-format
@@ -4647,7 +4647,7 @@ msgctxt "@action:button Remove an entry"
 msgid "Remove"
 msgstr "Kendu"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:310
+#: editorqml/qml/ipv4/IPv4Settings.qml:313
 #, kde-format
 msgid ""
 "Allows the connection to complete if IPv4 configuration fails but IPv6 "
@@ -4667,7 +4667,7 @@ msgid "Advanced…"
 msgstr "Aurreratua…"
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:332
-#: editorqml/qml/ipv6/IPv6Settings.qml:346
+#: editorqml/qml/ipv6/IPv6Settings.qml:339
 #, kde-format
 msgctxt "@action:button"
 msgid "Routes…"
@@ -4716,68 +4716,68 @@ msgctxt "@info:placeholder IPv6 prefix length"
 msgid "64"
 msgstr "64"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv6 method"
 msgid "Automatic"
 msgstr "Automatikoa"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv6 method"
 msgid "Automatic (Only addresses)"
 msgstr "Automatikoa (helbideak bakarrik)"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv6 method"
 msgid "Automatic (Only DHCP)"
 msgstr "Automatikoa (DHCP bakarrik)"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv6 method"
 msgid "Link-Local"
 msgstr "Lotura-lokala"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox like in this setting is Ignored"
 msgid "Ignored"
 msgstr "Ezikusia"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:115
+#: editorqml/qml/ipv6/IPv6Settings.qml:122
 #, fuzzy, kde-format
 #| msgid "Privacy:"
 msgctxt "@label"
 msgid "Privacy:"
 msgstr "Pribatutasuna:"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:120
+#: editorqml/qml/ipv6/IPv6Settings.qml:128
 #, kde-format
 msgctxt "@item:inlistbox IPv6 privacy extensions left to NetworkManager"
 msgid "Default"
 msgstr "Lehenetsia"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:120
+#: editorqml/qml/ipv6/IPv6Settings.qml:128
 #, kde-format
 msgctxt "@item:inlistbox privacy disabled"
 msgid "Disabled"
 msgstr "Desgaituta"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:120
+#: editorqml/qml/ipv6/IPv6Settings.qml:128
 #, kde-format
 msgctxt "@item:inlistbox IPv6 privacy extensions"
 msgid "Enabled (prefer public address)"
 msgstr "Gaituta (helbide publikoa hobetsi)"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:120
+#: editorqml/qml/ipv6/IPv6Settings.qml:128
 #, kde-format
 msgctxt "@item:inlistbox IPv6 privacy extensions"
 msgid "Enabled (prefer temporary addresses)"
 msgstr "Gaituta (aldi baterako helbideak hobetsi)"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:128
+#: editorqml/qml/ipv6/IPv6Settings.qml:136
 #, kde-format
 msgid ""
 "Configure IPv6 Privacy Extensions for SLAAC, described in RFC4941. If "
@@ -4794,7 +4794,7 @@ msgctxt "@info:placeholder"
 msgid "2001:db8::1"
 msgstr "2001:db8::1"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:330
+#: editorqml/qml/ipv6/IPv6Settings.qml:326
 #, kde-format
 msgid ""
 "When connecting to IPv4-capable networks, allows the connection to complete "
@@ -4903,36 +4903,36 @@ msgstr "Erabiltzaile-ziurtagiria:"
 msgid "User Key:"
 msgstr "Erabiltzaile-gakoa:"
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:40
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:75
 #, kde-format
 msgid "Use a One-Time Password"
 msgstr "Erabilera bakarreko pasahitz bat erabili"
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:42
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:77
 #, kde-format
 msgid "Ask for a one-time password every time this connection is activated."
 msgstr ""
 "Konexio hau aktibatzen den bakoitzean erabilera bakarreko pasahitz bat "
 "eskatu."
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:53
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:90
 #, kde-format
 msgid "2FA"
 msgstr "2FA"
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:55
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:92
 #, kde-format
 msgid "Use two-factor authentication. This supersedes the one-time password."
 msgstr ""
 "Bi faktoreko autentifikazioa erabili. Honek erabilera bakarreko pasahitza "
 "ordezten du."
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:64
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:102
 #, kde-format
 msgid "Realm:"
 msgstr "Esparrua:"
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:77
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:116
 #, kde-format
 msgid "Trusted certificate:"
 msgstr "Konfiantzazko ziurtagiria:"
@@ -4981,10 +4981,10 @@ msgstr ""
 
 #: editorqml/qml/vpn/iodine/Iodine.qml:74
 #: editorqml/qml/vpn/iodine/Iodine.qml:75
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:80
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:81
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:107
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:108
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:131
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:132
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:160
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:161
 #, kde-format
 msgid "Automatic"
 msgstr "Automatikoa"
@@ -5058,7 +5058,7 @@ msgstr "Ziurtagiria, .pem, .der, .crt, .cer edo .p12 formatuetako batean."
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:154 editorqml/qml/vpn/l2tp/L2tpIpsec.qml:141
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:109
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:48
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:95
 #, kde-format
 msgid "Private Key:"
 msgstr "Gako pribatua:"
@@ -5507,7 +5507,7 @@ msgstr ""
 "Proposatu beharreko ESP algoritmoak. Utzi hutsik lehenetsiak erabiltzeko."
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:117
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:41
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:78
 #, kde-format
 msgid "(NT-)Domain name for authentication."
 msgstr "Autentifikaziorako (NT-)domeinu-izena."
@@ -6558,180 +6558,180 @@ msgstr "CA fitxategia:"
 msgid "CA certificate in PEM format."
 msgstr "Ziurtagiri-agintaritzaren (CA) ziurtagiria PEM formatuan."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:34
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:71
 #, kde-format
 msgid "Identification"
 msgstr "Identifikazioa"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:50
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:88
 #, kde-format
 msgid "Vendor:"
 msgstr "Hornitzailea:"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:53
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:92
 #, kde-format
 msgid "Vendor of your IPsec gateway."
 msgstr "IPsec atebidearen hornitzailea."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:57
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:96
 #, kde-format
 msgctxt "VPNC vendor name"
 msgid "Cisco"
 msgstr "Cisco"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:57
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:96
 #, kde-format
 msgctxt "VPNC vendor name"
 msgid "Netscreen"
 msgstr "Netscreen"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:57
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:96
 #, kde-format
 msgctxt "VPNC vendor name"
 msgid "Fortigate"
 msgstr "Fortigate"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:65
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:105
 #, kde-format
 msgid "Transport and Security"
 msgstr "Garraioa eta segurtasuna"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:69
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:108
 #, kde-format
 msgid "Encryption method:"
 msgstr "Zifratze-metodoa:"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:72
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:112
 #, kde-format
 msgid "Encryption method."
 msgstr "Zifratze-metodoa."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:76
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:116
 #, kde-format
 msgctxt "VPNC encryption method"
 msgid "Secure (default)"
 msgstr "Segurua (lehenetsia)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:76
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:116
 #, kde-format
 msgctxt "VPNC encryption method"
 msgid "Weak (DES encryption, use with caution)"
 msgstr "Ahula (DES zifratzea, kontuz erabili)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:76
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:116
 #, kde-format
 msgctxt "VPNC encryption method"
 msgid "None (completely insecure)"
 msgstr "Bat ere ez (erabat  ez segurua)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:83
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:124
 #, kde-format
 msgid "NAT traversal:"
 msgstr "NAT zeharkatzea:"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:86
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:128
 #, kde-format
 msgid "NAT traversal method to use."
 msgstr "Erabili beharreko NAT zeharkatze-metodoa."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:90
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:132
 #, kde-format
 msgctxt "NAT traversal method"
 msgid "NAT-T when available (default)"
 msgstr "NAT-T erabilgarri dagoenean (lehenetsia)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:90
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:132
 #, kde-format
 msgctxt "NAT traversal method"
 msgid "NAT-T always"
 msgstr "NAT-T beti"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:90
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:132
 #, kde-format
 msgctxt "NAT traversal method"
 msgid "Cisco UDP"
 msgstr "Cisco UDP"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:90
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:132
 #, kde-format
 msgctxt "NAT traversal method"
 msgid "Disabled"
 msgstr "Desgaituta"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:97
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:140
 #, kde-format
 msgid "IKE DH Group:"
 msgstr "IKE DH taldea:"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:100
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:144
 #, kde-format
 msgid "Name of the IKE DH group."
 msgstr "IKE DH taldearen izena."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:104
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:148
 #, kde-format
 msgctxt "IKE DH group"
 msgid "DH Group 1"
 msgstr "DH 1. taldea"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:104
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:148
 #, kde-format
 msgctxt "IKE DH group"
 msgid "DH Group 2 (default)"
 msgstr "DH 2. taldea (lehenetsia)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:104
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:148
 #, kde-format
 msgctxt "IKE DH group"
 msgid "DH Group 5"
 msgstr "DH 5. taldea"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:111
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:156
 #, kde-format
 msgid "Perfect Forward Secrecy:"
 msgstr "Konfidentzialtasun iraunkor perfektua (PFS):"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:114
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:160
 #, kde-format
 msgid "Diffie-Hellman group to use for PFS."
 msgstr "PFSrako erabili beharreko Diffie-Hellman taldea."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:118
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:164
 #, kde-format
 msgctxt "Perfect Forward Secrecy"
 msgid "Server (default)"
 msgstr "Zerbitzaria (lehenetsia)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:118
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:164
 #, kde-format
 msgctxt "Perfect Forward Secrecy"
 msgid "None"
 msgstr "Bat ere ez"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:118
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:164
 #, kde-format
 msgctxt "Perfect Forward Secrecy"
 msgid "DH Group 1"
 msgstr "DH 1. taldea"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:118
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:164
 #, kde-format
 msgctxt "Perfect Forward Secrecy"
 msgid "DH Group 2"
 msgstr "DH 2. taldea"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:118
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:164
 #, kde-format
 msgctxt "Perfect Forward Secrecy"
 msgid "DH Group 5"
 msgstr "DH 5. taldea"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:125
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:172
 #, kde-format
 msgid "Local Port:"
 msgstr "Ataka lokala:"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:127
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:174
 #, kde-format
 msgid ""
 "Local port to use (0-65535). 0 (default value) means random port. 500 is "
@@ -6740,12 +6740,12 @@ msgstr ""
 "Erabili beharreko ataka lokala (0-65535). 0k (balio lehenetsia) ausazko "
 "ataka adierazten du. 500 da vpnc-ren lehenetsia."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:145
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:194
 #, kde-format
 msgid "Disable dead peer detection"
 msgstr "Erantzuten ez duen parekoaren detekzioa ezgaitu"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:147
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:196
 #, kde-format
 msgid "Disable sending DPD packets (set timeout to 0)."
 msgstr "DPD paketeak bidaltzea ezgaitu (ezarri denbora-muga 0ra)."
@@ -6755,71 +6755,71 @@ msgstr "DPD paketeak bidaltzea ezgaitu (ezarri denbora-muga 0ra)."
 msgid "Group Password:"
 msgstr "Taldearen pasahitza:"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:18
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:19
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:26
 #, fuzzy, kde-format
 #| msgid "Store password for this user only (encrypted)"
 msgid "Store secret for this user only (encrypted)"
 msgstr "Gorde pasahitzak erabiltzaile honentzat besterik ez (zifratua)"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:19
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:20
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:26
 #, fuzzy, kde-format
 #| msgid "Store password for all users (not encrypted)"
 msgid "Store secret for all users (not encrypted)"
 msgstr "Gorde pasahitzak erabiltzaile guztientzat (zifratu gabe)"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:20
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:21
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:26
 #, fuzzy, kde-format
 #| msgid "This password is not required"
 msgid "This secret is not required"
 msgstr "Ez da behar pasahitz hau"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:36
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:81
 #, fuzzy, kde-format
 #| msgid "Name"
 msgid "Name:"
 msgstr "Izena"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:39
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:85
 #, fuzzy, kde-format
 #| msgid "The name of the Wi-Fi network to connect to"
 msgid "Name of the network interface this connection creates."
 msgstr "Konektatu nahi den Wi-Fi sarearen izena"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:51
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:99
 #, kde-format
 msgid "The private key of this interface, as a base64 string."
 msgstr ""
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:71
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:122
 #, fuzzy, kde-format
 #| msgid "Listen port:"
 msgid "Listen Port:"
 msgstr "Entzuteko ataka:"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:73
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:124
 #, kde-format
 msgid "Port to listen on. Automatic lets WireGuard choose one."
 msgstr ""
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:90
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:142
 #, kde-format
 msgid "Firewall mark to apply to outgoing packets. Zero disables it."
 msgstr ""
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:117
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:172
 #, kde-format
 msgid "Add routes for the peers' allowed IPs"
 msgstr ""
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:119
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:174
 #, kde-format
 msgid "Turn this off to route the tunnel yourself."
 msgstr ""
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:136
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:193
 #, fuzzy, kde-format
 #| msgid "Peers…"
 msgctxt "@action:button"
@@ -6847,88 +6847,88 @@ msgctxt "@action:button"
 msgid "Remove this Peer"
 msgstr "Kendu pare hau"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:27
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:22
 #, fuzzy, kde-format
 #| msgid "Connection"
 msgctxt "@title:group"
 msgid "Connection"
 msgstr "Konexioa"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:69
 #, fuzzy, kde-format
 #| msgid "Infrastructure"
 msgctxt "@item:inlistbox"
 msgid "Infrastructure"
 msgstr "Azpiegitura"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:69
 #, fuzzy, kde-format
 #| msgid "Ad-hoc"
 msgctxt "@item:inlistbox"
 msgid "Ad-hoc"
 msgstr "Ad-hoc"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:69
 #, fuzzy, kde-format
 #| msgid "Access Point"
 msgctxt "@item:inlistbox"
 msgid "Access Point"
 msgstr "Sarbide-puntua"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:90
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:80
 #, fuzzy, kde-format
 #| msgid "Advanced"
 msgctxt "@title:group"
 msgid "Advanced"
 msgstr "Aurreratua"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:115
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:107
 #, kde-format
 msgctxt "@item BSSID (MAC address) followed by signal strength"
 msgid "%1 (%2%)"
 msgstr "%1 (%2%)"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:119
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:111
 #, kde-format
 msgid "Frequency: %1 MHz"
 msgstr "Maiztasuna: %1 MHz"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:124
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:116
 #, kde-format
 msgid "Channel: %1"
 msgstr "Kanala: %1"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:131
 #, kde-format
 msgctxt "@item wireless band"
 msgid "Automatic"
 msgstr "Automatikoa"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:131
 #, fuzzy, kde-format
 #| msgid "A (5 GHz)"
 msgctxt "@item:inlistbox"
 msgid "A (5 GHz)"
 msgstr "A (5 GHz)"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:131
 #, fuzzy, kde-format
 #| msgid "B/G (2.4 GHz)"
 msgctxt "@item:inlistbox"
 msgid "B/G (2.4 GHz)"
 msgstr "B/G (2.4 GHz)"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:229
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:232
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:95
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:98
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:234
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:237
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:137
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:140
 #, kde-format
 msgctxt "@item MTU is automatically determined"
 msgid "Automatic"
 msgstr "Automatikoa"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:229
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:95
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:234
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:137
 #, kde-format
 msgctxt "@item:intext MTU size, %1 is the number of bytes"
 msgid "%1 bytes"
@@ -7125,7 +7125,7 @@ msgstr "WPA/WPA2 Pertsonala"
 msgid "WPA/WPA2 Enterprise"
 msgstr "WPA/WPA2 Enpresakoa"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:56
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:91
 #, kde-format
 msgid ""
 "This option locks this connection to the network device specified by its "
@@ -7134,7 +7134,7 @@ msgstr ""
 "Aukera honek konexio hau hemen sartutako MAC helbide iraunkorrak zehazten "
 "duen sare-gailuari lotzen dio. Adibidez: 00:11:22:33:44:55"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:74
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:114
 #, kde-format
 msgid ""
 "The MAC address entered here will be used as hardware address for the "
@@ -7145,7 +7145,7 @@ msgstr ""
 "hardware-helbide gisa erabiliko da. Ezaugarri honi MAC klonatzea edo "
 "spoofing esaten zaio. Adibidez: 11:22:33:44:55:66"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:107
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:149
 #, kde-format
 msgid ""
 "Only transmit packets of the specified size or smaller, breaking larger "
@@ -7154,25 +7154,25 @@ msgstr ""
 "Zehaztutako neurriko paketeak edo txikiagoak soilik transmititu, pakete "
 "handiagoak hainbat Ethernet bilbetan zatituz"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:114
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:158
 #, kde-format
 msgctxt "@item:inlistbox link negotiation"
 msgid "Ignore"
 msgstr "Ezikusi"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:114
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:158
 #, kde-format
 msgctxt "@item:inlistbox link negotiation"
 msgid "Automatic"
 msgstr "Automatikoa"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:114
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:158
 #, kde-format
 msgctxt "@item:inlistbox link negotiation"
 msgid "Manual"
 msgstr "Eskuz"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:122
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:166
 #, kde-format
 msgid ""
 "Device link negotiation. If “Manual” is chosen, “Speed” and “Duplex” values "
@@ -7183,24 +7183,24 @@ msgstr ""
 "balioak behartuko dira gailuaren bateragarritasuna egiaztatu gabe. "
 "Zalantzarik baduzu, utzi «Ezikusi» edo hautatu «Automatikoa»."
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:128
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:171
 #, kde-format
 msgid "Speed:"
 msgstr "Abiadura:"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:159
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:207
 #, kde-format
 msgctxt "@item:inlistbox duplex mode"
 msgid "Half"
 msgstr "Erdia"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:159
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:207
 #, kde-format
 msgctxt "@item:inlistbox duplex mode"
 msgid "Full"
 msgstr "Osoa"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:167
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:215
 #, kde-format
 msgid ""
 "Request that the device use the specified duplex mode. Either “Half” or "

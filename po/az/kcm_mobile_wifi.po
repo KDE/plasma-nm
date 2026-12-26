@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-06 00:51+0000\n"
+"POT-Creation-Date: 2026-12-25 20:32+0000\n"
 "PO-Revision-Date: 2025-05-28 17:20+0400\n"
 "Last-Translator: linux <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -50,13 +50,13 @@ msgstr ""
 msgid "Share Wi-Fi via QR Code"
 msgstr ""
 
-#: ui/ConnectionInfo.qml:94
+#: ui/ConnectionInfo.qml:96
 #, fuzzy, kde-format
 #| msgid "Wi-Fi is disabled"
 msgid "Wi-Fi QR Code"
 msgstr "Wi-Fi is söndürülüb"
 
-#: ui/ConnectionInfo.qml:114
+#: ui/ConnectionInfo.qml:115
 #, kde-format
 msgctxt "@title:group"
 msgid "Connection Details"
@@ -72,25 +72,25 @@ msgstr "Düzəliş etmək"
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
-#: ui/main.qml:98
+#: ui/main.qml:95
 #, fuzzy, kde-format
 #| msgctxt "@title:group"
 #| msgid "IP Settings"
 msgid "Settings"
 msgstr "İP ayarları"
 
-#: ui/main.qml:107
+#: ui/main.qml:104
 #, kde-format
 msgctxt "@title:group"
 msgid "Saved Networks"
 msgstr "Saxlanılmış şəbəkələr"
 
-#: ui/main.qml:144
+#: ui/main.qml:141
 #, kde-format
 msgid "Available Networks"
 msgstr "Əlçatan şəbəkələr"
 
-#: ui/main.qml:178
+#: ui/main.qml:175
 #, kde-format
 msgid "Add Custom Connection"
 msgstr "Xüsusi bağlantə əlavə edin"

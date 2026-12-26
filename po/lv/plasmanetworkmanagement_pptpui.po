@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 24.02.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grp_authenfication)
 #: pptpadvanced.ui:17
@@ -126,7 +126,7 @@ msgid ""
 "Allow MPPE to use stateful mode. Stateless mode is still attempted first."
 msgstr ""
 "Atļaut MPPE izmantot pilnstāvokļa režīmu. Vispirms tiek mēģināts izmantot "
-"tukšstāvokļa režīmu."
+"bezstāvokļa režīmu."
 
 #. i18n: ectx: property (text), widget (QCheckBox, cb_statefulEncryption)
 #: pptpadvanced.ui:153
@@ -192,8 +192,7 @@ msgstr "Atbalss"
 #, kde-format
 msgid "Send LCP echo-requests to find out whether peer is alive."
 msgstr ""
-"Nosūtīt LCP atbalss pieprasījumu, lai noskaidrotu, vai otra vienādranga puse "
-"ir aktīva."
+"Nosūtīt LCP atbalss pieprasījumu, lai noskaidrotu, vai otra puse ir aktīva."
 
 #. i18n: ectx: property (text), widget (QCheckBox, cb_sendEcho)
 #: pptpadvanced.ui:230
@@ -265,8 +264,7 @@ msgstr "Lietotājvārds:"
 msgid ""
 "Set the name used for authenticating the local system to the peer to <name>."
 msgstr ""
-"Iestatīt nosaukumu lokālās sistēmas autentifikācijai ar vienādrangu sistēmu "
-"uz <name>."
+"Iestatīt nosaukumu lokālās sistēmas autentifikācijai ar otru pusi uz <name>."
 
 #. i18n: ectx: property (text), widget (QLabel, lbl_ntdomain)
 #: pptpprop.ui:153

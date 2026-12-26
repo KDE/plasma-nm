@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-nm package.
 #
 # SPDX-FileCopyrightText: 2024, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 03:00+0000\n"
-"PO-Revision-Date: 2026-03-03 18:39+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.12.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #. i18n: ectx: property (text), widget (QLabel, labelGateway)
 #: l2tp.ui:19
@@ -69,7 +70,7 @@ msgid ""
 "to the peer to &lt;name&gt;.</p></body></html>"
 msgstr ""
 "<html><head/><body><p>Iestatīt nosaukumu lokālās sistēmas autentifikācijai "
-"ar vienādranga sistēmu uz &lt;name&gt;.</p></body></html>"
+"ar otru pusi uz &lt;name&gt;.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, Label_2)
 #: l2tp.ui:113
@@ -108,7 +109,7 @@ msgstr ""
 #: l2tp.ui:161 l2tpipsec.ui:205
 #, kde-format
 msgid "CA Certificate:"
-msgstr "CA sertifikāts"
+msgstr "CA sertifikāts:"
 
 #. i18n: ectx: property (toolTip), widget (KUrlRequester, machineCA)
 #. i18n: ectx: property (toolTip), widget (KUrlRequester, userCA)
@@ -192,7 +193,7 @@ msgstr ""
 #: l2tp.ui:270
 #, kde-format
 msgid "Use L2TP ephemeral source port"
-msgstr "Izmantot L2TP īstermiņa avota ports"
+msgstr "Izmantot L2TP īstermiņa avota portu"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnIPSecSettings)
 #: l2tp.ui:308
@@ -225,7 +226,7 @@ msgstr "Mašīnas sertifikāta parole:"
 #: l2tpauth.cpp:93 l2tpipsec.ui:91
 #, kde-format
 msgid "Pre-shared Key:"
-msgstr "Iepriekš kopīgota atslēga:"
+msgstr "Iepriekš koplietota atslēga:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, gbEnableTunnelToHost)
 #: l2tpipsec.ui:20
@@ -249,14 +250,14 @@ msgstr "Tips:"
 #: l2tpipsec.ui:72
 #, kde-format
 msgid "Pre-shared Key (PSK)"
-msgstr "Iepriekš kopīgota atslēga (PSK)"
+msgstr "Iepriekš koplietota atslēga (PSK)"
 
 #. i18n: ectx: property (toolTip), widget (PasswordField, presharedKey)
 #: l2tpipsec.ui:103
 #, kde-format
 msgid "<html><head/><body><p>Pre-shared key (PSK) secret.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Iepriekš kopīgotās atslēgas (PSK) noslēpums.</p></"
+"<html><head/><body><p>Iepriekš koplietotās atslēgas (PSK) noslēpums.</p></"
 "body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
@@ -310,8 +311,8 @@ msgid ""
 "<html><head/><body><p>How long the keying channel of a connection should "
 "last before being renegotiated.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Cik ilgi būs spēkā savienojuma atslēgu kanāls līdz "
-"ierīces to atkārtos.</p></body></html>"
+"<html><head/><body><p>Cik ilgi savienojuma atslēgu kanāls ir spēkā, līdz "
+"tiek veikta atkārtota vienošanās.</p></body></html>"
 
 #. i18n: ectx: property (displayFormat), widget (QTimeEdit, ikelifetime)
 #. i18n: ectx: property (displayFormat), widget (QTimeEdit, salifetime)
@@ -396,16 +397,13 @@ msgstr "Lietot „IKEv2“ atslēgu apmaiņu"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, cbPFS)
 #: l2tpipsec.ui:329
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>Disable perfect forward secrecy. Enable this option "
-#| "only if the server doesn’t support PFS.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>Disable perfect forward secrecy. Do this only if the "
 "server doesn’t support PFS.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Izslēgt perfekto turpmāko slepenību (PFS). Ieslēdziet "
-"šo opciju tikai tad, ja serveris to neatbalsta.</p></body></html>"
+"<html><head/><body><p>Izslēgt perfekto turpmāko slepenību (PFS). Dariet to "
+"tikai tad, ja serveris neatbalsta PFS.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbPFS)
 #: l2tpipsec.ui:332
@@ -421,7 +419,7 @@ msgid ""
 "encapsulation even if no NAT situation is detected might help in such cases."
 "</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Atsevišķi ugunsmūri bloķē ESP tīkla datus. Šādos "
+"<html><head/><body><p>Atsevišķi ugunsmūri bloķē ESP datplūsmu. Šādos "
 "gadījumos var palīdzēt UDP iekapsulēšanas piespiešana pat tad, ja NAT "
 "situācija nav konstatēta.</p></body></html>"
 
@@ -512,7 +510,7 @@ msgstr "Atļaut BSD saspiešanu"
 #: l2tpppp.ui:120
 #, kde-format
 msgid "Allow/disable Deflate compression."
-msgstr "Atļaut/slēgt „Deflate“ saspiešanu."
+msgstr "Atļaut/liegt „Deflate“ saspiešanu."
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbdeflate)
 #: l2tpppp.ui:123
@@ -564,7 +562,7 @@ msgstr ""
 #: l2tpppp.ui:167
 #, kde-format
 msgid "Use Address/Control compression"
-msgstr "Izmanto adreses/kontroles saspiešanu"
+msgstr "Izmantot adreses/kontroles saspiešanu"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grp_echo)
 #: l2tpppp.ui:180
@@ -577,8 +575,7 @@ msgstr "Atbalss"
 #, kde-format
 msgid "Send LCP echo-requests to find out whether peer is alive."
 msgstr ""
-"Nosūtīt LCP atbalss pieprasījumu, lai noskaidrotu, vai otra vienādranga puse "
-"ir aktīva."
+"Nosūtīt LCP atbalss pieprasījumu, lai noskaidrotu, vai otra puse ir aktīva."
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbsendEcho)
 #: l2tpppp.ui:192
@@ -597,7 +594,7 @@ msgstr "Citi iestatījumi"
 #: l2tpppp.ui:224 l2tpppp.ui:234
 #, kde-format
 msgid "Try to negotiate a PPP Multilink on a single connection."
-msgstr "Mēģināt vienoties par PPP „Multilink“ ar vienu savienojum."
+msgstr "Mēģināt vienoties par PPP „Multilink“ ar vienu savienojumu."
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbMRRU)
 #: l2tpppp.ui:227
@@ -674,8 +671,8 @@ msgstr "40 bitu"
 msgid ""
 "Allow MPPE to use stateful mode. Stateless mode is still attempted first."
 msgstr ""
-"Atļaut MPPE izmantot pilnstāvokļa režīmu. Vispirms tiek mēģināts izmantot "
-"tukšstāvokļa režīmu."
+"Atļaut MPPE izmantot pilnstāvokļa režīmu. Vispirms tik un tā tiek mēģināts "
+"bezstāvokļa režīms."
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbstatefulEncryption)
 #: l2tpppp.ui:348

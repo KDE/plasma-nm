@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-06 00:51+0000\n"
+"POT-Creation-Date: 2026-12-25 20:32+0000\n"
 "PO-Revision-Date: 2026-08-13 09:45+0200\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -50,12 +50,12 @@ msgstr "Споделяне"
 msgid "Share Wi-Fi via QR Code"
 msgstr "Споделяне на Wi-Fi с QR код"
 
-#: ui/ConnectionInfo.qml:94
+#: ui/ConnectionInfo.qml:96
 #, kde-format
 msgid "Wi-Fi QR Code"
 msgstr "QR Code на Wi-Fi"
 
-#: ui/ConnectionInfo.qml:114
+#: ui/ConnectionInfo.qml:115
 #, kde-format
 msgctxt "@title:group"
 msgid "Connection Details"
@@ -71,23 +71,23 @@ msgstr "Редактиране"
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
-#: ui/main.qml:98
+#: ui/main.qml:95
 #, kde-format
 msgid "Settings"
 msgstr "Настройки"
 
-#: ui/main.qml:107
+#: ui/main.qml:104
 #, kde-format
 msgctxt "@title:group"
 msgid "Saved Networks"
 msgstr "Запомнени мрежи"
 
-#: ui/main.qml:144
+#: ui/main.qml:141
 #, kde-format
 msgid "Available Networks"
 msgstr "Налични мрежи"
 
-#: ui/main.qml:178
+#: ui/main.qml:175
 #, kde-format
 msgid "Add Custom Connection"
 msgstr "Добавяне на потребителска връзка"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-06 00:51+0000\n"
+"POT-Creation-Date: 2026-12-25 20:32+0000\n"
 "PO-Revision-Date: 2024-11-16 12:56+0000\n"
 "Last-Translator: Steve Allewell <steve.allewell@gmail.com>\n"
 "Language-Team: British English\n"
@@ -50,13 +50,13 @@ msgstr ""
 msgid "Share Wi-Fi via QR Code"
 msgstr ""
 
-#: ui/ConnectionInfo.qml:94
+#: ui/ConnectionInfo.qml:96
 #, fuzzy, kde-format
 #| msgid "Wi-Fi is disabled"
 msgid "Wi-Fi QR Code"
 msgstr "Wi-Fi is disabled"
 
-#: ui/ConnectionInfo.qml:114
+#: ui/ConnectionInfo.qml:115
 #, fuzzy, kde-format
 #| msgid "Connection Name"
 msgctxt "@title:group"
@@ -73,25 +73,25 @@ msgstr "Edit"
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
-#: ui/main.qml:98
+#: ui/main.qml:95
 #, fuzzy, kde-format
 #| msgctxt "@title:group"
 #| msgid "IP Settings"
 msgid "Settings"
 msgstr "IP Settings"
 
-#: ui/main.qml:107
+#: ui/main.qml:104
 #, kde-format
 msgctxt "@title:group"
 msgid "Saved Networks"
 msgstr "Saved Networks"
 
-#: ui/main.qml:144
+#: ui/main.qml:141
 #, kde-format
 msgid "Available Networks"
 msgstr "Available Networks"
 
-#: ui/main.qml:178
+#: ui/main.qml:175
 #, kde-format
 msgid "Add Custom Connection"
 msgstr "Add Custom Connection"

@@ -5,21 +5,22 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Maris Nartiss <maris.kde@gmail.com>, 2020.
 # SPDX-FileCopyrightText: 2024, 2025, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_networkmanager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-15 10:12+0000\n"
-"PO-Revision-Date: 2026-03-03 18:34+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.12.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #: ConnectionItem.qml:64
 #, kde-format
@@ -35,7 +36,7 @@ msgstr "Atvienoties"
 #, kde-format
 msgctxt "Share Wi-Fi network's password or QR code"
 msgid "Share"
-msgstr "Dalīties"
+msgstr "Kopīgot"
 
 #: ConnectionItem.qml:98
 #, kde-format
@@ -46,7 +47,7 @@ msgstr "Konfigurēt…"
 #, kde-format
 msgctxt "@action:inmenu forget network connection"
 msgid "Forget…"
-msgstr ""
+msgstr "Aizmirst…"
 
 #: ConnectionItem.qml:144
 #, kde-format
@@ -56,7 +57,7 @@ msgstr "Ātrums"
 #: ConnectionItem.qml:149
 #, kde-format
 msgid "Details"
-msgstr "Informācija"
+msgstr "Sīkāka informācija"
 
 #: ConnectionItem.qml:196
 #, kde-format
@@ -77,13 +78,13 @@ msgstr "↓ %1/sek., ↑ %2/sek."
 #: ConnectionListPage.qml:33
 #, kde-format
 msgid "You need to log in to this network"
-msgstr "Jums jāierakstās šajā tīklā"
+msgstr "Jums jāpierakstās šajā tīklā"
 
 #: ConnectionListPage.qml:37
 #, kde-format
 msgctxt "@action:button"
 msgid "Log in"
-msgstr "Ierakstīties"
+msgstr "Pierakstīties"
 
 #: ConnectionListPage.qml:129
 #, kde-format
@@ -108,7 +109,7 @@ msgstr "Meklē „Wi-Fi“ tīklus"
 #: ConnectionListPage.qml:141
 #, kde-format
 msgid "Mobile data is deactivated"
-msgstr "Mobilais dati ir izslēgti"
+msgstr "Mobilie dati ir izslēgti"
 
 #: ConnectionListPage.qml:144
 #, kde-format
@@ -184,12 +185,12 @@ msgstr "Ieslēgt lidmašīnas režīmu"
 #: main.qml:113
 #, kde-format
 msgid "Open Network Login Page…"
-msgstr "Atvērt ierakstīšanās tīklā lapu..."
+msgstr "Atvērt tīkla pierakstīšanās lapu…"
 
 #: main.qml:123
 #, kde-format
 msgid "&Configure Network Connections…"
-msgstr "&Konfigurēt tīklu savienojumus..."
+msgstr "&Konfigurēt tīklu savienojumus…"
 
 #: PopupDialog.qml:58
 #, kde-format
@@ -285,7 +286,7 @@ msgstr ""
 #: Toolbar.qml:267
 #, kde-format
 msgid "Configure network connections…"
-msgstr "Konfigurēt tīkla savienojumus..."
+msgstr "Konfigurēt tīkla savienojumus…"
 
 #~ msgid "/s"
 #~ msgstr "/s"
@@ -303,7 +304,6 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ msgstr "Savienots"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgid "Password…"
 #~ msgstr "Rādīt paroli"
 
@@ -313,7 +313,6 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Disconnect"
 #~ msgctxt "@info:tooltip %1 is the name of a network connection"
 #~ msgid "Disconnect from %1"
 #~ msgstr "Atslēgties"
@@ -364,14 +363,11 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgctxt "@info:tooltip"
 #~ msgid "The connection type is Unknown"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgctxt "text field placeholder text"
-#~| msgid "Search..."
 #~ msgctxt "text field placeholder text"
 #~ msgid "Search…"
 #~ msgstr "Meklēt..."
@@ -385,7 +381,6 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Wireless"
 #~ msgid "Enable wireless"
 #~ msgstr "Bezvadu"
 
@@ -394,17 +389,14 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "General Settings"
 #~ msgid "General"
 #~ msgstr "Pamata iestatījumi"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "Show virtual connections"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgid "Show password"
 #~ msgstr "Rādīt paroli"
 
@@ -417,7 +409,6 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ msgstr "viesturs.zarins@mi.lu.lv"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgid "Show sections"
 #~ msgstr "Rādīt paroli"
 
@@ -438,18 +429,15 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Wireless Network Configuration"
 #~ msgid "Airplane mode disabled"
 #~ msgstr "Bezvadu tīkla konfigurācija"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgctxt "Disconnected"
 #~ msgid "There is no active network connection"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Type of Connection"
 #~ msgctxt "Disconnecting"
 #~ msgid "Network connections are being cleaned up"
 #~ msgstr "Pieslēguma tips"
@@ -471,7 +459,6 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ msgstr "Bezvadu tīkla konfigurācija"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "Connection name"
 #~ msgstr "Pieslēguma veids"
 
@@ -569,7 +556,6 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ msgstr "Pieslēguma tips"
 
 #, fuzzy
-#~| msgid "Access Point Authentication"
 #~ msgctxt "The VPN connection needs authorization credentials"
 #~ msgid "Needs authorization"
 #~ msgstr "Piekļuves punkta autentificēšana"
@@ -585,7 +571,6 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ msgstr "Konfigurēt ierīci"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgctxt "The VPN connection is active"
 #~ msgid "Activated"
 #~ msgstr "Pieslēguma veids"
@@ -731,7 +716,6 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ msgstr "Bezvadu tīkla konfigurācija"
 
 #, fuzzy
-#~| msgid "Wireless Network Configuration"
 #~ msgid "Network ID:"
 #~ msgstr "Bezvadu tīkla konfigurācija"
 
@@ -879,7 +863,6 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "Activating"
 #~ msgstr "Pieslēguma veids"
 
@@ -962,7 +945,6 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ msgstr "Pārvaldīt profilus..."
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgid "Automatically connect"
 #~ msgstr "Automātisks"
 
@@ -971,27 +953,22 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ msgstr "Bezvadu iestatījumi"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "Connections"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "Security type"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Wireless Network Configuration"
 #~ msgid "Key management"
 #~ msgstr "Bezvadu tīkla konfigurācija"
 
 #, fuzzy
-#~| msgid "Access Point Authentication"
 #~ msgid "Authentication algorithm"
 #~ msgstr "Piekļuves punkta autentificēšana"
 
 #, fuzzy
-#~| msgid "Profile Name"
 #~ msgctxt ""
 #~ "encryption capabilities group (one of 'wep40', 'wep104', 'tkip', or "
 #~ "'ccmp')"
@@ -999,338 +976,275 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ msgstr "Profila nosaukums"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "LEAP Username"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Key 1"
 #~ msgid "PSK"
 #~ msgstr "Atslēga 1"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgid "LEAP Password"
 #~ msgstr "Rādīt paroli"
 
 #, fuzzy
-#~| msgid "Passphrase"
 #~ msgid "WEP Passphrase"
 #~ msgstr "Parole"
 
 #, fuzzy
-#~| msgid "ESSID"
 #~ msgid "SSID"
 #~ msgstr "ESSID"
 
 #, fuzzy
-#~| msgid "Connect to wireless networks..."
 #~ msgid "Service Set IDentifier (network name) "
 #~ msgstr "Pieslēgties bezvadu tīkliem..."
 
 #, fuzzy
-#~| msgid "Scan"
 #~ msgid "Band"
 #~ msgstr "Skenēt"
 
 #, fuzzy
-#~| msgid "ESSID:"
 #~ msgid "BSSID"
 #~ msgstr "ESSID:"
 
 #, fuzzy
-#~| msgid "Connect to wireless networks..."
 #~ msgid "Hardware address to set on the wireless network interface"
 #~ msgstr "Pieslēgties bezvadu tīkliem..."
 
 #, fuzzy
-#~| msgid "ESSID:"
 #~ msgid "Seen BSSIDs"
 #~ msgstr "ESSID:"
 
 #, fuzzy
-#~| msgid "WEP"
 #~ msgid "EAP"
 #~ msgstr "WEP"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "Identity"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "CA Cert"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Phase 2 auth"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Phase 2 auth eap"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Phase 2 CA Path"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Phase 2 client cert"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Phase 2 client cert path"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Private key"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Private key Path"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Private key password"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Phase 2 private key"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Phase 2 Private key Path"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Phase 2 private key password"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "WPA"
 #~ msgid "PIN"
 #~ msgstr "WPA"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "Connection uses 802.1x"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Scan"
 #~ msgid "Bdaddr"
 #~ msgstr "Skenēt"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgctxt "like in Username for authenticaton"
 #~ msgid "Username"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "Identifier"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgctxt "like in Username for authentication"
 #~ msgid "Username"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "WPA"
 #~ msgid "APN"
 #~ msgstr "WPA"
 
 #, fuzzy
-#~| msgid "Key 1"
 #~ msgid "PUK"
 #~ msgstr "Atslēga 1"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "DNS Servers"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Wireless Network Configuration"
 #~ msgid "Search Domains"
 #~ msgstr "Bezvadu tīkla konfigurācija"
 
 #, fuzzy
-#~| msgid "Default"
 #~ msgid "Never Default Route"
 #~ msgstr "Noklusētais"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "Required for this connection"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Scan"
 #~ msgid "Baud"
 #~ msgstr "Skenēt"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "LCP echo Failure"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "LCP echo interval"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "Service"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Send delay"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "Service Type"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "Vpnsecrets"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Interface Priority"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Interface type"
 #~ msgstr "Ierīces prioritāte"
 
 #, fuzzy
-#~| msgid "Configure Interface"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Network interface status"
 #~ msgstr "Konfigurēt ierīci"
 
 #, fuzzy
-#~| msgid "Connect to wireless networks..."
 #~ msgctxt "@info:tooltip"
 #~ msgid "Hardware address of a network interface"
 #~ msgstr "Pieslēgties bezvadu tīkliem..."
 
 #, fuzzy
-#~| msgid "Configure Interface"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Network interface current bit rate"
 #~ msgstr "Konfigurēt ierīci"
 
 #, fuzzy
-#~| msgid "Configure Interface"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Maximum speed of the network interface"
 #~ msgstr "Konfigurēt ierīci"
 
 #, fuzzy
-#~| msgid "Configure Interface"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Network name servers"
 #~ msgstr "Konfigurēt ierīci"
 
 #, fuzzy
-#~| msgid "Wireless Network Configuration"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Network domains"
 #~ msgstr "Bezvadu tīkla konfigurācija"
 
 #, fuzzy
-#~| msgid "Wireless Network Configuration"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Network routes"
 #~ msgstr "Bezvadu tīkla konfigurācija"
 
 #, fuzzy
-#~| msgid "Connect to wireless networks..."
 #~ msgctxt "@info:tooltip"
 #~ msgid "Signal strength of the wifi network"
 #~ msgstr "Pieslēgties bezvadu tīkliem..."
 
 #, fuzzy
-#~| msgid "Connect to wireless networks..."
 #~ msgctxt "@info:tooltip"
 #~ msgid "Name of the wireless network in use"
 #~ msgstr "Pieslēgties bezvadu tīkliem..."
 
 #, fuzzy
-#~| msgid "Connect to wireless networks..."
 #~ msgctxt "@info:tooltip"
 #~ msgid "Operation mode of wireless network"
 #~ msgstr "Pieslēgties bezvadu tīkliem..."
 
 #, fuzzy
-#~| msgid "Connect to wireless networks..."
 #~ msgctxt "@info:tooltip"
 #~ msgid "Hardware address of the active access point"
 #~ msgstr "Pieslēgties bezvadu tīkliem..."
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgctxt "@label interface type"
 #~ msgid "Type"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Interface Priority"
 #~ msgctxt "@label network device name eg eth0"
 #~ msgid "Interface"
 #~ msgstr "Ierīces prioritāte"
 
 #, fuzzy
-#~| msgid "Connect to wireless networks..."
 #~ msgctxt "@label this is the hardware address of a network interface"
 #~ msgid "Hardware address (Wired)"
 #~ msgstr "Pieslēgties bezvadu tīkliem..."
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgctxt "@label network name servers"
 #~ msgid "Name servers"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "ESSID"
 #~ msgctxt "@label SSID is a friendly name that identifies a 802.11 WLAN."
 #~ msgid "SSID"
 #~ msgstr "ESSID"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgctxt "@label network security level, e.g. high, low"
 #~ msgid "Security"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgctxt "@info:status Notification text when connection has failed"
 #~ msgid "Connection %1 failed"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Configure Interface"
 #~ msgctxt ""
 #~ "@info:status Notification for hardware removed used if we don't have its "
 #~ "user-visible name"
@@ -1338,14 +1252,12 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ msgstr "Konfigurēt ierīci"
 
 #, fuzzy
-#~| msgid "Wireless Network Configuration"
 #~ msgctxt ""
 #~ "@info:status Notification text when a single wireless network was found"
 #~ msgid "Wireless network %1 found"
 #~ msgstr "Bezvadu tīkla konfigurācija"
 
 #, fuzzy
-#~| msgid "Connect to wireless networks..."
 #~ msgctxt ""
 #~ "@info:status Notification text when multiple wireless networks are found. "
 #~ "%2 is a list of networks, and the %1 value (not printed) is just used to "
@@ -1357,7 +1269,6 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ msgstr[2] "Pieslēgties bezvadu tīkliem..."
 
 #, fuzzy
-#~| msgid "Connect to wireless networks..."
 #~ msgctxt ""
 #~ "@info:status Notification text when multiple wireless networks have "
 #~ "disappeared.  %2 is a list of networks, and the %1 value (not printed) is "
@@ -1369,505 +1280,411 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ msgstr[2] "Pieslēgties bezvadu tīkliem..."
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "SIM PIN Unlock Required"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "Show PIN code"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "ESSID:"
 #~ msgid "&SSID:"
 #~ msgstr "ESSID:"
 
 #, fuzzy
-#~| msgid "Connect to wireless networks..."
 #~ msgid "The Service Set IDentifier is the name of a wireless network."
 #~ msgstr "Pieslēgties bezvadu tīkliem..."
 
 #, fuzzy
-#~| msgid "Scan"
 #~ msgid "S&can"
 #~ msgstr "Skenēt"
 
 #, fuzzy
-#~| msgid "Adhoc"
 #~ msgid "Ad-hoc"
 #~ msgstr "Pagaidu"
 
 #, fuzzy
-#~| msgid "Scan"
 #~ msgid "B&and:"
 #~ msgstr "Skenēt"
 
 #, fuzzy
-#~| msgid "Connect to wireless networks..."
 #~ msgid "Frequency band of the wireless network."
 #~ msgstr "Pieslēgties bezvadu tīkliem..."
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgctxt "like in use Automatic configuration"
 #~ msgid "Automatic"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Connect to wireless networks..."
 #~ msgid "Sets the channel of the network."
 #~ msgstr "Pieslēgties bezvadu tīkliem..."
 
 #, fuzzy
-#~| msgid "ESSID:"
 #~ msgid "&BSSID:"
 #~ msgstr "ESSID:"
 
 #, fuzzy
-#~| msgid "Interface Priority"
 #~ msgid "&Restrict To Interface:"
 #~ msgstr "Ierīces prioritāte"
 
 #, fuzzy
-#~| msgid "Wireless Network Configuration"
 #~ msgctxt "@title:window wireless network scan dialog"
 #~ msgid "Available Networks"
 #~ msgstr "Bezvadu tīkla konfigurācija"
 
 #, fuzzy
-#~| msgid "Best Available"
 #~ msgctxt "@info:tooltip real user name is not available"
 #~ msgid "Not Available"
 #~ msgstr "Labākais pieejamais"
 
 #, fuzzy
-#~| msgid "Wireless Network Configuration"
 #~ msgid "Available Users"
 #~ msgstr "Bezvadu tīkla konfigurācija"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "Real Name"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgctxt "like in Username for athentication"
 #~ msgid "Username"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "None"
 #~ msgid "No"
 #~ msgstr "Nav"
 
 #, fuzzy
-#~| msgid "Encryption"
 #~ msgid "Encrypted"
 #~ msgstr "Šifrēšana"
 
 #, fuzzy
-#~| msgid "Connect to wireless networks..."
 #~ msgid "Hardware Address"
 #~ msgstr "Pieslēgties bezvadu tīkliem..."
 
 #, fuzzy
-#~| msgid "Wireless Network Configuration"
 #~ msgid "Dialup Network (DUN)"
 #~ msgstr "Bezvadu tīkla konfigurācija"
 
 #, fuzzy
-#~| msgid "Wireless Network Configuration"
 #~ msgid "%1 Network"
 #~ msgstr "Bezvadu tīkla konfigurācija"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "New Bluetooth Connection"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "&Username:"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgid "&Password:"
 #~ msgstr "Rādīt paroli"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgid "&Show password"
 #~ msgstr "Rādīt paroli"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "New Cellular Connection"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Type of Connection"
 #~ msgid "&System connection"
 #~ msgstr "Pieslēguma tips"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "Edit advanced permissions for this connection"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "IP Settings"
 #~ msgid "Advanced Permissions"
 #~ msgstr "IP iestatījumi"
 
 #, fuzzy
-#~| msgid "Type of Connection"
 #~ msgctxt "Add connection dialog caption"
 #~ msgid "Add Network Connection"
 #~ msgstr "Pieslēguma tips"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgctxt "@item:intext default connection name"
 #~ msgid "New Wireless Connection"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Default"
 #~ msgctxt "@item::inlist default firewall zone item"
 #~ msgid "Default"
 #~ msgstr "Noklusētais"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "Not Required"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Interface Priority"
 #~ msgctxt "like in Advanced settings"
 #~ msgid "Advanced"
 #~ msgstr "Ierīces prioritāte"
 
 #, fuzzy
-#~| msgid "Scan"
 #~ msgid "&Band:"
 #~ msgstr "Skenēt"
 
 #, fuzzy
-#~| msgid "Wifi Settings"
 #~ msgid "Basic settings"
 #~ msgstr "Bezvadu iestatījumi"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "Additional addresses"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Managed"
 #~ msgctxt "like in use Manual configuration"
 #~ msgid "Manual"
 #~ msgstr "Pārvaldīts"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "&Gateway:"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgctxt "@info"
 #~ msgid "&DNS Servers:"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Wireless Network Configuration"
 #~ msgctxt "@info"
 #~ msgid "&Search Domains:"
 #~ msgstr "Bezvadu tīkla konfigurācija"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "IPv4 is required for this connection"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "IP Settings"
 #~ msgid "Advanced IP Settings"
 #~ msgstr "IP iestatījumi"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "&Additional IP Addresses:"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Netmask:"
 #~ msgctxt "Header text for IPv4 netmask"
 #~ msgid "Netmask"
 #~ msgstr "Tīkla maska:"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "Use &only for resources on this connection"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgctxt "Header text for IPv4 route metric"
 #~ msgid "Metric"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgctxt "@item:inlistbox IPv4 settings configuration method"
 #~ msgid "Automatic (VPN)"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgctxt "@item:inlistbox IPv4 settings configuration method"
 #~ msgid "Automatic (PPP)"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgctxt "@item:inlistbox IPv4 settings configuration method"
 #~ msgid "Automatic (DSL)"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgctxt "@item:inlistbox IPv4 settings configuration method"
 #~ msgid "Automatic (DSL) addresses only"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgctxt "@item:inlistbox IPv4 settings configuration method"
 #~ msgid "Automatic (DHCP)"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgctxt "@info"
 #~ msgid "Additional &DNS Servers:"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Wireless Network Configuration"
 #~ msgctxt "@info"
 #~ msgid "Additional &Search Domains:"
 #~ msgstr "Bezvadu tīkla konfigurācija"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgctxt "@title:window"
 #~ msgid "DNS Servers"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Wireless Network Configuration"
 #~ msgctxt "@title:window"
 #~ msgid "Search domains"
 #~ msgstr "Bezvadu tīkla konfigurācija"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgid "Automatic (addresses only)"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgid "Automatic (DHCP only)"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "IPv6 is required for this connection"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Netmask:"
 #~ msgctxt "Header text for IPv6 netmask"
 #~ msgid "Netmask"
 #~ msgstr "Tīkla maska:"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgctxt "Header text for IPv6 gateway"
 #~ msgid "Gateway"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgctxt "Header text for IPv6 route metric"
 #~ msgid "Metric"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Encryption"
 #~ msgctxt "@item:intable wireless encryption type"
 #~ msgid "Encryption"
 #~ msgstr "Šifrēšana"
 
 #, fuzzy
-#~| msgid "Scan"
 #~ msgctxt "@item:intable wireless band"
 #~ msgid "Band"
 #~ msgstr "Skenēt"
 
 #, fuzzy
-#~| msgid "WPA"
 #~ msgid "PPP"
 #~ msgstr "WPA"
 
 #, fuzzy
-#~| msgid "Access Point Authentication"
 #~ msgid "Authentication"
 #~ msgstr "Piekļuves punkta autentificēšana"
 
 #, fuzzy
-#~| msgid "WPA"
 #~ msgid "PAP"
 #~ msgstr "WPA"
 
 #, fuzzy
-#~| msgid "Type of Connection"
 #~ msgid "Compression"
 #~ msgstr "Pieslēguma tips"
 
 #, fuzzy
-#~| msgid "Type of Connection"
 #~ msgid "Allow BSD compression"
 #~ msgstr "Pieslēguma tips"
 
 #, fuzzy
-#~| msgid "Type of Connection"
 #~ msgid "Allow Deflate compression"
 #~ msgstr "Pieslēguma tips"
 
 #, fuzzy
-#~| msgid "Type of Connection"
 #~ msgid "Use TCP header compression"
 #~ msgstr "Pieslēguma tips"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "&Service:"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "New DSL Connection"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Interface Priority"
 #~ msgid "Interface:"
 #~ msgstr "Ierīces prioritāte"
 
 #, fuzzy
-#~| msgid "Access Point Authentication"
 #~ msgctxt "Label for inner auth combobox"
 #~ msgid "&Inner Authentication:"
 #~ msgstr "Piekļuves punkta autentificēšana"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "&Anonymous Identity:"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "CA Certi&ficate:"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Interface Priority"
 #~ msgid "Version 0"
 #~ msgstr "Ierīces prioritāte"
 
 #, fuzzy
-#~| msgid "Interface Priority"
 #~ msgid "Version 1"
 #~ msgstr "Ierīces prioritāte"
 
 #, fuzzy
-#~| msgid "Access Point Authentication"
 #~ msgid "&Authentication:"
 #~ msgstr "Piekļuves punkta autentificēšana"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "&Identity:"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "&User Certificate:"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Private &Key:"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Private Key Pass&word:"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Private Key Password:"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Phase 2 Private Key Password:"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgctxt "show passwords button"
 #~ msgid "&Show Passwords"
 #~ msgstr "Rādīt paroli"
 
 #, fuzzy
-#~| msgid "WEP"
 #~ msgctxt "LEAP auth type"
 #~ msgid "LEAP"
 #~ msgstr "WEP"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgctxt "@title:tab wired 802.1x security"
 #~ msgid "802.1x Security"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Access Point Authentication"
 #~ msgctxt "@option:check enables/disables 802.1x auth on wired ethernet"
 #~ msgid "Use &802.1x authentication"
 #~ msgstr "Piekļuves punkta autentificēšana"
 
 #, fuzzy
-#~| msgid "WPA"
 #~ msgctxt "PAP inner auth method"
 #~ msgid "PAP"
 #~ msgstr "WPA"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "Key type:"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Default"
 #~ msgctxt ""
 #~ "Default WEP key index to use. WEP supports four keys, the key with index "
 #~ "number one is the default"
@@ -1875,82 +1692,67 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ msgstr "Noklusētais"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Shared Key"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Key 1"
 #~ msgid "&Key:"
 #~ msgstr "Atslēga 1"
 
 #, fuzzy
-#~| msgid "Passphrase:"
 #~ msgid "Passphrase:"
 #~ msgstr "Parole:"
 
 #, fuzzy
-#~| msgid "Key 1"
 #~ msgid "Key:"
 #~ msgstr "Atslēga 1"
 
 #, fuzzy
-#~| msgid "Passphrase:"
 #~ msgid "&Passphrase:"
 #~ msgstr "Parole:"
 
 #, fuzzy
-#~| msgid "Access Point Authentication"
 #~ msgctxt "@title:window"
 #~ msgid "The network %1 requires authentication"
 #~ msgstr "Piekļuves punkta autentificēšana"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgctxt "@action:button"
 #~ msgid "&Show password"
 #~ msgstr "Rādīt paroli"
 
 #, fuzzy
-#~| msgid "None"
 #~ msgctxt "Label for no wireless security"
 #~ msgid "None"
 #~ msgstr "Nav"
 
 #, fuzzy
-#~| msgid "WEP"
 #~ msgctxt "Label for LEAP wireless security"
 #~ msgid "LEAP"
 #~ msgstr "WEP"
 
 #, fuzzy
-#~| msgid "WEP"
 #~ msgctxt "Label for WEP wireless security"
 #~ msgid "WEP"
 #~ msgstr "WEP"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "New VPN Connection"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "Shared Wired Connection"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "New Wired Connection"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "ESSID:"
 #~ msgid "&ESSID:"
 #~ msgstr "ESSID:"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgctxt ""
 #~ "ssid of the wifi connection. Use ASCII letters and underscore *only* (no "
 #~ "spaces!). Leave it unstranslated if your language does not support ASCII "
@@ -1959,770 +1761,621 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "Shared Wireless Connection"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "New Wireless Connection"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Airport"
 #~ msgid "Import"
 #~ msgstr "Lidosta"
 
 #, fuzzy
-#~| msgid "Airport"
 #~ msgid "Export"
 #~ msgstr "Lidosta"
 
 #, fuzzy
-#~| msgid "Manage profiles..."
 #~ msgid "Manage Connections"
 #~ msgstr "Pārvaldīt profilus..."
 
 #, fuzzy
-#~| msgid "Manage profiles..."
 #~ msgid "Manage Connections Control Panel Module"
 #~ msgstr "Pārvaldīt profilus..."
 
 #, fuzzy
-#~| msgid "Wired"
 #~ msgctxt "Like in 'add wired connection'"
 #~ msgid "Wired"
 #~ msgstr "Vadu"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgctxt "@info:whatsthis"
 #~ msgid "Create regular wired connection"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Shared"
 #~ msgctxt "Like in 'add shared connection'"
 #~ msgid "Shared"
 #~ msgstr "Koplietots"
 
 #, fuzzy
-#~| msgid "Wireless"
 #~ msgctxt "Like in 'add wireless connection'"
 #~ msgid "Wireless"
 #~ msgstr "Bezvadu"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgctxt "@info:whatsthis"
 #~ msgid "Create regular wireless connection"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Type of Connection"
 #~ msgctxt "File chooser dialog title for importing VPN"
 #~ msgid "Import VPN connection settings"
 #~ msgstr "Pieslēguma tips"
 
 #, fuzzy
-#~| msgid "Type of Connection"
 #~ msgid "Error importing VPN connection settings"
 #~ msgstr "Pieslēguma tips"
 
 #, fuzzy
-#~| msgid "Type of Connection"
 #~ msgid "Error exporting VPN connection settings"
 #~ msgstr "Pieslēguma tips"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "Connection create operation failed."
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Default"
 #~ msgid "Confirm Delete"
 #~ msgstr "Noklusētais"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgctxt "this connection is connected/activated"
 #~ msgid "Connected"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "<b>Connection Secrets</b>"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Type of Connection"
 #~ msgid "&Store connection secrets: "
 #~ msgstr "Pieslēguma tips"
 
 #, fuzzy
-#~| msgid "Interface Priority"
 #~ msgid "<b>Display</b>"
 #~ msgstr "Ierīces prioritāte"
 
 #, fuzzy
-#~| msgid "Configure Interface"
 #~ msgid "Show network interfaces using:"
 #~ msgstr "Konfigurēt ierīci"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "Type Name"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Wireless Network Configuration"
 #~ msgid "Vendor's Name"
 #~ msgstr "Bezvadu tīkla konfigurācija"
 
 #, fuzzy
-#~| msgid "Interface Priority"
 #~ msgctxt "like in show Advanced settings"
 #~ msgid "Advanced"
 #~ msgstr "Ierīces prioritāte"
 
 #, fuzzy
-#~| msgid "Access Point Authentication"
 #~ msgid "Configure Details to Show..."
 #~ msgstr "Piekļuves punkta autentificēšana"
 
 #, fuzzy
-#~| msgid "Interface Priority"
 #~ msgid "<b>Events</b>"
 #~ msgstr "Ierīces prioritāte"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "When Activating Connection"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "Connection ID to edit"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Connect to wireless networks..."
 #~ msgid "Connect to a hidden wireless network"
 #~ msgstr "Pieslēgties bezvadu tīkliem..."
 
 #, fuzzy
-#~| msgid "Type of Connection"
 #~ msgid "Error adding connection: %1"
 #~ msgstr "Pieslēguma tips"
 
 #, fuzzy
-#~| msgid "Profile Name"
 #~ msgid "&DH Group"
 #~ msgstr "Profila nosaukums"
 
 #, fuzzy
-#~| msgid "Profile Name"
 #~ msgid "&PFS Group"
 #~ msgstr "Profila nosaukums"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "Gate&way Type:"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Hotel"
 #~ msgid "Nortel"
 #~ msgstr "Viesnīca"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "Standard Gateway"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgctxt "NAME OF TRANSLATORS"
-#~| msgid "Your names"
 #~ msgid "&Group Name:"
 #~ msgstr "Viesturs Zariņš"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgid "U&ser Password:"
 #~ msgstr "Rādīt paroli"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgid "G&roup Password:"
 #~ msgstr "Rādīt paroli"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Certificate &file:"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Certificate &password:"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgid "&Show Passwords"
 #~ msgstr "Rādīt paroli"
 
 #, fuzzy
-#~| msgid "Interface Priority"
 #~ msgid "Ad&vanced..."
 #~ msgstr "Ierīces prioritāte"
 
 #, fuzzy
-#~| msgid "Access Point Authentication"
 #~ msgid "OpenConnect VPN Authentication"
 #~ msgstr "Piekļuves punkta autentificēšana"
 
 #, fuzzy
-#~| msgid "Encryption Settings"
 #~ msgid "OpenConnect Settings"
 #~ msgstr "Šifrēšanas iestatījumi"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "&CA Certificate:"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "&Proxy:"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Access Point Authentication"
 #~ msgid "Certificate Authentication"
 #~ msgstr "Piekļuves punkta autentificēšana"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgid "Key Password:"
 #~ msgstr "Rādīt paroli"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgid "Proxy Password:"
 #~ msgstr "Rādīt paroli"
 
 #, fuzzy
-#~| msgid "Access Point Authentication"
 #~ msgid "OpenVPNAuthentication"
 #~ msgstr "Piekļuves punkta autentificēšana"
 
 #, fuzzy
-#~| msgid "Open"
 #~ msgid "OpenVPN"
 #~ msgstr "Atvērts"
 
 #, fuzzy
-#~| msgid "Wireless Settings"
 #~ msgid "Required Settings"
 #~ msgstr "Bezvadu iestatījumi"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "Connection &type:"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "X.509 Certificates"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Pre-shared Key"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgid "X.509 With Password"
 #~ msgstr "Rādīt paroli"
 
 #, fuzzy
-#~| msgid "Add Profile"
 #~ msgid "C&A file:"
 #~ msgstr "Pievienot profilu"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "&Certificate:"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "Key Direction"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "None"
 #~ msgctxt "like in None setting selected"
 #~ msgid "None"
 #~ msgstr "Nav"
 
 #, fuzzy
-#~| msgid "Add Profile"
 #~ msgid "CA File:"
 #~ msgstr "Pievienot profilu"
 
 #, fuzzy
-#~| msgid "Add Profile"
 #~ msgid "CA file"
 #~ msgstr "Pievienot profilu"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Certificate"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Key 1"
 #~ msgid "Key"
 #~ msgstr "Atslēga 1"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgid "Key password"
 #~ msgstr "Rādīt paroli"
 
 #, fuzzy
-#~| msgid "Encryption Settings"
 #~ msgid "Optional Settings"
 #~ msgstr "Šifrēšanas iestatījumi"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "Gateway &Port:"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Type of Connection"
 #~ msgid "Use LZO compression"
 #~ msgstr "Pieslēguma tips"
 
 #, fuzzy
-#~| msgid "Type of Connection"
 #~ msgid "Use TCP connection"
 #~ msgstr "Pieslēguma tips"
 
 #, fuzzy
-#~| msgid "Configure Interface"
 #~ msgid "Use TAP device"
 #~ msgstr "Konfigurēt ierīci"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "Optional &Security"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Access Point Authentication"
 #~ msgid "&HMAC Authentication:"
 #~ msgstr "Piekļuves punkta autentificēšana"
 
 #, fuzzy
-#~| msgid "Default"
 #~ msgctxt "like in use Default configuration"
 #~ msgid "Default"
 #~ msgstr "Noklusētais"
 
 #, fuzzy
-#~| msgid "Encryption Settings"
 #~ msgid "Optional TLS Settings"
 #~ msgstr "Šifrēšanas iestatījumi"
 
 #, fuzzy
-#~| msgid "Access Point Authentication"
 #~ msgid "Use additional TLS authentication"
 #~ msgstr "Piekļuves punkta autentificēšana"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "Key Direction:"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Default"
 #~ msgid "Server (0)"
 #~ msgstr "Noklusētais"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "Proxy Type:"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgctxt "NAME OF TRANSLATORS"
-#~| msgid "Your names"
 #~ msgid "Proxy Username:"
 #~ msgstr "Viesturs Zariņš"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgid "Show Password"
 #~ msgstr "Rādīt paroli"
 
 #, fuzzy
-#~| msgid "Default"
 #~ msgctxt "@item::inlist Default openvpn cipher item"
 #~ msgid "Default"
 #~ msgstr "Noklusētais"
 
 #, fuzzy
-#~| msgid "Access Point Authentication"
 #~ msgid "Allow following &authentication methods:"
 #~ msgstr "Piekļuves punkta autentificēšana"
 
 #, fuzzy
-#~| msgid "Encryption"
 #~ msgid "Use Microsoft Point-to-Point Encryption"
 #~ msgstr "Šifrēšana"
 
 #, fuzzy
-#~| msgid "Encryption"
 #~ msgid "Use &MPPE Encryption"
 #~ msgstr "Šifrēšana"
 
 #, fuzzy
-#~| msgid "Data Encryption"
 #~ msgid "Use &stateful encryption"
 #~ msgstr "Datu šifrēšana"
 
 #, fuzzy
-#~| msgid "Type of Connection"
 #~ msgid "Allow &BSD compression"
 #~ msgstr "Pieslēguma tips"
 
 #, fuzzy
-#~| msgid "Type of Connection"
 #~ msgid "Allow &Deflate compression"
 #~ msgstr "Pieslēguma tips"
 
 #, fuzzy
-#~| msgid "Type of Connection"
 #~ msgid "Allow &TCP header compression"
 #~ msgstr "Pieslēguma tips"
 
 #, fuzzy
-#~| msgid "Access Point Authentication"
 #~ msgid "PPTPAuthentication"
 #~ msgstr "Piekļuves punkta autentificēšana"
 
 #, fuzzy
-#~| msgid "Settings"
 #~ msgid "PPTP Settings"
 #~ msgstr "Iestatījumi"
 
 #, fuzzy
-#~| msgid "Wireless Network Configuration"
 #~ msgid "&NT Domain:"
 #~ msgstr "Bezvadu tīkla konfigurācija"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgctxt "@label:textbox password label for private key password"
 #~ msgid "Private Key Password:"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgctxt "@label:textbox password label for EAP password"
 #~ msgid "Password:"
 #~ msgstr "Rādīt paroli"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgid "&Show passwords"
 #~ msgstr "Rādīt paroli"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "Gateway"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "Gateway:"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Certificate:"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Certificate/private key"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Certificate/ssh-agent"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Private key:"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgid "User &Password"
 #~ msgstr "Rādīt paroli"
 
 #, fuzzy
-#~| msgid "Configure Interface"
 #~ msgid "Request an inner IP address"
 #~ msgstr "Konfigurēt ierīci"
 
 #, fuzzy
-#~| msgid "Type of Connection"
 #~ msgid "Use IP compression"
 #~ msgstr "Pieslēguma tips"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "Not supported"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Access Point Authentication"
 #~ msgid "VPNCAuthentication"
 #~ msgstr "Piekļuves punkta autentificēšana"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgid "User &Password:"
 #~ msgstr "Rādīt paroli"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgid "&Group Password:"
 #~ msgstr "Rādīt paroli"
 
 #, fuzzy
-#~| msgctxt "NAME OF TRANSLATORS"
-#~| msgid "Your names"
 #~ msgid "Group name:"
 #~ msgstr "Viesturs Zariņš"
 
 #, fuzzy
-#~| msgid "Access Point Authentication"
 #~ msgid "Use hybrid authentication"
 #~ msgstr "Piekļuves punkta autentificēšana"
 
 #, fuzzy
-#~| msgid "Wireless Network Configuration"
 #~ msgid "&Domain:"
 #~ msgstr "Bezvadu tīkla konfigurācija"
 
 #, fuzzy
-#~| msgid "Encryption"
 #~ msgid "&Encryption Method:"
 #~ msgstr "Šifrēšana"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgctxt "like in Secure encryption method"
 #~ msgid "Secure"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "None"
 #~ msgctxt "like in None encryption method"
 #~ msgid "None"
 #~ msgstr "Nav"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgid "&NAT Traversal:"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "Best Available"
 #~ msgid "NAT-T (if available)"
 #~ msgstr "Labākais pieejamais"
 
 #, fuzzy
-#~| msgid "Profile Name"
 #~ msgid "&IKE DH Group"
 #~ msgstr "Profila nosaukums"
 
 #, fuzzy
-#~| msgid "Profile Name"
 #~ msgid "DH Group 1"
 #~ msgstr "Profila nosaukums"
 
 #, fuzzy
-#~| msgid "Profile Name"
 #~ msgid "DH Group 2 (default)"
 #~ msgstr "Profila nosaukums"
 
 #, fuzzy
-#~| msgid "Profile Name"
 #~ msgid "DH Group 5"
 #~ msgstr "Profila nosaukums"
 
 #, fuzzy
-#~| msgid "Default"
 #~ msgid "Server (default)"
 #~ msgstr "Noklusētais"
 
 #, fuzzy
-#~| msgid "Profile Name"
 #~ msgid "DH Group 2"
 #~ msgstr "Profila nosaukums"
 
 #, fuzzy
-#~| msgid "Default"
 #~ msgid "Cisco (default)"
 #~ msgstr "Noklusētais"
 
 #, fuzzy
-#~| msgid "Managed"
 #~ msgctxt "wireless network operation mode"
 #~ msgid "Managed"
 #~ msgstr "Pārvaldīts"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgctxt "@item:inlistbox IPv6 settings configuration method"
 #~ msgid "Automatic (VPN)"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgctxt "@item:inlistbox IPv6 settings configuration method"
 #~ msgid "Automatic (VPN) addresses only"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgctxt "@item:inlistbox IPv6 settings configuration method"
 #~ msgid "Automatic (PPP)"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgctxt "@item:inlistbox IPv6 settings configuration method"
 #~ msgid "Automatic (PPP) addresses only"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgctxt "@item:inlistbox IPv6 settings configuration method"
 #~ msgid "Automatic (DSL)"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgctxt "@item:inlistbox IPv6 settings configuration method"
 #~ msgid "Automatic (DSL) addresses only"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgctxt "@item:inlistbox IPv6 settings configuration method"
 #~ msgid "Automatic (DHCP)"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgctxt "@item:inlistbox IPv6 settings configuration method"
 #~ msgid "Automatic (DHCP) addresses only"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Add Profile"
 #~ msgid "CA file:"
 #~ msgstr "Pievienot profilu"
 
 #, fuzzy
-#~| msgid "Default"
 #~ msgctxt "like in Use default configuration"
 #~ msgid "Default"
 #~ msgstr "Noklusētais"
 
 #, fuzzy
-#~| msgid "None"
 #~ msgctxt "like in No authentication method required"
 #~ msgid "None"
 #~ msgstr "Nav"
 
 #, fuzzy
-#~| msgid "Interface Priority"
 #~ msgctxt "like in Advanced Settings"
 #~ msgid "Advanced"
 #~ msgstr "Ierīces prioritāte"
 
 #, fuzzy
-#~| msgid "General Settings"
 #~ msgctxt "like in Geral Settings"
 #~ msgid "General"
 #~ msgstr "Pamata iestatījumi"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgctxt "like in Automatic version selection"
 #~ msgid "Automatic"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgctxt "like in Automatic MTU selection"
 #~ msgid "Automatic"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgctxt "like in Automatic speed selection"
 #~ msgid "Automatic"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgctxt "like in Automatic radio frequency selection"
 #~ msgid "Automatic"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgctxt "like in Automatic wifi channel selection"
 #~ msgid "Automatic"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Security Type"
 #~ msgctxt " interface type"
 #~ msgid "Type"
 #~ msgstr "Drošības veids"
 
 #, fuzzy
-#~| msgid "ESSID"
 #~ msgctxt " SSID is a friendly name that identifies a 802.11 WLAN."
 #~ msgid "SSID"
 #~ msgstr "ESSID"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgid "Show Passwords"
 #~ msgstr "Rādīt paroli"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgid "&Hide passwords"
 #~ msgstr "Rādīt paroli"
 
 #, fuzzy
-#~| msgid "Configure Interface"
 #~ msgctxt ""
 #~ "@info:status Notification when the networking subsystem (NetworkManager, "
 #~ "etc) is already running"
@@ -2730,180 +2383,147 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ msgstr "Konfigurēt ierīci"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgctxt "@item:inlistbox IPv4 settings configuration method"
 #~ msgid "Automatic (PPPoE)"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgctxt "@item:inlistbox IPv6 settings configuration method"
 #~ msgid "Automatic (PPPoE)"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgctxt "@item:inlistbox IPv6 settings configuration method"
 #~ msgid "Automatic (PPPoE) addresses only"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgid "New PPPoE Connection"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgid "User Password"
 #~ msgstr "Rādīt paroli"
 
 #, fuzzy
-#~| msgid "Show Passphrase"
 #~ msgid "Group Password"
 #~ msgstr "Rādīt paroli"
 
 #, fuzzy
-#~| msgid "Interface Priority"
 #~ msgid "<b>Basic</b>"
 #~ msgstr "Ierīces prioritāte"
 
 #, fuzzy
-#~| msgid "Shared"
 #~ msgid "Shared_Wifi"
 #~ msgstr "Koplietots"
 
 #, fuzzy
-#~| msgid "Key 1"
 #~ msgid "PU&K:"
 #~ msgstr "Atslēga 1"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgctxt "Menu item for GSM connections"
 #~ msgid "GSM Connection"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Configure Interface"
 #~ msgctxt "@item:inlistbox"
 #~ msgid "DSL network devices"
 #~ msgstr "Konfigurēt ierīci"
 
 #, fuzzy
-#~| msgid "Access Point Authentication"
 #~ msgid "Authentication scheme to use"
 #~ msgstr "Piekļuves punkta autentificēšana"
 
 #, fuzzy
-#~| msgid "Pre-Shared Key"
 #~ msgid "Private key password:"
 #~ msgstr "Iepriekš iedota atslēga"
 
 #, fuzzy
-#~| msgid "Access Point Authentication"
 #~ msgid "Inner &authentication:"
 #~ msgstr "Piekļuves punkta autentificēšana"
 
 #, fuzzy
-#~| msgid "Default"
 #~ msgid "&Delete"
 #~ msgstr "Noklusētais"
 
 #, fuzzy
-#~| msgid "Managed"
 #~ msgctxt "description of unmanaged network interface state"
 #~ msgid "is unmanaged"
 #~ msgstr "Pārvaldīts"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgctxt "description of unconnected network interface state"
 #~ msgid "is not connected"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "Type of Connection"
 #~ msgctxt "description of preparing to connect network interface state"
 #~ msgid "is preparing to connect"
 #~ msgstr "Pieslēguma tips"
 
 #, fuzzy
-#~| msgid "Auto"
 #~ msgid "Auto IP"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "802.11a"
 #~ msgctxt "Label for 8021x wired security settings"
 #~ msgid "802.1x"
 #~ msgstr "802.11a"
 
 #, fuzzy
-#~| msgid "WPA"
 #~ msgid "PEAP"
 #~ msgstr "WPA"
 
 #, fuzzy
-#~| msgid "Key 1"
 #~ msgid "Hex Key"
 #~ msgstr "Atslēga 1"
 
 #, fuzzy
-#~| msgid "Netmask:"
 #~ msgid "Netmask prefix"
 #~ msgstr "Tīkla maska:"
 
 #, fuzzy
-#~| msgid "Interface Priority"
 #~ msgid "Interval"
 #~ msgstr "Ierīces prioritāte"
 
 #, fuzzy
-#~| msgid "Key 1"
 #~ msgid "&Key"
 #~ msgstr "Atslēga 1"
 
 #, fuzzy
-#~| msgid "Default"
 #~ msgid "Use &Default"
 #~ msgstr "Noklusētais"
 
 #, fuzzy
-#~| msgid "Configure Interface"
 #~ msgid "Configure the System Bar"
 #~ msgstr "Konfigurēt ierīci"
 
 #, fuzzy
-#~| msgid "ConnectionType"
 #~ msgctxt "wireless interface is connected"
 #~ msgid "Connected"
 #~ msgstr "Pieslēguma veids"
 
 #, fuzzy
-#~| msgid "IP:"
 #~ msgctxt "ip address of the network interface"
 #~ msgid "IP: %1"
 #~ msgstr "IP:"
 
 #, fuzzy
-#~| msgid "Type of Connection"
 #~ msgctxt "Text for connections not owned by a service"
 #~ msgid "Orphaned connection"
 #~ msgstr "Pieslēguma tips"
 
 #, fuzzy
-#~| msgid "Wireless"
 #~ msgctxt "Label for wifi networks in popup"
 #~ msgid "Wireless"
 #~ msgstr "Bezvadu"
 
 #, fuzzy
-#~| msgid "Encryption"
 #~ msgid "WPA-EAP Encryption"
 #~ msgstr "Šifrēšana"
 
 #, fuzzy
-#~| msgid "Wireless Mode"
 #~ msgid "Show Wireless Group"
 #~ msgstr "Bezvadu režīms"
 
@@ -2922,9 +2542,6 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ "instalēta tīkla aizgmugure."
 
 #, fuzzy
-#~| msgid ""
-#~| "Solid could not determine your connection status.  Ensure that you have "
-#~| "a network backend installed."
 #~ msgid ""
 #~ "Network Manager could not determine your connection status.  Check that "
 #~ "the networkmanager data engine is installed."
@@ -2933,7 +2550,6 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ "instalēta tīkla aizgmugure."
 
 #, fuzzy
-#~| msgid "Manage profiles..."
 #~ msgid "Manage Profiles"
 #~ msgstr "Pārvaldīt profilus..."
 
@@ -3043,42 +2659,35 @@ msgstr "Konfigurēt tīkla savienojumus..."
 #~ msgstr "WPA"
 
 #, fuzzy
-#~| msgid "Wireless"
 #~ msgctxt "Label for mobile wireless"
 #~ msgid "Mobile Wireless"
 #~ msgstr "Bezvadu"
 
 #, fuzzy
-#~| msgid "Wireless"
 #~ msgctxt "Label for checkbox enabling wireless"
 #~ msgid "Wireless"
 #~ msgstr "Bezvadu"
 
 #, fuzzy
-#~| msgid "Managed"
 #~ msgctxt "Button text for showing the Manage Connections KCModule"
 #~ msgid "Manage..."
 #~ msgstr "Pārvaldīts"
 
 #, fuzzy
-#~| msgid "Wireless"
 #~ msgctxt "Label for pushbutton enabling wireless"
 #~ msgid "Wireless"
 #~ msgstr "Bezvadu"
 
 #, fuzzy
-#~| msgid "Passphrase"
 #~ msgid "WEP 128-bit Passphrase"
 #~ msgstr "Parole"
 
 #, fuzzy
-#~| msgid "Wireless"
 #~ msgctxt "Label for wireless network setting"
 #~ msgid "Wireless"
 #~ msgstr "Bezvadu"
 
 #, fuzzy
-#~| msgid "Network Manager could not determine you connection status."
 #~ msgid "Network Manager could not determine your connection status."
 #~ msgstr "Network Manager nespēja noteikt jūsu pieslēguma statusu."
 

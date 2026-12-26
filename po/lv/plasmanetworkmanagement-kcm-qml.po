@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-nm package.
 #
 # SPDX-FileCopyrightText: 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:05+0000\n"
-"PO-Revision-Date: 2026-08-15 23:47+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,12 +17,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #: kcm.cpp:1010
 #, kde-format
 msgid "Failed to get secrets for %1"
-msgstr ""
+msgstr "Neizdevās iegūt „%1“ noslēpumus"
 
 #: kcm.cpp:1052
 #, kde-format
@@ -32,7 +33,7 @@ msgstr "mans_kopīgotais_savienojums"
 #, kde-format
 msgctxt "@title"
 msgid "New %1 connection"
-msgstr ""
+msgstr "Jauns %1 savienojums"
 
 #: kcm.cpp:1158
 #, kde-format
@@ -54,34 +55,34 @@ msgstr " (kopija)"
 #: kcm.cpp:1213
 #, kde-format
 msgid "VPN connections (%1)"
-msgstr ""
+msgstr "VPN savienojumi (%1)"
 
 #: kcm.cpp:1213
 #, kde-format
 msgid "All files (*)"
-msgstr ""
+msgstr "Visas datnes (*)"
 
 #: kcm.cpp:1254
 #, kde-format
 msgid "This VPN type cannot be exported."
-msgstr ""
+msgstr "Šo VPN tipu nevar eksportēt."
 
 #: kcm.cpp:1275 kcm.cpp:1282
 #, kde-format
 msgid "The connection is no longer available."
-msgstr ""
+msgstr "Savienojums vairs nav pieejams."
 
 #: kcm.cpp:1310
 #, kde-format
 msgid "No file was provided"
-msgstr ""
+msgstr "Nav norādīta neviena datne"
 
 #: kcm.cpp:1344 kcm.cpp:1353
 #, kde-format
 msgid "Could not read the WireGuard configuration"
-msgstr ""
+msgstr "Neizdevās nolasīt WireGuard konfigurāciju"
 
 #: kcm.cpp:1392
 #, kde-format
 msgid "Unknown VPN type"
-msgstr ""
+msgstr "Nezināms VPN tips"

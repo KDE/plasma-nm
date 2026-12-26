@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-nm package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:02+0000\n"
-"PO-Revision-Date: 2026-08-16 00:13+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"POT-Creation-Date: 2026-12-26 01:14+0000\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,49 +17,49 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #: cellular/cellularmodem.cpp:148
 #, kde-format
 msgid "Error resetting the modem: %1"
 msgstr "Kļūda, atiestatot modemu: %1"
 
-#: cellular/cellularmodem.cpp:405
+#: cellular/cellularmodem.cpp:408
 #, kde-format
 msgid ""
 "Could not apply the roaming preference. Activating the access point with its "
 "existing setting."
 msgstr ""
-"Neizdevās pielietot viesabonēšanas iestatījumus. Aktivē piekļuves punktu, "
-"izmantojot tā esošos iestatījumus."
+"Neizdevās lietot viesabonēšanas iestatījumu. Aktivē piekļuves punktu ar tā "
+"esošajiem iestatījumiem."
 
-#: cellular/cellularmodem.cpp:412
+#: cellular/cellularmodem.cpp:416
 #, kde-format
 msgid "Error activating connection: %1"
-msgstr "Kļūda, aktivējot savienojumu. %1"
+msgstr "Kļūda, aktivējot savienojumu: %1"
 
-#: cellular/cellularmodem.cpp:431
+#: cellular/cellularmodem.cpp:435
 #, kde-format
 msgid "Cannot change roaming because no access point is available."
 msgstr "Nevar mainīt viesabonēšanu, jo nav pieejams neviens piekļuves punkts."
 
-#: cellular/cellularmodem.cpp:438
+#: cellular/cellularmodem.cpp:442
 #, kde-format
 msgid "Error applying roaming preference to the selected access point."
 msgstr ""
-"Kļūda, pielietojot viesabonēšanas iestatījumu atlasītajam piekļuves punktam."
+"Kļūda, lietojot viesabonēšanas iestatījumu atlasītajam piekļuves punktam."
 
-#: cellular/cellularmodem.cpp:482
+#: cellular/cellularmodem.cpp:488
 #, kde-format
 msgid "Error adding connection: %1"
 msgstr "Kļūda, pievienojot savienojumu: %1"
 
-#: cellular/cellularmodem.cpp:502
+#: cellular/cellularmodem.cpp:508
 #, kde-format
 msgid "Error removing connection: %1"
 msgstr "Kļūda, noņemot savienojumu: %1"
 
-#: cellular/cellularmodem.cpp:539
+#: cellular/cellularmodem.cpp:545
 #, kde-format
 msgid "Error updating connection settings for %1: %2."
 msgstr "Kļūda, atjaunojot „%1“ savienojuma iestatījumus: %2"
@@ -178,7 +179,7 @@ msgstr "Inicializē"
 #: cellular/cellularmodemdetails.cpp:249
 #, kde-format
 msgid "Locked"
-msgstr "Slēgts"
+msgstr "Bloķēts"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, method)
 #: cellular/cellularmodemdetails.cpp:251 editor/settings/ui/ipv6.ui:261
@@ -209,7 +210,7 @@ msgstr "Meklē tīkla pakalpojumu sniedzēju"
 #: cellular/cellularmodemdetails.cpp:261
 #, kde-format
 msgid "Registered with network provider"
-msgstr "Reģistrējas pie tīkla pakalpojuma sniedzēja"
+msgstr "Reģistrēts pie tīkla pakalpojumu sniedzēja"
 
 #: cellular/cellularmodemdetails.cpp:263
 #, kde-format
@@ -274,7 +275,7 @@ msgstr "Nav reģistrēts, meklē jaunus operatorus, lai reģistrētos."
 #: cellular/cellularmodemdetails.cpp:318
 #, kde-format
 msgid "Registration denied."
-msgstr "Reģistrācijas ir liegta"
+msgstr "Reģistrācija ir liegta."
 
 #: cellular/cellularmodemdetails.cpp:320
 #, kde-format
@@ -289,7 +290,7 @@ msgstr "Reģistrēts viesabonēšanas tīklā."
 #: cellular/cellularmodemdetails.cpp:324
 #, kde-format
 msgid "Registered for \"SMS only\", on home network."
-msgstr "Reģistrēts kā „Tikai SMS“, mājas tīkls"
+msgstr "Reģistrēts kā „Tikai SMS“, mājas tīkls."
 
 #: cellular/cellularmodemdetails.cpp:326
 #, kde-format
@@ -340,12 +341,12 @@ msgstr "Nē"
 #: cellular/cellularmodemdetails.cpp:439
 #, kde-format
 msgid "GuessYes"
-msgstr "Minēt „jā“"
+msgstr "Iespējams, jā"
 
 #: cellular/cellularmodemdetails.cpp:441
 #, kde-format
 msgid "GuessNo"
-msgstr "Minēt „nē“"
+msgstr "Iespējams, nē"
 
 #: cellular/cellularmodemdetails.cpp:474
 #, kde-format
@@ -375,12 +376,12 @@ msgstr "Jebkāds"
 #: cellular/cellularsim.cpp:83
 #, kde-format
 msgid "Lock reason unknown."
-msgstr "Slēgšanas iemesls nav zināms."
+msgstr "Bloķēšanas iemesls nav zināms."
 
 #: cellular/cellularsim.cpp:85
 #, kde-format
 msgid "Modem is unlocked."
-msgstr "Modems ir atslēgts."
+msgstr "Modems ir atbloķēts."
 
 #: cellular/cellularsim.cpp:87
 #, kde-format
@@ -465,7 +466,7 @@ msgstr "(tukšs)"
 #: cellular/cellularsim.cpp:172
 #, kde-format
 msgid "Error toggling SIM lock: %1"
-msgstr "Kļūda, pārslēdzot SIM slēgšanu: %1"
+msgstr "Kļūda, pārslēdzot SIM bloķēšanu: %1"
 
 #: cellular/cellularsim.cpp:181
 #, kde-format
@@ -584,7 +585,7 @@ msgstr "VPN spraudnis"
 #: editor/connectiondetails.cpp:230
 #, kde-format
 msgid "Banner"
-msgstr "Atdalītājs"
+msgstr "Servera ziņojums"
 
 #: editor/connectiondetails.cpp:234 editor/connectiondetails.cpp:241
 #: editor/uiutils.cpp:218 editorqml/qml/components/Vpn.qml:34
@@ -676,7 +677,7 @@ msgstr "Ierīce"
 #: editorqml/qml/components/Wired.qml:30
 #: editorqml/qml/components/WireGuard.qml:31
 #: editorqml/qml/components/Wireless.qml:30
-#: editorqml/qml/ConfigurationDialog.qml:34
+#: editorqml/qml/ConfigurationDialog.qml:44
 #: editorqml/qml/vpn/fortisslvpn/Fortisslvpn.qml:26
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:26
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:69
@@ -684,7 +685,7 @@ msgstr "Ierīce"
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:238
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: editor/connectiondetails.cpp:330
 #, kde-format
@@ -757,7 +758,7 @@ msgstr "Statuss"
 #, kde-format
 msgctxt "@title:tab General configuration"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: editor/connectioneditorbase.cpp:242 editor/connectioneditorbase.cpp:270
 #: editorqml/qml/components/Wired.qml:33
@@ -799,7 +800,7 @@ msgstr "VPN (%1)"
 #: editor/connectioneditorbase.cpp:542
 #, kde-format
 msgid "Failed to get secrets for %1"
-msgstr "neizdevās iegūt „%1“ noslēpumus"
+msgstr "Neizdevās iegūt „%1“ noslēpumus"
 
 #: editor/connectioneditordialog.cpp:36
 #, kde-format
@@ -849,7 +850,7 @@ msgstr "XOR"
 #, kde-format
 msgctxt "bond mode"
 msgid "Broadcast"
-msgstr "Pārraida"
+msgstr "Apraide"
 
 #: editor/settings/bondwidget.cpp:52
 #, kde-format
@@ -885,7 +886,7 @@ msgstr "ARP"
 #: editor/settings/teamwidget.cpp:182
 #, kde-format
 msgid "Do you want to remove the connection '%1'?"
-msgstr "Vai vēlaties noņem savienojumu „%1“?"
+msgstr "Vai vēlaties noņemt savienojumu „%1“?"
 
 #: editor/settings/bondwidget.cpp:245 editor/settings/bridgewidget.cpp:194
 #: editor/settings/teamwidget.cpp:183
@@ -970,21 +971,17 @@ msgid "DNS Servers:"
 msgstr "DNS serveri:"
 
 #: editor/settings/ipv4widget.cpp:421
-#, fuzzy, kde-format
-#| msgid ""
-#| "<qt>You can find more information about these values here:<br/><a "
-#| "href='https://developer.gnome.org/NetworkManager/stable/ch01."
-#| "html'>https://developer.gnome.org/NetworkManager/stable/ch01.htmlnm-"
-#| "settings-nmcli.html</a></qt>"
+#, kde-format
 msgid ""
 "<qt>You can find more information about these values here:<br/><a "
 "href='https://networkmanager.dev/docs/api/latest/nm-settings-nmcli."
 "html'>https://networkmanager.dev/docs/api/latest/nm-settings-nmcli.html</a></"
 "qt>"
 msgstr ""
-"<qt>Vairāk informācijas par šī vērtībām varat atrast:<br/><a href='https://"
-"developer.gnome.org/NetworkManager/stable/ch01.html'>https://developer.gnome."
-"org/NetworkManager/stable/ch01.htmlnm-settings-nmcli.html</a></qt>"
+"<qt>Vairāk informācijas par šīm vērtībām varat atrast šeit:<br/><a "
+"href='https://networkmanager.dev/docs/api/latest/nm-settings-nmcli."
+"html'>https://networkmanager.dev/docs/api/latest/nm-settings-nmcli.html</a></"
+"qt>"
 
 #: editor/settings/ipv4widget.cpp:430
 #, kde-format
@@ -1053,9 +1050,9 @@ msgid ""
 "li><li>EMAIL: &lt;email&gt;</li><li>URI: &lt;uri, e.g. https://www.kde."
 "org&gt;</li></ul></qt>"
 msgstr ""
-"<qt>Šim ierakstam ir jābūt vienam no:<ul><li>DNS: &lt;nosaukums un IP "
-"adrese&gt;</li><li>EMAIL: &lt;e-pasts&gt;</li><li>URI: &lt;uri, e.g. https://"
-"www.kde.org&gt;</li></ul></qt>"
+"<qt>Šim ierakstam ir jābūt vienam no:<ul><li>DNS: &lt;nosaukums vai IP "
+"adrese&gt;</li><li>EMAIL: &lt;e-pasts&gt;</li><li>URI: &lt;URI, piem., "
+"https://www.kde.org&gt;</li></ul></qt>"
 
 #: editor/settings/security802-1x.cpp:561
 #, kde-format
@@ -1116,7 +1113,7 @@ msgstr "FAST"
 #: editor/settings/ui/802-1x.ui:78
 #, kde-format
 msgid "Tunneled TLS (TTLS)"
-msgstr "Tunelēts TLS (TLLS)"
+msgstr "Tunelēts TLS (TTLS)"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, auth)
 #: editor/settings/ui/802-1x.ui:83
@@ -1190,7 +1187,7 @@ msgstr "Identitāte:"
 #: editor/settings/ui/802-1x.ui:134 editor/settings/ui/802-1x.ui:572
 #: editor/settings/ui/802-1x.ui:714
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:114
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:38
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:74
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:101
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapTls.qml:30
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapTtls.qml:102
@@ -1307,7 +1304,7 @@ msgstr "Anonīms"
 #: editor/settings/ui/802-1x.ui:378
 #, kde-format
 msgid "Authenticated"
-msgstr "Autentifikācija"
+msgstr "Autentificēts"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, pacMethod)
 #: editor/settings/ui/802-1x.ui:383
@@ -1449,7 +1446,7 @@ msgstr "Dzēst"
 #. i18n: ectx: property (text), widget (QLabel, modeLabel)
 #: editor/settings/ui/bond.ui:110 editor/settings/ui/wificonnectionwidget.ui:68
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:614
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:70
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:65
 #, kde-format
 msgid "Mode:"
 msgstr "Režīms:"
@@ -1479,13 +1476,13 @@ msgstr " ms"
 #: editor/settings/ui/bond.ui:192
 #, kde-format
 msgid "Link up delay:"
-msgstr "Savienošanas noildze:"
+msgstr "Saites ieslēgšanās aizture:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
 #: editor/settings/ui/bond.ui:212
 #, kde-format
 msgid "Link down delay:"
-msgstr "Savienojuma nedarbošanās noildze:"
+msgstr "Saites izslēgšanās aizture:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_8)
 #: editor/settings/ui/bond.ui:239
@@ -1526,7 +1523,7 @@ msgstr " s"
 #: editor/settings/ui/bridge.ui:136
 #, kde-format
 msgid "Enable STP (Spanning Tree Protocol)"
-msgstr "Ieslēgt STP (savienotā koka protokolu)"
+msgstr "Ieslēgt STP (aptverošā koka protokolu)"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: editor/settings/ui/bridge.ui:148
@@ -1538,7 +1535,7 @@ msgstr "Prioritāte:"
 #: editor/settings/ui/bridge.ui:174
 #, kde-format
 msgid "Forward delay:"
-msgstr "Pāradresācijas noildze:"
+msgstr "Pārsūtīšanas aizture:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: editor/settings/ui/bridge.ui:203
@@ -1572,7 +1569,7 @@ msgstr "Numurs:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, autoconnect)
 #: editor/settings/ui/connectionwidget.ui:17
-#: editorqml/qml/generalSettings/GeneralSettings.qml:24
+#: editorqml/qml/generalSettings/GeneralSettings.qml:33
 #, kde-format
 msgid "Connect automatically with priority"
 msgstr "Savienoties automātiski ar prioritāti"
@@ -1593,7 +1590,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, allUsers)
 #: editor/settings/ui/connectionwidget.ui:47
-#: editorqml/qml/generalSettings/GeneralSettings.qml:60
+#: editorqml/qml/generalSettings/GeneralSettings.qml:62
 #, kde-format
 msgid "All users may connect to this network"
 msgstr "Šim tīklam var pievienoties visi lietotāji"
@@ -1617,14 +1614,14 @@ msgstr ""
 #. i18n: ectx: property (text), widget (QPushButton, pushButtonPermissions)
 #. i18n: ectx: property (text), widget (QPushButton, btnAdvanced)
 #: editor/settings/ui/connectionwidget.ui:69 editor/settings/ui/ipv4.ui:38
-#: editorqml/qml/generalSettings/GeneralSettings.qml:69
+#: editorqml/qml/generalSettings/GeneralSettings.qml:71
 #, kde-format
 msgid "Advanced…"
 msgstr "Papildu…"
 
 #. i18n: ectx: property (text), widget (QCheckBox, autoconnectVpn)
 #: editor/settings/ui/connectionwidget.ui:79
-#: editorqml/qml/generalSettings/GeneralSettings.qml:91
+#: editorqml/qml/generalSettings/GeneralSettings.qml:95
 #, kde-format
 msgid "Automatically connect to VPN"
 msgstr "Automātiski savienoties ar VPN"
@@ -1641,7 +1638,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, firewallZoneLabel)
 #: editor/settings/ui/connectionwidget.ui:102
-#: editorqml/qml/generalSettings/GeneralSettings.qml:114
+#: editorqml/qml/generalSettings/GeneralSettings.qml:119
 #, kde-format
 msgid "Firewall zone:"
 msgstr "Ugunsmūra zona:"
@@ -1658,10 +1655,10 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, meteredLabel)
 #: editor/settings/ui/connectionwidget.ui:134
-#: editorqml/qml/generalSettings/GeneralSettings.qml:128
+#: editorqml/qml/generalSettings/GeneralSettings.qml:135
 #, kde-format
 msgid "Metered:"
-msgstr "Ierobežoti dati:"
+msgstr "Mērīts:"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, metered)
 #: editor/settings/ui/connectionwidget.ui:154
@@ -1670,8 +1667,8 @@ msgid ""
 "Indicates to applications whether the connection is metered and therefore\n"
 "data usage should be restricted."
 msgstr ""
-"Norāda lietojumprogrammām, vai savienojumam ir ierobežoti (maksas) dati,\n"
-"tāpēc programmai datu lietojums būtu jāsamazina."
+"Norāda lietotnēm, vai savienojums ir mērīts,\n"
+"tāpēc lietotnēm datu lietojums būtu jāsamazina."
 
 #. i18n: ectx: property (text), item, widget (KComboBox, metered)
 #: editor/settings/ui/connectionwidget.ui:164
@@ -1682,16 +1679,14 @@ msgstr "Automātiski"
 
 #. i18n: ectx: property (text), widget (QLabel, dnsOverTlsLabel)
 #: editor/settings/ui/connectionwidget.ui:182
-#: editorqml/qml/generalSettings/GeneralSettings.qml:138
-#, fuzzy, kde-format
-#| msgid "DNS Servers:"
+#: editorqml/qml/generalSettings/GeneralSettings.qml:147
+#, kde-format
 msgid "DNS over TLS:"
-msgstr "DNS serveri:"
+msgstr "DNS pār TLS:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
 #: editor/settings/ui/connectionwidget.ui:205
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "Item in the DNS over TLS: list"
 msgid "Default"
 msgstr "Noklusējums"
@@ -1700,15 +1695,13 @@ msgstr "Noklusējums"
 #: editor/settings/ui/connectionwidget.ui:215
 #, kde-format
 msgid "Opportunistic"
-msgstr ""
+msgstr "Ja iespējams"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, dnsOverTls)
 #: editor/settings/ui/connectionwidget.ui:220
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 route metric"
-#| msgid "Metric"
+#, kde-format
 msgid "Strict"
-msgstr "Metrika"
+msgstr "Stingrs"
 
 #. i18n: ectx: property (title), widget (QGroupBox, basicGroup)
 #: editor/settings/ui/gsm.ui:18
@@ -1759,7 +1752,7 @@ msgstr "Transporta režīms:"
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: editor/settings/ui/infiniband.ui:41
 #: editor/settings/ui/wiredconnectionwidget.ui:23
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:21
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:53
 #, kde-format
 msgid "Restrict to device:"
 msgstr "Ierobežot uz ierīci:"
@@ -1772,9 +1765,9 @@ msgstr "Ierobežot uz ierīci:"
 #: editor/settings/ui/wiredconnectionwidget.ui:89
 #: editor/settings/ui/wireguardinterfacewidget.ui:89
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:276
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:102
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:219
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:85
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:155
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:223
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:126
 #, kde-format
 msgid "MTU:"
 msgstr "MTU:"
@@ -1819,15 +1812,16 @@ msgid ""
 "DHCP\n"
 "lease and options."
 msgstr ""
-"Lietojiet šo lauku, lai precizētu DHCP klienta ID, kas ir uz DHCP serveri "
-"nosūtāma rakstzīmju virkne\n"
-"un identificē lokālo iekārtu, ļaujot DHCP serverim pielāgot DHCP\n"
-"atsauces un opcijas."
+"Lietojiet šo lauku, lai norādītu DHCP klienta ID — rakstzīmju virkni, ko "
+"nosūta DHCP serverim,\n"
+"lai identificētu lokālo datoru; DHCP serveris to var izmantot, lai pielāgotu "
+"DHCP\n"
+"nomu un opcijas."
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, dnsSearch)
 #: editor/settings/ui/ipv4.ui:89 editor/settings/ui/ipv6.ui:277
-#: editorqml/qml/ipv4/IPv4Settings.qml:96
-#: editorqml/qml/ipv6/IPv6Settings.qml:96
+#: editorqml/qml/ipv4/IPv4Settings.qml:102
+#: editorqml/qml/ipv6/IPv6Settings.qml:102
 #, kde-format
 msgid ""
 "Use this field to specify one or more DNS domains to search. Use ',' to "
@@ -1838,8 +1832,8 @@ msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, dnsSearchMorePushButton)
 #: editor/settings/ui/ipv4.ui:96 editor/settings/ui/ipv6.ui:284
-#: editorqml/qml/ipv4/IPv4Settings.qml:110
-#: editorqml/qml/ipv6/IPv6Settings.qml:110
+#: editorqml/qml/ipv4/IPv4Settings.qml:116
+#: editorqml/qml/ipv6/IPv6Settings.qml:116
 #, kde-format
 msgid "Edit the list of DNS domains being searched"
 msgstr "Rediģēt meklējamo DNS domēnu sarakstu"
@@ -1863,7 +1857,7 @@ msgstr "Metode:"
 #, kde-format
 msgctxt "@info"
 msgid "Search Domains:"
-msgstr "Meklēt domēnus:"
+msgstr "Meklēšanas domēni:"
 
 #. i18n: ectx: property (toolTip), widget (QDoubleSpinBox, routeMetric)
 #: editor/settings/ui/ipv4.ui:187 editor/settings/ui/ipv6.ui:392
@@ -1876,15 +1870,15 @@ msgid ""
 "Default value -1 means that NetworkManager gets to choose and manage the "
 "actual metric of the route."
 msgstr ""
-"Punktu skaits, kas palīdz izvēlēties labāko ceļu datu pakešu mērķa "
-"sasniegšanai,\n"
-"kam pamatā ir tādi faktori kā attālums, aizture un uzticamība.\n"
+"Punktu skaits, kas palīdz izvēlēties labāko ceļu, pa kuru datu paketes "
+"sasniedz galamērķi,\n"
+"balstoties uz tādiem faktoriem kā attālums, aizture un uzticamība.\n"
 "\n"
-"Noklusējuma vērtība −1 nozīmē, ka „NetworkManager“ ir tiesības izvēlēties un "
-"pārvaldīt faktisko maršruta metriku."
+"Noklusējuma vērtība −1 nozīmē, ka „NetworkManager“ pats izvēlas un pārvalda "
+"faktisko maršruta metriku."
 
 #. i18n: ectx: property (text), widget (QLabel, labelDhcpClientId)
-#: editor/settings/ui/ipv4.ui:215 editorqml/qml/ipv4/IPv4Settings.qml:115
+#: editor/settings/ui/ipv4.ui:215 editorqml/qml/ipv4/IPv4Settings.qml:122
 #, kde-format
 msgid "DHCP Client ID:"
 msgstr "DHCP klienta ID:"
@@ -1896,7 +1890,7 @@ msgid "Route Metric:"
 msgstr "Maršruta metrika:"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, method)
-#: editor/settings/ui/ipv4.ui:259 editorqml/qml/ipv4/IPv4Settings.qml:37
+#: editor/settings/ui/ipv4.ui:259 editorqml/qml/ipv4/IPv4Settings.qml:39
 #, kde-format
 msgid ""
 "How to configure the IPv4 address:\n"
@@ -1960,20 +1954,20 @@ msgstr "Izslēgts"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, dns)
 #: editor/settings/ui/ipv4.ui:310 editor/settings/ui/ipv6.ui:76
-#: editorqml/qml/ipv4/IPv4Settings.qml:59
-#: editorqml/qml/ipv6/IPv6Settings.qml:59
+#: editorqml/qml/ipv4/IPv4Settings.qml:63
+#: editorqml/qml/ipv6/IPv6Settings.qml:63
 #, kde-format
 msgid ""
 "Use this field to specify the IP address(es) of one or more DNS servers. Use "
 "',' to separate entries."
 msgstr ""
-"Lietojiet šo laiku, lai norādītu IP adresi(es) vienam vai vairākiem DNS "
-"serveriem. Izmantojiet ',' (komatu), lai atdalītu ierakstus."
+"Lietojiet šo lauku, lai norādītu viena vai vairāku DNS serveru IP adresi(-"
+"es). Izmantojiet ',' (komatu), lai atdalītu ierakstus."
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, dnsMorePushButton)
 #: editor/settings/ui/ipv4.ui:317 editor/settings/ui/ipv6.ui:83
-#: editorqml/qml/ipv4/IPv4Settings.qml:73
-#: editorqml/qml/ipv6/IPv6Settings.qml:73
+#: editorqml/qml/ipv4/IPv4Settings.qml:77
+#: editorqml/qml/ipv6/IPv6Settings.qml:77
 #, kde-format
 msgid "Edit the list of DNS servers"
 msgstr "Rediģēt DNS serveru sarakstu"
@@ -1989,7 +1983,7 @@ msgstr ""
 "bet „IPv6“ konfigurācija izdodas"
 
 #. i18n: ectx: property (text), widget (QCheckBox, ipv4RequiredCB)
-#: editor/settings/ui/ipv4.ui:333 editorqml/qml/ipv4/IPv4Settings.qml:302
+#: editor/settings/ui/ipv4.ui:333 editorqml/qml/ipv4/IPv4Settings.qml:305
 #, kde-format
 msgid "IPv4 is required for this connection"
 msgstr "Šim savienojumam ir nepieciešams IPv4"
@@ -2015,7 +2009,7 @@ msgid ""
 "to add\n"
 "an IP address"
 msgstr ""
-"IP adrese ierīces identifikācijai tīklā. Spiediet uz „Pievienot“, lai\n"
+"IP adreses identificē jūsu datoru tīklā. Spiediet pogu „Pievienot“, lai\n"
 "pievienotu IP adresi"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, ipv6RequiredCB)
@@ -2027,10 +2021,10 @@ msgid ""
 "IPv6 configuration fails but IPv4 configuration succeeds"
 msgstr ""
 "Savienojoties ar „IPv4“ spējīgiem tīkliem, ļauj savienoties, ja\n"
-"„IPv6“ konfigurācija neizdodas, bet „IPv4“ konfigurācijas izdodas"
+"„IPv6“ konfigurācija neizdodas, bet „IPv4“ konfigurācija izdodas"
 
 #. i18n: ectx: property (text), widget (QCheckBox, ipv6RequiredCB)
-#: editor/settings/ui/ipv6.ui:33 editorqml/qml/ipv6/IPv6Settings.qml:320
+#: editor/settings/ui/ipv6.ui:33 editorqml/qml/ipv6/IPv6Settings.qml:317
 #, kde-format
 msgid "IPv6 is required for this connection"
 msgstr "Šim savienojumam ir nepieciešams IPv6"
@@ -2069,7 +2063,7 @@ msgid "Enabled (prefer temporary addresses)"
 msgstr "Ieslēgts (priekšroka pagaidu adresei)"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, method)
-#: editor/settings/ui/ipv6.ui:227 editorqml/qml/ipv6/IPv6Settings.qml:37
+#: editor/settings/ui/ipv6.ui:227 editorqml/qml/ipv6/IPv6Settings.qml:39
 #, kde-format
 msgid ""
 "How to configure the IPv6 address:\n"
@@ -2117,7 +2111,7 @@ msgstr "Privātums:"
 #. i18n: ectx: property (title), widget (QGroupBox, authGroup)
 #: editor/settings/ui/ppp.ui:23
 #: editorqml/qml/vpn/fortisslvpn/Fortisslvpn.qml:43
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:34
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:69
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:57
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:51 editorqml/qml/vpn/ssh/Ssh.qml:136
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:81
@@ -2192,13 +2186,13 @@ msgstr "Atbalss"
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:195
 #, kde-format
 msgid "Send PPP echo packets"
-msgstr "Nosūtīt PPP atbalss pakotnes"
+msgstr "Nosūtīt PPP atbalss paketes"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: editor/settings/ui/pppoe.ui:20
 #, kde-format
 msgid "Service:"
-msgstr "Serviss:"
+msgstr "Pakalpojums:"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, service)
 #: editor/settings/ui/pppoe.ui:30
@@ -2209,10 +2203,10 @@ msgid ""
 "should be left blank. It is only required if there are multiple access "
 "concentrators or a specific service is known to be required."
 msgstr ""
-"Ja norādīts, PPPoE tiek noteikts sesijas uzsākt ar pieejas koncentratoriem, "
-"kas nodrošina noteiktu servisu. Lielākajai operatoru daļai šis ir jāatstāj "
-"tukšs. Tas ir nepieciešams, ja pastāv vairāki pieejas koncentratori vai ir "
-"zināms, ka šī opcija ir vajadzīga noteiktam servisam."
+"Ja norādīts, PPPoE uzsāks sesijas tikai ar tiem piekļuves koncentratoriem, "
+"kas nodrošina norādīto pakalpojumu. Lielākajai daļai pakalpojumu sniedzēju "
+"šis lauks jāatstāj tukšs. Tas ir nepieciešams tikai tad, ja ir vairāki "
+"piekļuves koncentratori vai ir zināms, ka vajadzīgs noteikts pakalpojums."
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
 #: editor/settings/ui/team.ui:31
@@ -2254,7 +2248,7 @@ msgstr "VLAN saskarnes nosaukums:"
 #: editor/settings/ui/vlan.ui:77
 #, kde-format
 msgid "Output packet headers reordering"
-msgstr "Izvades pakotņu galvenes pārkārtošana"
+msgstr "Izvades pakešu galveņu pārkārtošana"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, gvrp)
 #: editor/settings/ui/vlan.ui:84
@@ -2282,7 +2276,7 @@ msgstr "Savienojums"
 
 #. i18n: ectx: property (text), widget (QLabel, SSIDLabel)
 #: editor/settings/ui/wificonnectionwidget.ui:39
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:34
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:25
 #, kde-format
 msgid "SSID:"
 msgstr "SSID:"
@@ -2303,7 +2297,7 @@ msgid ""
 "• Access Point: turn this computer into a Wi-Fi hotspot"
 msgstr ""
 "„Wi-Fi“ tīkla režīms:\n"
-"• Infrastruktūra: savienoties ar „Wi-Fi“ maršrutētāju (normālais režīms)\n"
+"• Infrastruktūra: savienoties ar „Wi-Fi“ maršrutētāju (parastais režīms)\n"
 "• Ad-hoc: izveidot tiešu savienojumu starp vienādranga ierīcēm\n"
 "• Piekļuves punkts: padarīt šo datoru par „Wi-Fi“ tīklāja piekļuves punktu"
 
@@ -2327,7 +2321,7 @@ msgstr "Piekļuves punkts"
 
 #. i18n: ectx: property (text), widget (QLabel, BSSIDLabel)
 #: editor/settings/ui/wificonnectionwidget.ui:128
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:97
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:83
 #, kde-format
 msgid "Restrict to BSSID:"
 msgstr "Ierobežot uz BSSID:"
@@ -2339,12 +2333,12 @@ msgid ""
 "Lock this connection to a specific access point. Enter the BSSID (MAC "
 "address) of the access point."
 msgstr ""
-"Slēgt šo savienojumu izmantošanai noteiktam piekļuves punktam. Norādiet "
-"piekļuves punkta BSSID (MAC adresi)"
+"Piesaistīt šo savienojumu noteiktam piekļuves punktam. Norādiet piekļuves "
+"punkta BSSID (MAC adresi)."
 
 #. i18n: ectx: property (text), widget (QLabel, bandLabel)
 #: editor/settings/ui/wificonnectionwidget.ui:163
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:133
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:127
 #, kde-format
 msgid "Band:"
 msgstr "Josla:"
@@ -2357,9 +2351,9 @@ msgid ""
 "specified band. This setting depends\n"
 " on specific driver capability and may not work with all drivers"
 msgstr ""
-"Šī opcija slēdz savienojumu, lai to izmantotu ar to „Wi-Fi“ tīklu, kas ir "
-"saistīts ar noteikto joslu. Šie iestatījumi ir\n"
-" atkarīgi no attiecīgā draivera spējām un var nestrādāt ar visiem draiveriem"
+"Šī opcija piesaista savienojumu tam „Wi-Fi“ tīklam, kas saistīts ar norādīto "
+"joslu. Šis iestatījums ir\n"
+" atkarīgs no attiecīgā draivera spējām un var nestrādāt ar visiem draiveriem"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, band)
 #: editor/settings/ui/wificonnectionwidget.ui:187
@@ -2382,7 +2376,7 @@ msgstr "B/G (2,4 GHz)"
 
 #. i18n: ectx: property (text), widget (QLabel, channelLabel)
 #: editor/settings/ui/wificonnectionwidget.ui:205
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:145
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:141
 #, kde-format
 msgid "Channel:"
 msgstr "Kanāls:"
@@ -2401,7 +2395,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: editor/settings/ui/wificonnectionwidget.ui:232
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:164
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:160
 #, kde-format
 msgid "Restrict to network adapter:"
 msgstr "Ierobežot uz tīkla adapteri:"
@@ -2413,14 +2407,13 @@ msgid ""
 "Lock this connection to a particular network adapter by specifying its MAC "
 "address."
 msgstr ""
-"Slēgt šo savienojumu lietošanai tikai ar attiecīgu tīkla adapteri, norādot "
-"tā MAC adresi."
+"Piesaistīt šo savienojumu noteiktam tīkla adapterim, norādot tā MAC adresi."
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: editor/settings/ui/wificonnectionwidget.ui:258
 #: editor/settings/ui/wiredconnectionwidget.ui:47
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:197
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:60
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:96
 #, kde-format
 msgid "Cloned MAC address:"
 msgstr "Klonētā MAC adrese:"
@@ -2434,8 +2427,8 @@ msgstr "Lietot atšķirīgu MAC adresi tīkla adaptera reālās adreses vietā."
 
 #. i18n: ectx: property (text), widget (QPushButton, btnRandomMacAddr)
 #: editor/settings/ui/wificonnectionwidget.ui:292
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:212
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:78
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:215
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:118
 #, kde-format
 msgid "Random…"
 msgstr "Nejauša…"
@@ -2460,21 +2453,21 @@ msgstr "Izveidot savienojumu slēptam tīklam"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: editor/settings/ui/wificonnectionwidget.ui:345
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:242
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:248
 #, kde-format
 msgid "Visibility:"
 msgstr "Redzamība:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, hiddenNetwork)
 #: editor/settings/ui/wificonnectionwidget.ui:361
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:243
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:250
 #, kde-format
 msgid "Hidden network"
 msgstr "Slēpts tīkls"
 
 #. i18n: ectx: property (text), widget (QLabel, securitySectionLabel)
 #: editor/settings/ui/wificonnectionwidget.ui:368
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:73
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:113
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:73
 #, kde-format
 msgid "Security"
@@ -2598,7 +2591,7 @@ msgstr "Atvērta sistēma"
 #: editor/settings/ui/wifisecurity.ui:199
 #, kde-format
 msgid "Shared Key"
-msgstr "Kopīgota atslēga"
+msgstr "Koplietota atslēga"
 
 #. i18n: ectx: property (toolTip), widget (HwAddrComboBox, macAddress)
 #: editor/settings/ui/wiredconnectionwidget.ui:40
@@ -2607,8 +2600,8 @@ msgid ""
 "This option locks this connection to the network device specified by its\n"
 "permanent MAC address entered here. Example: 00:11:22:33:44:55"
 msgstr ""
-"Šī opcija slēdz šo savienojumu ar tīkla ierīci, kas ir norādīta pēc tās\n"
-"pastāvīgās šeit ievadītās MAC adreses. Piemēram, 00:11:22:33:44:55"
+"Šī opcija piesaista šo savienojumu tīkla ierīcei, kas norādīta ar tās\n"
+"pastāvīgo MAC adresi, kuru ievadāt šeit. Piemēram, 00:11:22:33:44:55"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, clonedMacAddress)
 #: editor/settings/ui/wiredconnectionwidget.ui:67
@@ -2621,12 +2614,12 @@ msgid ""
 msgstr ""
 "Te ierakstītā MAC adrese tiks izmantota kā aparatūras adrese tīkla\n"
 "ierīcei, ar kuru darbosies šis savienojums. Šī iespēja ir pazīstama kā\n"
-"MAC klonēšana vai viltošana. Piemērs, 11:22:33:44:55"
+"MAC klonēšana vai viltošana. Piemēram, 11:22:33:44:55"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnRandomMacAddr)
 #: editor/settings/ui/wiredconnectionwidget.ui:80
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:135
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:136
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:182
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:183
 #, kde-format
 msgid "Random"
 msgstr "Nejauša"
@@ -2639,19 +2632,18 @@ msgid ""
 "packets up\n"
 "into multiple Ethernet frames"
 msgstr ""
-"Sūtīt tikai norādīta izmēra vai mazākas pakotnes, lielas pakotnes\n"
-"sadalot mazākos „Ethernet“ kadros"
+"Sūtīt tikai norādītā izmēra vai mazākas paketes, lielākas paketes\n"
+"sadalot vairākos „Ethernet“ kadros"
 
 #. i18n: ectx: property (text), widget (QLabel, speedLabel)
 #: editor/settings/ui/wiredconnectionwidget.ui:125
-#, fuzzy, kde-format
-#| msgid "Speed:"
+#, kde-format
 msgid "Speed limit:"
-msgstr "Ātrums:"
+msgstr "Ātruma ierobežojums:"
 
 #. i18n: ectx: property (text), widget (QLabel, duplexLabel)
 #: editor/settings/ui/wiredconnectionwidget.ui:132
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:154
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:201
 #, kde-format
 msgid "Duplex:"
 msgstr "Duplekss:"
@@ -2663,24 +2655,24 @@ msgid ""
 "Request that the device use the specified duplex mode. Either \"half\" or "
 "\"full\""
 msgstr ""
-"Pieprasīt, lai ierīce izmantotu noteiktu dupleksa režīmu. Vai nu „puses“ vai "
-"„pilnu“"
+"Pieprasīt, lai ierīce izmantotu norādīto dupleksa režīmu: „Pusduplekss“ vai "
+"„Pilnduplekss“"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, duplex)
 #: editor/settings/ui/wiredconnectionwidget.ui:158
 #, kde-format
 msgid "Half"
-msgstr "Puses"
+msgstr "Pusduplekss"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, duplex)
 #: editor/settings/ui/wiredconnectionwidget.ui:163
 #, kde-format
 msgid "Full"
-msgstr "Pilns"
+msgstr "Pilnduplekss"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: editor/settings/ui/wiredconnectionwidget.ui:174
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:111
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:154
 #, kde-format
 msgid "Link negotiation:"
 msgstr "Savienojuma vienošanās:"
@@ -2693,10 +2685,10 @@ msgid ""
 "will be forced without checking\n"
 "the device compatibility. If unsure, leave here “Ignore” or pick “Automatic”."
 msgstr ""
-"Ierīces savienojuma vienošanās. Izvēloties „manuāli“, tad „ātruma“ un "
-"„dupleksa“ vērtības tiks uzspiestas,\n"
-"nepārbaudot ierīces saderību. Ja nezināt atstājiet te „ignorēt“ vai atlasiet "
-"„automātiski“."
+"Ierīces savienojuma vienošanās. Ja izvēlēts „Manuāli“, „Ātruma“ un "
+"„Dupleksa“ vērtības tiks uzspiestas,\n"
+"nepārbaudot ierīces saderību. Ja šaubāties, atstājiet „Ignorēt“ vai "
+"izvēlieties „Automātiski“."
 
 #. i18n: ectx: property (text), item, widget (QComboBox, linkNegotiation)
 #: editor/settings/ui/wiredconnectionwidget.ui:192
@@ -2794,7 +2786,7 @@ msgstr "„WireGuard“ iestatījumi"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: editor/settings/ui/wireguardinterfacewidget.ui:20
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:31
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:78
 #, kde-format
 msgid "Interface"
 msgstr "Saskarne"
@@ -2837,7 +2829,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, fwmarkLabel)
 #: editor/settings/ui/wireguardinterfacewidget.ui:72
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:88
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:140
 #, kde-format
 msgid "fwmark:"
 msgstr "fwmark:"
@@ -2871,8 +2863,8 @@ msgstr ""
 "Ja nav norādīts, tad MTU tiek automātiski noteikts\n"
 "no galapunkta adreses vai sistēmas noklusējuma maršruta,\n"
 "kas parasti ir saprātīga izvēle, tomēr, lai manuāli norādītu MTU,\n"
-"kas pārrakstīs šo automātisko noteikšanu,\n"
-"varat īpaši norādīt šo vērtību."
+"kas aizstās šo automātisko noteikšanu,\n"
+"varat tieši norādīt šo vērtību."
 
 #. i18n: ectx: property (text), widget (QLabel, peerRouteLabel)
 #: editor/settings/ui/wireguardinterfacewidget.ui:108
@@ -2887,7 +2879,7 @@ msgid ""
 "Whether to automatically add routes for the AllowedIPs ranges\n"
 "of the peers."
 msgstr ""
-"Vai automātiski pievienot maršrutus pušu atļauto IP\n"
+"Vai automātiski pievienot maršrutus dalībnieku atļauto IP\n"
 "diapazoniem."
 
 #. i18n: ectx: property (text), widget (QPushButton, btnPeers)
@@ -2939,7 +2931,7 @@ msgstr ""
 "Nepieciešams.\n"
 "            Ar komatiem atdalīts IP (v4 vai v6) adrešu saraksts \n"
 "            ar CIDR maskām, no kurām ir atļauta ienākoša datplūsma \n"
-"            šim dalībniekiem un uz kuru ir virzīta no šī \n"
+"            šim dalībniekam un uz kurām ir virzīta šī \n"
 "            dalībnieka izejošā datplūsma. 0.0.0.0/0 nozīmē atbilstību \n"
 "            visām „IPv4“ adresēm, bet ::/0 nozīmē atbilstību \n"
 "            visām „IPv6“ adresēm."
@@ -2962,7 +2954,7 @@ msgid ""
 "            present, Endpoint port must also be set."
 msgstr ""
 "Nav obligāts.\n"
-"            Savienojums galapunkts. Tas var būt\n"
+"            Savienojuma galapunkts. Tas var būt\n"
 "            „IPv4“ adrese, „IPv6“ adrese vai FQDN (pilnais\n"
 "            domēna nosaukums, piemēram, „abc.com“). Ja\n"
 "            norādīts, jānorāda arī galapunkta ports."
@@ -2991,7 +2983,7 @@ msgstr ""
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:23
 #, kde-format
 msgid "Preshared key:"
-msgstr "Iepriekš kopīgota atslēga:"
+msgstr "Iepriekš koplietota atslēga:"
 
 #. i18n: ectx: property (toolTip), widget (PasswordField, presharedKeyLineEdit)
 #: editor/settings/ui/wireguardpeerwidget.ui:102
@@ -3004,17 +2996,18 @@ msgid ""
 "            public-key cryptography, for post-quantum resistance."
 msgstr ""
 "Nav obligāts.\n"
-"            „Base64“ iepriekš kopīgota atslslēga, ko ir ģenerējis\n"
-"            „wg genpsk“. Šī opcija pievienot papildu simetriskas\n"
-"            atslēgas kriptogrāfijas līmeni, ko izmantot kopā ar jau\n"
-"            pastāvošo kriptogrāfiju, nodrošinot kvantu datoru ēras drošību."
+"            „Base64“ iepriekš koplietota atslēga, ko ir ģenerējis\n"
+"            „wg genpsk“. Šī opcija pievieno papildu simetriskas\n"
+"            atslēgas kriptogrāfijas slāni, ko izmanto kopā ar jau\n"
+"            esošo publiskās atslēgas kriptogrāfiju, nodrošinot drošību pret "
+"kvantu datoriem."
 
 #. i18n: ectx: property (text), widget (QLabel, keepaliveLabel)
 #: editor/settings/ui/wireguardpeerwidget.ui:109
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:24
 #, kde-format
 msgid "Persistent keepalive:"
-msgstr "Uzstājīgs „turēt dzīvu“:"
+msgstr "Pastāvīgs „turēt dzīvu“ intervāls:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, keepaliveLineEdit)
 #: editor/settings/ui/wireguardpeerwidget.ui:127
@@ -3035,15 +3028,16 @@ msgid ""
 msgstr ""
 "Nav obligāts.\n"
 "            Sekunžu intervāls starp 1 un 65535 (ieskaitot), kas\n"
-"            norāda, cik bieži nosūtīt autentificētu tukšu pakotni\n"
-"            dalībniekam, lai ugunsmūra vai NAT kartēšanas\n"
-"            stāvokli paturēt derīgu. Piemēram, ja saskarne reti\n"
+"            norāda, cik bieži nosūtīt autentificētu tukšu paketi\n"
+"            dalībniekam, lai stāvokli saglabājoša ugunsmūra vai NAT "
+"kartēšana\n"
+"            pastāvīgi saglabātos derīga. Piemēram, ja saskarne ļoti reti\n"
 "            nosūta datus, bet var jebkurā brīdī saņemt datus no\n"
-"            cita dalībnieka un atrodas aiz NAT, saskarnei var būt\n"
-"            noderīgs 25 sekunžu „paturēt dzīvu“ intervāls. Ja tas\n"
-"            ir iestatīts uz 0 vai „izslēgts“, tad šī opcija nedarbojas.\n"
-"            Pēc noklusējuma vai ja nav norādīts, šī opcijas ir\n"
-"            izslēgta. Lielākajai lietotāju daļai šo norādīt nav\n"
+"            dalībnieka un atrodas aiz NAT, saskarnei var būt\n"
+"            noderīgs 25 sekunžu „turēt dzīvu“ intervāls. Ja tas\n"
+"            ir iestatīts uz 0 vai „off“, šī opcija ir izslēgta.\n"
+"            Pēc noklusējuma vai ja nav norādīts, šī opcija ir\n"
+"            izslēgta. Lielākajai daļai lietotāju tas nav\n"
 "            nepieciešams."
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab)
@@ -3264,7 +3258,7 @@ msgstr "Gatavojas savienoties"
 #, kde-format
 msgctxt "description of configuring hardware network interface state"
 msgid "Configuring interface"
-msgstr "Konfigurēt saskarni"
+msgstr "Konfigurē saskarni"
 
 #: editor/uiutils.cpp:304
 #, kde-format
@@ -3619,7 +3613,7 @@ msgstr "Jebkāds"
 #, kde-format
 msgctxt "possible SIM lock reason"
 msgid "Modem is unlocked."
-msgstr "Modems ir atslēgts."
+msgstr "Modems ir atbloķēts."
 
 #: editor/uiutils.cpp:534
 #, kde-format
@@ -3715,7 +3709,7 @@ msgstr "Modems pieprasa tīkla apakškopas PUK kodu."
 #, kde-format
 msgctxt "possible SIM lock reason"
 msgid "Lock reason unknown."
-msgstr "Slēgšanas iemesls nav zināms."
+msgstr "Bloķēšanas iemesls nav zināms."
 
 #: editor/uiutils.cpp:588
 #, kde-format
@@ -3870,7 +3864,7 @@ msgid ""
 "Channel: %4"
 msgstr ""
 "%1 (%2%)\n"
-"Frekvence: %3 Mhz\n"
+"Frekvence: %3 MHz\n"
 "Kanāls: %4"
 
 #: editor/widgets/ipv4routeswidget.cpp:31
@@ -3945,7 +3939,7 @@ msgstr ""
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "You will need the following information:"
-msgstr "Ievadiet šo informāciju:"
+msgstr "Jums būs nepieciešama šāda informācija:"
 
 #: editor/widgets/mobileconnectionwizard.cpp:248
 #, kde-format
@@ -3957,21 +3951,21 @@ msgstr "Jūsu platjoslas operatora nosaukums"
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Your broadband billing plan name"
-msgstr "Jūsu platjoslas rēķina plāna nosaukums"
+msgstr "Jūsu platjoslas tarifu plāna nosaukums"
 
 #: editor/widgets/mobileconnectionwizard.cpp:250
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "(in some cases) Your broadband billing plan APN (Access Point Name)"
 msgstr ""
-"(dažos gadījumos) Jūsu platjoslas rēķina plāna APN (piekļuves punkta "
+"(dažos gadījumos) jūsu platjoslas tarifu plāna APN (piekļuves punkta "
 "nosaukums)"
 
 #: editor/widgets/mobileconnectionwizard.cpp:254
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Create a connection for &this mobile broadband device:"
-msgstr "&Izveidot savienojumu šai mobilajai platjoslas ierīce:"
+msgstr "&Izveidot savienojumu šai mobilās platjoslas ierīcei:"
 
 #: editor/widgets/mobileconnectionwizard.cpp:258
 #: editor/widgets/mobileconnectionwizard.cpp:385
@@ -4039,7 +4033,7 @@ msgstr "Nevaru atrast savu operatoru un vēlos to ierakstīt &manuāli:"
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Choose your Billing Plan"
-msgstr "Izvēlieties rēķina plānu"
+msgstr "Izvēlieties tarifu plānu"
 
 #: editor/widgets/mobileconnectionwizard.cpp:480
 #, kde-format
@@ -4051,7 +4045,7 @@ msgstr "&Atlasiet savu plānu:"
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Selected plan &APN (Access Point Name):"
-msgstr "Atlasiet plāna &APN (piekļuves punkta nosaukumu):"
+msgstr "Atlasītā plāna &APN (piekļuves punkta nosaukums):"
 
 #: editor/widgets/mobileconnectionwizard.cpp:500
 #, kde-format
@@ -4062,10 +4056,10 @@ msgid ""
 "\n"
 "If you are unsure of your plan please ask your provider for your plan's APN."
 msgstr ""
-"Uzmanību: nepareiza plāna norādīšana var novest pie rēķina aprēķināšanas "
-"problēmām jūsu platjoslas kontam vai liegt savienojumu.\n"
+"Brīdinājums: nepareiza plāna izvēle var radīt rēķinu problēmas jūsu "
+"platjoslas kontā vai liegt savienojumu.\n"
 "\n"
-"Ja nezināt par savu plānu, lūdziet savam operatoram plāna APN."
+"Ja šaubāties par savu plānu, jautājiet operatoram sava plāna APN."
 
 #: editor/widgets/mobileconnectionwizard.cpp:540
 #, kde-format
@@ -4128,7 +4122,7 @@ msgid ""
 msgstr ""
 "%1 (%2%)\n"
 "Drošība: %3\n"
-"Frekvence: %4 Mhz"
+"Frekvence: %4 MHz"
 
 #: editor/widgets/ssidcombobox.cpp:152
 #, kde-format
@@ -4139,7 +4133,7 @@ msgid ""
 msgstr ""
 "%1 (%2%)\n"
 "Drošība: nedrošs\n"
-"Frekvence: %3 Mhz"
+"Frekvence: %3 MHz"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: editor/widgets/ui/advancedpermissionswidget.ui:33
@@ -4153,7 +4147,7 @@ msgstr "Pieejamie lietotāji"
 #: editor/widgets/ui/advancedpermissionswidget.ui:213
 #, kde-format
 msgid "Real Name"
-msgstr "Īstais nosaukums"
+msgstr "Īstais vārds"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, availUsers)
 #. i18n: ectx: property (text), widget (QTreeWidget, currentUsers)
@@ -4263,31 +4257,29 @@ msgctxt "@title:window"
 msgid "Configuration"
 msgstr "Konfigurācija"
 
-#: editorqml/qml/ConfigurationDialog.qml:42
+#: editorqml/qml/ConfigurationDialog.qml:51
 #, kde-format
 msgid "Ask for PIN on modem detection"
 msgstr "Atrodot modemu, jautāt PIN"
 
-#: editorqml/qml/ConfigurationDialog.qml:49
+#: editorqml/qml/ConfigurationDialog.qml:60
 #, kde-format
 msgid "Show virtual connections"
 msgstr "Rādīt virtuālos savienojumus"
 
-#: editorqml/qml/ConfigurationDialog.qml:55
+#: editorqml/qml/ConfigurationDialog.qml:68
 #, kde-format
 msgid "Create new connections as system connections"
 msgstr "Izveidot jaunus savienojumus kā sistēmas savienojumus"
 
 #: editorqml/qml/CreateConnectionDialog.qml:20
-#, fuzzy, kde-format
-#| msgid "New Connection (%1)"
+#, kde-format
 msgctxt "@title:window"
 msgid "New Connection"
-msgstr "Jauns savienojums (%1)"
+msgstr "Jauns savienojums"
 
-#: editorqml/qml/CreateConnectionDialog.qml:84
-#, fuzzy, kde-format
-#| msgid "Connection name:"
+#: editorqml/qml/CreateConnectionDialog.qml:88
+#, kde-format
 msgctxt "@label"
 msgid "Connection name:"
 msgstr "Savienojuma nosaukums:"
@@ -4295,15 +4287,13 @@ msgstr "Savienojuma nosaukums:"
 #: editorqml/qml/dialogs/VpnPage.qml:28 editorqml/qml/dialogs/WiredPage.qml:23
 #: editorqml/qml/dialogs/WireGuardPage.qml:24
 #: editorqml/qml/dialogs/WirelessPage.qml:23
-#, fuzzy, kde-format
-#| msgid "General"
+#, kde-format
 msgctxt "@title"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: editorqml/qml/dialogs/VpnPage.qml:32
-#, fuzzy, kde-format
-#| msgid "VPN"
+#, kde-format
 msgctxt "@title"
 msgid "VPN"
 msgstr "VPN"
@@ -4311,8 +4301,7 @@ msgstr "VPN"
 #: editorqml/qml/dialogs/VpnPage.qml:35 editorqml/qml/dialogs/WiredPage.qml:32
 #: editorqml/qml/dialogs/WireGuardPage.qml:30
 #: editorqml/qml/dialogs/WirelessPage.qml:32
-#, fuzzy, kde-format
-#| msgid "IPv4"
+#, kde-format
 msgctxt "@title"
 msgid "IPv4"
 msgstr "IPv4"
@@ -4320,130 +4309,113 @@ msgstr "IPv4"
 #: editorqml/qml/dialogs/VpnPage.qml:39 editorqml/qml/dialogs/WiredPage.qml:35
 #: editorqml/qml/dialogs/WireGuardPage.qml:33
 #: editorqml/qml/dialogs/WirelessPage.qml:35
-#, fuzzy, kde-format
-#| msgid "IPv6"
+#, kde-format
 msgctxt "@title"
 msgid "IPv6"
 msgstr "IPv6"
 
 #: editorqml/qml/dialogs/WiredPage.qml:26
-#, fuzzy, kde-format
-#| msgid "Wired"
+#, kde-format
 msgctxt "@title"
 msgid "Wired"
 msgstr "Vadu"
 
 #: editorqml/qml/dialogs/WiredPage.qml:29
-#, fuzzy, kde-format
-#| msgid "802.1x Security"
+#, kde-format
 msgctxt "@title"
 msgid "802.1x Security"
 msgstr "802.1x drošība"
 
 #: editorqml/qml/dialogs/WireGuardPage.qml:27
-#, fuzzy, kde-format
-#| msgid "WireGuard"
+#, kde-format
 msgctxt "@title"
 msgid "WireGuard"
 msgstr "WireGuard"
 
 #: editorqml/qml/dialogs/WirelessPage.qml:26
-#, fuzzy, kde-format
-#| msgid "Wi-Fi"
+#, kde-format
 msgctxt "@title"
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
 #: editorqml/qml/dialogs/WirelessPage.qml:29
-#, fuzzy, kde-format
-#| msgid "Wi-Fi Security"
+#, kde-format
 msgctxt "@title"
 msgid "Wi-Fi Security"
 msgstr "„Wi-Fi“ drošība"
 
 #: editorqml/qml/generalSettings/AdvancedPermissionsDialog.qml:18
-#, fuzzy, kde-format
-#| msgid "Allowed Users"
+#, kde-format
 msgctxt "@title:window"
 msgid "Allowed Users"
 msgstr "Atļautie lietotāji"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:131
+#: editorqml/qml/generalSettings/GeneralSettings.qml:139
 #, kde-format
 msgctxt "@item metered mode"
 msgid "Automatic"
 msgstr "Automātiski"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:131
-#, fuzzy, kde-format
-#| msgid "Yes"
+#: editorqml/qml/generalSettings/GeneralSettings.qml:139
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Yes"
 msgstr "Jā"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:131
-#, fuzzy, kde-format
-#| msgid "No"
+#: editorqml/qml/generalSettings/GeneralSettings.qml:139
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "No"
 msgstr "Nē"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:142
-#, fuzzy, kde-format
-#| msgid "Default"
+#: editorqml/qml/generalSettings/GeneralSettings.qml:152
+#, kde-format
 msgctxt "@item DNS over TLS mode"
 msgid "Default"
 msgstr "Noklusējums"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:143
-#, fuzzy, kde-format
-#| msgid "No"
+#: editorqml/qml/generalSettings/GeneralSettings.qml:153
+#, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "No"
 msgstr "Nē"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:144
+#: editorqml/qml/generalSettings/GeneralSettings.qml:154
 #, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "Opportunistic"
-msgstr ""
+msgstr "Ja iespējams"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:145
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 route metric"
-#| msgid "Metric"
+#: editorqml/qml/generalSettings/GeneralSettings.qml:155
+#, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "Strict"
-msgstr "Metrika"
+msgstr "Stingrs"
 
 #: editorqml/qml/ipv4/IPv4Advance.qml:18
-#, fuzzy, kde-format
-#| msgid "Advanced IP settings"
+#, kde-format
 msgctxt "@title:window"
 msgid "Advanced IPv4 Settings"
-msgstr "Papildu IP iestatījumi"
+msgstr "Papildu IPv4 iestatījumi"
 
 #: editorqml/qml/ipv4/IPv4Advance.qml:45
 #, kde-format
 msgid "DHCP:"
-msgstr ""
+msgstr "DHCP:"
 
 #: editorqml/qml/ipv4/IPv4Advance.qml:46
-#, fuzzy, kde-format
-#| msgid "Send hostname:"
+#, kde-format
 msgid "Send hostname to DHCP server"
-msgstr "Nosūtīt resursdatora nosaukumu:"
+msgstr "Nosūtīt resursdatora nosaukumu DHCP serverim"
 
 #: editorqml/qml/ipv4/IPv4Advance.qml:76 editorqml/qml/ipv4/IPv4Advance.qml:83
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item DAD timeout left to NetworkManager"
 msgid "Default"
 msgstr "Noklusējums"
 
 #: editorqml/qml/ipv4/IPv4Advance.qml:78 editorqml/qml/ipv4/IPv4Advance.qml:85
-#, fuzzy, kde-format
-#| msgid "Disabled"
+#, kde-format
 msgctxt "@item duplicate address detection turned off"
 msgid "Disabled"
 msgstr "Izslēgts"
@@ -4452,7 +4424,7 @@ msgstr "Izslēgts"
 #, kde-format
 msgctxt "@item:intext duplicate address detection timeout in milliseconds"
 msgid "%1 ms"
-msgstr ""
+msgstr "%1 ms"
 
 #: editorqml/qml/ipv4/IPv4Advance.qml:94
 #, kde-format
@@ -4462,148 +4434,125 @@ msgid ""
 "\n"
 "0 disables the check, -1 lets NetworkManager decide."
 msgstr ""
+"Noildze milisekundēs, ko izmanto, lai pārbaudītu, vai tīklā nav dublētu IP "
+"adrešu.\n"
+"\n"
+"0 izslēdz pārbaudi, -1 ļauj izlemt „NetworkManager“."
 
 #: editorqml/qml/ipv4/IPv4Routes.qml:18
-#, fuzzy, kde-format
-#| msgid "Edit IPv4 Routes"
+#, kde-format
 msgctxt "@title:window"
 msgid "Edit IPv4 Routes"
 msgstr "Rediģēt „IPv4“ maršrutus"
 
 #: editorqml/qml/ipv4/IPv4Routes.qml:125
-#: editorqml/qml/ipv4/IPv4Settings.qml:254
+#: editorqml/qml/ipv4/IPv4Settings.qml:255
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "10.0.0.0"
-msgstr ""
+msgstr "10.0.0.0"
 
 #: editorqml/qml/ipv4/IPv4Routes.qml:127
-#: editorqml/qml/ipv4/IPv4Settings.qml:256
+#: editorqml/qml/ipv4/IPv4Settings.qml:257
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "255.255.255.0"
-msgstr ""
+msgstr "255.255.255.0"
 
 #: editorqml/qml/ipv4/IPv4Routes.qml:129
-#: editorqml/qml/ipv4/IPv4Settings.qml:258
+#: editorqml/qml/ipv4/IPv4Settings.qml:259
 #: editorqml/qml/ipv6/IPv6Routes.qml:133
 #: editorqml/qml/ipv6/IPv6Settings.qml:261
 #, kde-format
 msgctxt "@info:placeholder optional field"
 msgid "Optional"
-msgstr ""
+msgstr "Nav obligāts"
 
 #: editorqml/qml/ipv4/IPv4Routes.qml:170 editorqml/qml/ipv6/IPv6Routes.qml:191
-#, fuzzy, kde-format
-#| msgid "Add"
+#, kde-format
 msgctxt "@action:button Insert a row"
 msgid "Add"
 msgstr "Pievienot"
 
 #: editorqml/qml/ipv4/IPv4Routes.qml:177 editorqml/qml/ipv6/IPv6Routes.qml:198
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button Remove a selected row"
 msgid "Remove"
 msgstr "Noņemt"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:26
-#: editorqml/qml/ipv6/IPv6Settings.qml:26
-#, fuzzy, kde-format
-#| msgid "Method:"
+#: editorqml/qml/ipv4/IPv4Settings.qml:27
+#: editorqml/qml/ipv6/IPv6Settings.qml:27
+#, kde-format
 msgctxt "@label"
 msgid "Method:"
 msgstr "Metode:"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
-#, fuzzy, kde-format
-#| msgid "Automatic"
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
+#, kde-format
 msgctxt "@item:inlistbox IPv4 method"
 msgid "Automatic"
 msgstr "Automātiski"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
-#, fuzzy, kde-format
-#| msgid "Automatic (Only addresses)"
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
+#, kde-format
 msgctxt "@item:inlistbox IPv4 method"
 msgid "Automatic (Only addresses)"
 msgstr "Automātiski (tikai adreses)"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
-#, fuzzy, kde-format
-#| msgid "Link-Local"
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
+#, kde-format
 msgctxt "@item:inlistbox IPv4 method"
 msgid "Link-Local"
 msgstr "Saitēt lokāli"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
-#, fuzzy, kde-format
-#| msgid "Manual"
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
+#, kde-format
 msgctxt "@item:inlistbox like in use Manual configuration"
 msgid "Manual"
 msgstr "Manuāli"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
-#, fuzzy, kde-format
-#| msgid "Shared to other computers"
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
+#, kde-format
 msgctxt "@item:inlistbox IPv4 method"
 msgid "Shared to other computers"
 msgstr "Koplietota ar citiem datoriem"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
-#, fuzzy, kde-format
-#| msgid "Disabled"
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
+#, kde-format
 msgctxt "@item:inlistbox like in this setting is Disabled"
 msgid "Disabled"
 msgstr "Izslēgts"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:78
-#: editorqml/qml/ipv6/IPv6Settings.qml:78
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Search Domains:"
+#: editorqml/qml/ipv4/IPv4Settings.qml:83
+#: editorqml/qml/ipv6/IPv6Settings.qml:83
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Search Domains:"
-msgstr "Meklēt domēnus:"
+msgstr "Meklēšanas domēni:"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:126
-#, fuzzy, kde-format
-#| msgid ""
-#| "Use this field to specify the DHCP client ID which is a string sent to "
-#| "the DHCP server\n"
-#| "to identify the local machine that the DHCP server may use to customize "
-#| "the DHCP\n"
-#| "lease and options."
+#: editorqml/qml/ipv4/IPv4Settings.qml:134
+#, kde-format
 msgid ""
 "Use this field to specify the DHCP client ID which is a string sent to the "
 "DHCP server to identify the local machine that the DHCP server may use to "
 "customize the DHCP lease and options."
 msgstr ""
-"Lietojiet šo lauku, lai precizētu DHCP klienta ID, kas ir uz DHCP serveri "
-"nosūtāma rakstzīmju virkne\n"
-"un identificē lokālo iekārtu, ļaujot DHCP serverim pielāgot DHCP\n"
-"atsauces un opcijas."
+"Lietojiet šo lauku, lai norādītu DHCP klienta ID — rakstzīmju virkni, ko "
+"nosūta DHCP serverim, lai identificētu lokālo datoru; DHCP serveris to var "
+"izmantot, lai pielāgotu DHCP nomu un opcijas."
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:129
-#: editorqml/qml/ipv6/IPv6Settings.qml:132
-#, fuzzy, kde-format
-#| msgid "Route Metric:"
+#: editorqml/qml/ipv4/IPv4Settings.qml:139
+#: editorqml/qml/ipv6/IPv6Settings.qml:141
+#, kde-format
 msgctxt "@label"
 msgid "Route Metric:"
 msgstr "Maršruta metrika:"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:155
-#: editorqml/qml/ipv6/IPv6Settings.qml:158
-#, fuzzy, kde-format
-#| msgid ""
-#| "A score that helps choose the best path for data packets to reach their "
-#| "destination,\n"
-#| "based on factors like distance, delay, and reliability.\n"
-#| "\n"
-#| "Default value -1 means that NetworkManager gets to choose and manage the "
-#| "actual metric of the route."
+#: editorqml/qml/ipv4/IPv4Settings.qml:166
+#: editorqml/qml/ipv6/IPv6Settings.qml:168
+#, kde-format
 msgid ""
 "A score that helps choose the best path for data packets to reach their "
 "destination, based on factors like distance, delay, and reliability.\n"
@@ -4611,87 +4560,75 @@ msgid ""
 "Default value -1 means that NetworkManager gets to choose and manage the "
 "actual metric of the route."
 msgstr ""
-"Punktu skaits, kas palīdz izvēlēties labāko ceļu datu pakešu mērķa "
-"sasniegšanai,\n"
-"kam pamatā ir tādi faktori kā attālums, aizture un uzticamība.\n"
+"Punktu skaits, kas palīdz izvēlēties labāko ceļu, pa kuru datu paketes "
+"sasniedz galamērķi, balstoties uz tādiem faktoriem kā attālums, aizture un "
+"uzticamība.\n"
 "\n"
-"Noklusējuma vērtība −1 nozīmē, ka „NetworkManager“ ir tiesības izvēlēties un "
-"pārvaldīt faktisko maršruta metriku."
+"Noklusējuma vērtība −1 nozīmē, ka „NetworkManager“ pats izvēlas un pārvalda "
+"faktisko maršruta metriku."
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:162
-#: editorqml/qml/ipv6/IPv6Settings.qml:165
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 address"
-#| msgid "Address"
+#: editorqml/qml/ipv4/IPv4Settings.qml:172
+#: editorqml/qml/ipv6/IPv6Settings.qml:174
+#, kde-format
 msgctxt "@title:group"
 msgid "Addresses"
-msgstr "Adrese"
+msgstr "Adreses"
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:281
 #: editorqml/qml/ipv4/SearchDomainList.qml:85
-#: editorqml/qml/ipv6/IPv6Settings.qml:293
+#: editorqml/qml/ipv6/IPv6Settings.qml:292
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:91
 #: editorqml/qml/wifisecurity/DnsList.qml:91
-#, fuzzy, kde-format
-#| msgid "Add"
+#, kde-format
 msgctxt "@action:button Add an entry"
 msgid "Add"
 msgstr "Pievienot"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:289
+#: editorqml/qml/ipv4/IPv4Settings.qml:288
 #: editorqml/qml/ipv4/SearchDomainList.qml:99
-#: editorqml/qml/ipv6/IPv6Settings.qml:301
+#: editorqml/qml/ipv6/IPv6Settings.qml:299
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:105
 #: editorqml/qml/wifisecurity/DnsList.qml:105
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button Remove an entry"
 msgid "Remove"
 msgstr "Noņemt"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:310
-#, fuzzy, kde-format
-#| msgid ""
-#| "Allows the connection to complete if IPv4 configuration fails\n"
-#| "but IPv6 configuration succeeds"
+#: editorqml/qml/ipv4/IPv4Settings.qml:313
+#, kde-format
 msgid ""
 "Allows the connection to complete if IPv4 configuration fails but IPv6 "
 "configuration succeeds"
 msgstr ""
-"Atļauj savienojumu, ja „IPv4“ konfigurācija neizdodas,\n"
-"bet „IPv6“ konfigurācija izdodas"
+"Atļauj savienojumu, ja „IPv4“ konfigurācija neizdodas, bet „IPv6“ "
+"konfigurācija izdodas"
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:326
 #: editorqml/qml/vpn/fortisslvpn/Fortisslvpn.qml:139
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:255 editorqml/qml/vpn/pptp/Pptp.qml:82
 #: editorqml/qml/vpn/ssh/Ssh.qml:194 editorqml/qml/vpn/sstp/Sstp.qml:106
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:142
-#, fuzzy, kde-format
-#| msgid "Advanced…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Advanced…"
 msgstr "Papildu…"
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:332
-#: editorqml/qml/ipv6/IPv6Settings.qml:346
-#, fuzzy, kde-format
-#| msgid "Routes…"
+#: editorqml/qml/ipv6/IPv6Settings.qml:339
+#, kde-format
 msgctxt "@action:button"
 msgid "Routes…"
 msgstr "Maršruti…"
 
 #: editorqml/qml/ipv4/SearchDomainList.qml:16
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Search Domains:"
+#, kde-format
 msgid "Search Domains"
-msgstr "Meklēt domēnus:"
+msgstr "Meklēšanas domēni"
 
 #: editorqml/qml/ipv4/SearchDomainList.qml:107
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:113
 #: editorqml/qml/wifisecurity/DnsList.qml:113
-#, fuzzy, kde-format
-#| msgid "Move Up"
+#, kde-format
 msgctxt "@action:button Move an entry up"
 msgid "Move Up"
 msgstr "Pārvietot augšup"
@@ -4699,15 +4636,13 @@ msgstr "Pārvietot augšup"
 #: editorqml/qml/ipv4/SearchDomainList.qml:120
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:126
 #: editorqml/qml/wifisecurity/DnsList.qml:126
-#, fuzzy, kde-format
-#| msgid "Move Down"
+#, kde-format
 msgctxt "@action:button Move an entry down"
 msgid "Move Down"
 msgstr "Pārvietot lejup"
 
 #: editorqml/qml/ipv6/IPv6Routes.qml:18
-#, fuzzy, kde-format
-#| msgid "Edit IPv6 Routes"
+#, kde-format
 msgctxt "@title:window"
 msgid "Edit IPv6 Routes"
 msgstr "Rediģēt „IPv6“ maršrutus"
@@ -4716,122 +4651,100 @@ msgstr "Rediģēt „IPv6“ maršrutus"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "2001:db8::"
-msgstr ""
+msgstr "2001:db8::"
 
 #: editorqml/qml/ipv6/IPv6Routes.qml:131
 #: editorqml/qml/ipv6/IPv6Settings.qml:259
-#, fuzzy, kde-format
-#| msgid "4"
+#, kde-format
 msgctxt "@info:placeholder IPv6 prefix length"
 msgid "64"
-msgstr "4"
+msgstr "64"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
-#, fuzzy, kde-format
-#| msgid "Automatic"
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
+#, kde-format
 msgctxt "@item:inlistbox IPv6 method"
 msgid "Automatic"
 msgstr "Automātiski"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
-#, fuzzy, kde-format
-#| msgid "Automatic (Only addresses)"
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
+#, kde-format
 msgctxt "@item:inlistbox IPv6 method"
 msgid "Automatic (Only addresses)"
 msgstr "Automātiski (tikai adreses)"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
-#, fuzzy, kde-format
-#| msgid "Automatic (Only DHCP)"
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
+#, kde-format
 msgctxt "@item:inlistbox IPv6 method"
 msgid "Automatic (Only DHCP)"
 msgstr "Automātiski (tikai DHCP)"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
-#, fuzzy, kde-format
-#| msgid "Link-Local"
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
+#, kde-format
 msgctxt "@item:inlistbox IPv6 method"
 msgid "Link-Local"
 msgstr "Saitēt lokāli"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
-#, fuzzy, kde-format
-#| msgctxt "like in this setting is Disabled"
-#| msgid "Ignored"
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
+#, kde-format
 msgctxt "@item:inlistbox like in this setting is Ignored"
 msgid "Ignored"
 msgstr "Ignorēts"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:115
-#, fuzzy, kde-format
-#| msgid "Privacy:"
+#: editorqml/qml/ipv6/IPv6Settings.qml:122
+#, kde-format
 msgctxt "@label"
 msgid "Privacy:"
 msgstr "Privātums:"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:120
-#, fuzzy, kde-format
-#| msgid "Default"
+#: editorqml/qml/ipv6/IPv6Settings.qml:128
+#, kde-format
 msgctxt "@item:inlistbox IPv6 privacy extensions left to NetworkManager"
 msgid "Default"
 msgstr "Noklusējums"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:120
-#, fuzzy, kde-format
-#| msgid "Disabled"
+#: editorqml/qml/ipv6/IPv6Settings.qml:128
+#, kde-format
 msgctxt "@item:inlistbox privacy disabled"
 msgid "Disabled"
 msgstr "Izslēgts"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:120
-#, fuzzy, kde-format
-#| msgid "Enabled (prefer public address)"
+#: editorqml/qml/ipv6/IPv6Settings.qml:128
+#, kde-format
 msgctxt "@item:inlistbox IPv6 privacy extensions"
 msgid "Enabled (prefer public address)"
 msgstr "Ieslēgts (priekšroka publiskajai adresei)"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:120
-#, fuzzy, kde-format
-#| msgid "Enabled (prefer temporary addresses)"
+#: editorqml/qml/ipv6/IPv6Settings.qml:128
+#, kde-format
 msgctxt "@item:inlistbox IPv6 privacy extensions"
 msgid "Enabled (prefer temporary addresses)"
-msgstr "Ieslēgts (priekšroka pagaidu adresei)"
+msgstr "Ieslēgts (priekšroka pagaidu adresēm)"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:128
-#, fuzzy, kde-format
-#| msgid ""
-#| "Configure IPv6 Privacy Extensions for SLAAC, described in RFC4941. If "
-#| "enabled, it makes the kernel generate\n"
-#| "a temporary IPv6 address in addition to the public one generated from MAC "
-#| "address via modified EUI-64."
+#: editorqml/qml/ipv6/IPv6Settings.qml:136
+#, kde-format
 msgid ""
 "Configure IPv6 Privacy Extensions for SLAAC, described in RFC4941. If "
 "enabled, it makes the kernel generate a temporary IPv6 address in addition "
 "to the public one generated from MAC address via modified EUI-64."
 msgstr ""
-"Konfigurēt IPv6 SLAAC privātuma paplašinājumu, kas ir aprakstīts RFC4941. Ja "
-"ieslēgts, kodols ģenerēs\n"
-"pagaidu IPv6 adresi papildu publiskajai adresei no MAC adreses, izmantojot "
-"modificētu EUI-64."
+"Konfigurēt IPv6 SLAAC privātuma paplašinājumus, kas aprakstīti RFC4941. Ja "
+"ieslēgts, kodols papildus publiskajai adresei, kas ģenerēta no MAC adreses "
+"ar modificētu EUI-64, ģenerēs pagaidu IPv6 adresi."
 
 #: editorqml/qml/ipv6/IPv6Settings.qml:257
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "2001:db8::1"
-msgstr ""
+msgstr "2001:db8::1"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:330
-#, fuzzy, kde-format
-#| msgid ""
-#| "When connecting to IPv4-capable networks, allows the connection to "
-#| "complete if\n"
-#| "IPv6 configuration fails but IPv4 configuration succeeds"
+#: editorqml/qml/ipv6/IPv6Settings.qml:326
+#, kde-format
 msgid ""
 "When connecting to IPv4-capable networks, allows the connection to complete "
 "if IPv6 configuration fails but IPv4 configuration succeeds"
 msgstr ""
-"Savienojoties ar „IPv4“ spējīgiem tīkliem, ļauj savienoties, ja\n"
-"„IPv6“ konfigurācija neizdodas, bet „IPv4“ konfigurācijas izdodas"
+"Savienojoties ar „IPv4“ spējīgiem tīkliem, ļauj savienoties, ja „IPv6“ "
+"konfigurācija neizdodas, bet „IPv4“ konfigurācija izdodas"
 
 #: editorqml/qml/PasswordField.qml:107
 #, kde-format
@@ -4847,7 +4760,7 @@ msgstr "Nav pieprasīts"
 #, kde-format
 msgctxt "@action:button Connect to network"
 msgid "Connect"
-msgstr "Savienots"
+msgstr "Savienoties"
 
 #: editorqml/qml/PasswordPromptDialog.qml:31
 #, kde-format
@@ -4859,7 +4772,7 @@ msgstr "Atcelt"
 #, kde-format
 msgctxt "@title:window"
 msgid "Enter Password"
-msgstr "Ievadiet paroli:"
+msgstr "Ievadiet paroli"
 
 #: editorqml/qml/PasswordPromptDialog.qml:43
 #, kde-format
@@ -4887,22 +4800,19 @@ msgstr "Paroles garumam jābūt starp 8 un 64 rakstzīmēm"
 #: editorqml/qml/vpn/ssh/Ssh.qml:34 editorqml/qml/vpn/sstp/Sstp.qml:30
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:45
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:25
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 gateway"
-#| msgid "Gateway"
+#, kde-format
 msgid "Gateway:"
-msgstr "Vārteja"
+msgstr "Vārteja:"
 
 #: editorqml/qml/vpn/fortisslvpn/Fortisslvpn.qml:33
 #, kde-format
 msgid "SSLVPN server IP or name."
-msgstr ""
+msgstr "SSLVPN servera IP vai nosaukums."
 
 #: editorqml/qml/vpn/fortisslvpn/Fortisslvpn.qml:47
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:78
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:37
-#, fuzzy, kde-format
-#| msgid "Username:"
+#, kde-format
 msgid "User name:"
 msgstr "Lietotājvārds:"
 
@@ -4912,13 +4822,13 @@ msgstr "Lietotājvārds:"
 msgid ""
 "Set the name used for authenticating the local system to the peer to <name>."
 msgstr ""
+"Iestatīt nosaukumu lokālās sistēmas autentifikācijai ar otru pusi uz <name>."
 
 #: editorqml/qml/vpn/fortisslvpn/Fortisslvpn.qml:77
 #: editorqml/qml/vpn/l2tp/L2tp.qml:106 editorqml/qml/vpn/l2tp/L2tpIpsec.qml:93
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:57
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:61 editorqml/qml/vpn/sstp/Sstp.qml:59
-#, fuzzy, kde-format
-#| msgid "CA certificate:"
+#, kde-format
 msgid "CA Certificate:"
 msgstr "CA sertifikāts:"
 
@@ -4926,82 +4836,78 @@ msgstr "CA sertifikāts:"
 #: editorqml/qml/vpn/l2tp/L2tp.qml:130
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:193
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:85
-#, fuzzy, kde-format
-#| msgid "User certificate:"
+#, kde-format
 msgid "User Certificate:"
 msgstr "Lietotāja sertifikāts:"
 
 #: editorqml/qml/vpn/fortisslvpn/Fortisslvpn.qml:113
-#, fuzzy, kde-format
-#| msgid "Username:"
+#, kde-format
 msgid "User Key:"
-msgstr "Lietotājvārds:"
+msgstr "Lietotāja atslēga:"
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:40
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:75
 #, kde-format
 msgid "Use a One-Time Password"
-msgstr ""
-
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:42
-#, fuzzy, kde-format
-#| msgid "Ask for this password every time"
-msgid "Ask for a one-time password every time this connection is activated."
-msgstr "Jautāt paroli katru reizi"
-
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:53
-#, kde-format
-msgid "2FA"
-msgstr ""
-
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:55
-#, kde-format
-msgid "Use two-factor authentication. This supersedes the one-time password."
-msgstr ""
-
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:64
-#, fuzzy, kde-format
-#| msgid "Real Name"
-msgid "Realm:"
-msgstr "Īstais nosaukums"
+msgstr "Lietot vienreizējo paroli"
 
 #: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:77
-#, fuzzy, kde-format
-#| msgid "User certificate:"
+#, kde-format
+msgid "Ask for a one-time password every time this connection is activated."
+msgstr ""
+"Prasīt vienreizējo paroli katru reizi, kad šis savienojums tiek aktivēts."
+
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:90
+#, kde-format
+msgid "2FA"
+msgstr "2FA"
+
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:92
+#, kde-format
+msgid "Use two-factor authentication. This supersedes the one-time password."
+msgstr "Lietot divfaktoru autentifikāciju. Tā aizstāj vienreizējo paroli."
+
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:102
+#, kde-format
+msgid "Realm:"
+msgstr "Sfēra:"
+
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:116
+#, kde-format
 msgid "Trusted certificate:"
-msgstr "Lietotāja sertifikāts:"
+msgstr "Uzticams sertifikāts:"
 
 #: editorqml/qml/vpn/fortisslvpn/FortisslvpnAuth.qml:36
 #, kde-format
 msgid "Token:"
-msgstr ""
+msgstr "Marķieris:"
 
 #: editorqml/qml/vpn/iodine/Iodine.qml:24
-#, fuzzy, kde-format
-#| msgid "Domain:"
+#, kde-format
 msgid "Toplevel Domain:"
-msgstr "Domēns:"
+msgstr "Augšējā līmeņa domēns:"
 
 #: editorqml/qml/vpn/iodine/Iodine.qml:27
 #, kde-format
 msgid "The domain the iodine server is authoritative for."
-msgstr ""
+msgstr "Domēns, kuram iodine serveris ir autoritatīvs."
 
 #: editorqml/qml/vpn/iodine/Iodine.qml:36
-#, fuzzy, kde-format
-#| msgid "DNS Servers:"
+#, kde-format
 msgid "Nameserver:"
-msgstr "DNS serveri:"
+msgstr "Nosaukumu serveris:"
 
 #: editorqml/qml/vpn/iodine/Iodine.qml:39
 #, kde-format
 msgid ""
 "Nameserver to use for the tunnel. Leave empty to use the system default."
 msgstr ""
+"Tunelim izmantojamais nosaukumu serveris. Atstājiet tukšu, lai izmantotu "
+"sistēmas noklusējuma serveri."
 
 #: editorqml/qml/vpn/iodine/Iodine.qml:65
 #, kde-format
 msgid "Fragment Size:"
-msgstr ""
+msgstr "Fragmenta izmērs:"
 
 #: editorqml/qml/vpn/iodine/Iodine.qml:67
 #, kde-format
@@ -5009,67 +4915,62 @@ msgid ""
 "Maximum size of the upstream DNS fragments, in bytes. Automatic lets iodine "
 "probe for it."
 msgstr ""
+"Serverim sūtāmo DNS fragmentu maksimālais izmērs baitos. „Automātiski“ ļauj "
+"iodine to noteikt pašam."
 
 #: editorqml/qml/vpn/iodine/Iodine.qml:74
 #: editorqml/qml/vpn/iodine/Iodine.qml:75
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:80
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:81
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:107
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:108
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:131
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:132
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:160
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:161
 #, kde-format
 msgid "Automatic"
 msgstr "Automātiski"
 
 #: editorqml/qml/vpn/iodine/Iodine.qml:74
-#, fuzzy, kde-format
-#| msgctxt "@item:intext MTU size, %1 is the number of bytes"
-#| msgid "%1 bytes"
+#, kde-format
 msgid "%1 byte"
 msgid_plural "%1 bytes"
-msgstr[0] "%1 baiti"
+msgstr[0] "%1 baits"
 msgstr[1] "%1 baiti"
-msgstr[2] "%1 baiti"
+msgstr[2] "%1 baitu"
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:33
 #, kde-format
 msgid "L2TP server IP or name."
-msgstr ""
+msgstr "L2TP servera IP vai nosaukums."
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:42
-#, fuzzy, kde-format
-#| msgid "Authentication:"
+#, kde-format
 msgid "Authentication type:"
-msgstr "Autentifikācija:"
+msgstr "Autentifikācijas tips:"
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:45 editorqml/qml/vpn/l2tp/L2tpIpsec.qml:82
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:50
-#, fuzzy, kde-format
-#| msgid "Inner authentication:"
+#, kde-format
 msgid "Select an authentication mode."
-msgstr "Iekšējā autentifikācija:"
+msgstr "Izvēlieties autentifikācijas režīmu."
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:49 editorqml/qml/vpn/openvpn/Openvpn.qml:54
 #: editorqml/qml/vpn/ssh/Ssh.qml:143
-#, fuzzy, kde-format
-#| msgid "Password:"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Password"
-msgstr "Parole:"
+msgstr "Parole"
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:49 editorqml/qml/vpn/l2tp/L2tpIpsec.qml:86
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:54
-#, fuzzy, kde-format
-#| msgid "CA certificate:"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Certificates (TLS)"
-msgstr "CA sertifikāts:"
+msgstr "Sertifikāti (TLS)"
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:92 editorqml/qml/vpn/pptp/Pptp.qml:66
 #: editorqml/qml/vpn/sstp/Sstp.qml:51
-#, fuzzy, kde-format
-#| msgid "Domain:"
+#, kde-format
 msgid "NT Domain:"
-msgstr "Domēns:"
+msgstr "NT domēns:"
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:97
 #, kde-format
@@ -5077,136 +4978,125 @@ msgid ""
 "Append the domain name <domain> to the local host name for authentication "
 "purposes."
 msgstr ""
+"Autentifikācijas nolūkos pievienot domēna nosaukumu <domain> lokālā "
+"resursdatora nosaukumam."
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:115 editorqml/qml/vpn/l2tp/L2tpIpsec.qml:102
 #, kde-format
 msgid ""
 "Certificate authority (CA) file in .pem, .der, .crt, .cer or .p12 formats."
 msgstr ""
+"Sertificēšanas iestādes (CA) datne .pem, .der, .crt, .cer vai .p12 formātā."
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:139
 #, kde-format
 msgid "Certificate in .pem, .der, .crt, .cer or .p12 formats."
-msgstr ""
+msgstr "Sertifikāts .pem, .der, .crt, .cer vai .p12 formātā."
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:154 editorqml/qml/vpn/l2tp/L2tpIpsec.qml:141
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:109
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:48
-#, fuzzy, kde-format
-#| msgid "Private key:"
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:95
+#, kde-format
 msgid "Private Key:"
 msgstr "Privātā atslēga:"
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:163 editorqml/qml/vpn/l2tp/L2tpIpsec.qml:150
 #, kde-format
 msgid "Private key in .pem, .der, .key, .pk8 or .p12 formats."
-msgstr ""
+msgstr "Privātā atslēga .pem, .der, .key, .pk8 vai .p12 formātā."
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:183 editorqml/qml/vpn/l2tp/L2tpIpsec.qml:188
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:236
-#, fuzzy, kde-format
-#| msgid "Private key password:"
+#, kde-format
 msgid "Private Key Password:"
 msgstr "Privātās atslēgas parole:"
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:200
 #, kde-format
 msgid "Use L2TP ephemeral source port"
-msgstr ""
+msgstr "Izmantot L2TP īstermiņa avota portu"
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:216
-#, fuzzy, kde-format
-#| msgid "WireGuard Settings"
+#, kde-format
 msgctxt "@action:button"
 msgid "IPsec Settings…"
-msgstr "„WireGuard“ iestatījumi"
+msgstr "„IPsec“ iestatījumi…"
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:220
 #, kde-format
 msgid "No IPsec daemon (libreswan or strongSwan) was found."
-msgstr ""
+msgstr "Nav atrasts neviens „IPsec“ dēmons (libreswan vai strongSwan)."
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:228
 #, kde-format
 msgctxt "@action:button"
 msgid "PPP Settings…"
-msgstr ""
+msgstr "PPP iestatījumi…"
 
 #: editorqml/qml/vpn/l2tp/L2tpAuth.qml:24
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:164
 #: editorqml/qml/vpn/vpnc/VpncAuth.qml:25
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Enter Password"
+#, kde-format
 msgid "User Password:"
-msgstr "Ievadiet paroli:"
+msgstr "Lietotāja parole:"
 
 #: editorqml/qml/vpn/l2tp/L2tpAuth.qml:35
-#, fuzzy, kde-format
-#| msgid "User certificate:"
+#, kde-format
 msgid "User Certificate Password:"
-msgstr "Lietotāja sertifikāts:"
+msgstr "Lietotāja sertifikāta parole:"
 
 #: editorqml/qml/vpn/l2tp/L2tpAuth.qml:46
-#, fuzzy, kde-format
-#| msgid "User certificate:"
+#, kde-format
 msgid "Machine Certificate Password:"
-msgstr "Lietotāja sertifikāts:"
+msgstr "Mašīnas sertifikāta parole:"
 
 #: editorqml/qml/vpn/l2tp/L2tpAuth.qml:57
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:171
-#, fuzzy, kde-format
-#| msgid "Preshared key:"
+#, kde-format
 msgid "Pre-shared Key:"
-msgstr "Iepriekš kopīgota atslēga:"
+msgstr "Iepriekš koplietota atslēga:"
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:60
 #, kde-format
 msgid "Enable IPsec tunnel to L2TP host"
-msgstr ""
+msgstr "Ieslēgt „IPsec“ tuneli uz L2TP resursdatoru"
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:74
-#, fuzzy, kde-format
-#| msgid "Authentication"
+#, kde-format
 msgid "Machine Authentication"
-msgstr "Autentifikācija"
+msgstr "Mašīnas autentifikācija"
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:79 editorqml/qml/vpn/ssh/Ssh.qml:140
-#, fuzzy, kde-format
-#| msgid "Type"
+#, kde-format
 msgid "Type:"
-msgstr "Tips"
+msgstr "Tips:"
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:86
-#, fuzzy, kde-format
-#| msgid "Preshared key:"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Pre-shared Key (PSK)"
-msgstr "Iepriekš kopīgota atslēga:"
+msgstr "Iepriekš koplietota atslēga (PSK)"
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:117
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:157
-#, fuzzy, kde-format
-#| msgid "User certificate:"
+#, kde-format
 msgid "Machine Certificate:"
-msgstr "Lietotāja sertifikāts:"
+msgstr "Mašīnas sertifikāts:"
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:126
-#, fuzzy, kde-format
-#| msgid "CA certificate:"
+#, kde-format
 msgid "Certificate in .pem, .der or .p12 formats."
-msgstr "CA sertifikāts:"
+msgstr "Sertifikāts .pem, .der vai .p12 formātā."
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:189
 #, kde-format
 msgid "Password for private key or PKCS#12 certificate."
-msgstr ""
+msgstr "Privātās atslēgas vai PKCS#12 sertifikāta parole."
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:213
-#, fuzzy, kde-format
-#| msgid "IPv4 Address"
+#, kde-format
 msgid "Remote ID:"
-msgstr "IPv4 adrese"
+msgstr "Attālais ID:"
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:216
 #, kde-format
@@ -5216,11 +5106,16 @@ msgid ""
 "by strongSwan, Libreswan, Openswan and FreeS/WAN. See strongSwan or "
 "Libreswan documentation for leftid/rightid syntax and identity parsing."
 msgstr ""
+"Nav obligāts. Kā autentifikācijas nolūkos tiks identificēts „IPsec“ "
+"serveris. Reizēm saukts par „Peer ID“ vai „Gateway ID“, tāpat arī "
+"„strongSwan“, „Libreswan“, „Openswan“ un „FreeS/WAN“ to dēvē par „rightid“. "
+"„leftid“/„rightid“ sintaksi un identitātes parsēšanu skatiet „strongSwan“ "
+"vai „Libreswan“ dokumentācijā."
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:225
 #, kde-format
 msgid "Phase1 Algorithms:"
-msgstr ""
+msgstr "Pirmās fāzes algoritmi:"
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:228
 #, kde-format
@@ -5228,11 +5123,13 @@ msgid ""
 "Optional. A list of proposals for IKE - Main Mode. The format is “enc-integ-"
 "group,enc-integ-group, …”."
 msgstr ""
+"Nav obligāts. IKE priekšlikumu saraksts — pamata režīms (Main Mode). Formāts "
+"ir „enc-integ-group,enc-integ-group, …“."
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:237
 #, kde-format
 msgid "Phase2 Algorithms:"
-msgstr ""
+msgstr "Otrās fāzes algoritmi:"
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:240
 #, kde-format
@@ -5240,11 +5137,13 @@ msgid ""
 "Optional. A list of proposals for ESP - Quick Mode. The format is “enc-integ,"
 "enc-integ, …”."
 msgstr ""
+"Nav obligāts. ESP priekšlikumu saraksts — ātrais režīms (Quick Mode). "
+"Formāts ir „enc-integ,enc-integ, …“."
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:249
 #, kde-format
 msgid "Phase1 Lifetime:"
-msgstr ""
+msgstr "Pirmās fāzes mūža ilgums:"
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:251
 #, kde-format
@@ -5252,11 +5151,12 @@ msgid ""
 "How long the keying channel of a connection should last before being "
 "renegotiated."
 msgstr ""
+"Cik ilgi savienojuma atslēgu kanāls darbojas, līdz par to atkal jāvienojas."
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:269
 #, kde-format
 msgid "Phase2 Lifetime:"
-msgstr ""
+msgstr "Otrās fāzes mūža ilgums:"
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:271
 #, kde-format
@@ -5265,12 +5165,15 @@ msgid ""
 "authentication keys for user packets) should last, from successful "
 "negotiation to expiry."
 msgstr ""
+"Cik ilgi darbojas konkrēta savienojuma instance (lietotāja pakešu šifrēšanas/"
+"autentifikācijas atslēgu kopa) — no veiksmīgas vienošanās līdz derīguma "
+"beigām."
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:291
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:205
 #, kde-format
 msgid "Enforce UDP encapsulation"
-msgstr ""
+msgstr "Piespiest UDP iekapsulēšanu"
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:293
 #, kde-format
@@ -5278,13 +5181,14 @@ msgid ""
 "Some firewalls block ESP traffic. Enforcing UDP encapsulation even if no NAT "
 "situation is detected might help in such cases."
 msgstr ""
+"Atsevišķi ugunsmūri bloķē ESP datplūsmu. Šādos gadījumos var palīdzēt UDP "
+"iekapsulēšanas piespiešana pat tad, ja NAT situācija nav konstatēta."
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:304
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:214
-#, fuzzy, kde-format
-#| msgid "Use TCP header compression"
+#, kde-format
 msgid "Use IP compression"
-msgstr "Izmantot TCP galvenes saspiešanu"
+msgstr "Izmantot IP saspiešanu"
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:306
 #, kde-format
@@ -5292,17 +5196,18 @@ msgid ""
 "IPComp compresses raw IP packets before they get encrypted. This saves some "
 "bandwidth, but uses more processing power."
 msgstr ""
+"IPComp saspiež neapstrādātas IP paketes pirms to šifrēšanas. Tas ietaupa "
+"nedaudz joslas platuma, bet patērē vairāk skaitļošanas jaudas."
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:317
 #, kde-format
 msgid "Use IKEv2 key exchange"
-msgstr ""
+msgstr "Lietot „IKEv2“ atslēgu apmaiņu"
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:328
-#, fuzzy, kde-format
-#| msgid "Disabled"
+#, kde-format
 msgid "Disable PFS"
-msgstr "Izslēgts"
+msgstr "Izslēgt PFS"
 
 #: editorqml/qml/vpn/l2tp/L2tpIpsec.qml:330
 #, kde-format
@@ -5310,89 +5215,85 @@ msgid ""
 "Disable perfect forward secrecy. Do this only if the server doesn’t support "
 "PFS."
 msgstr ""
+"Izslēgt perfekto turpmāko slepenību (PFS). Dariet to tikai tad, ja serveris "
+"neatbalsta PFS."
 
 #: editorqml/qml/vpn/l2tp/L2tpLifetimeField.qml:40
 #, kde-format
 msgctxt "separator between hours and minutes"
 msgid ":"
-msgstr ""
+msgstr ":"
 
 #: editorqml/qml/vpn/l2tp/L2tpLifetimeField.qml:54
 #, kde-format
 msgctxt "separator between minutes and seconds"
 msgid ":"
-msgstr ""
+msgstr ":"
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:66
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:58
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:87
 #, kde-format
 msgid "Allow following authentication methods:"
-msgstr ""
+msgstr "Atļaut šīs autentifikācijas metodes:"
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:118
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:100
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:128
-#, fuzzy, kde-format
-#| msgid "Connection"
+#, kde-format
 msgid "Encryption"
-msgstr "Savienojums"
+msgstr "Šifrēšana"
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:123
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:105
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:132
 #, kde-format
 msgid "Use MPPE Encryption"
-msgstr ""
+msgstr "Izmantot MPPE šifrēšanu"
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:130
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:112
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:143
 #, kde-format
 msgid "Crypto:"
-msgstr ""
+msgstr "Kriptogrāfija:"
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:135
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:117
-#, fuzzy, kde-format
-#| msgid "Require 128-bit encryption"
+#, kde-format
 msgid "Require the use of MPPE, with 40/128-bit encryption or all."
-msgstr "Pieprasīt 128 bitu šifrēšanu"
+msgstr "Pieprasīt izmantot MPPE ar 40/128 bitu šifrēšanu vai visas."
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:139
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:121
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:148
-#, fuzzy, kde-format
-#| msgid "Any"
+#, kde-format
 msgctxt "like in use Any configuration"
 msgid "Any"
-msgstr "Jebkāds"
+msgstr "Jebkāda"
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:139
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:121
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:148
-#, fuzzy, kde-format
-#| msgid "WEP key 128 bits"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "128 bit"
-msgstr "WEP atslēga, 128 bitu"
+msgstr "128 bitu"
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:139
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:121
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:148
-#, fuzzy, kde-format
-#| msgid "WEP key 128 bits"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "40 bit"
-msgstr "WEP atslēga, 128 bitu"
+msgstr "40 bitu"
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:148
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:130
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:155
-#, fuzzy, kde-format
-#| msgid "Use stateful MPPE"
+#, kde-format
 msgid "Use stateful encryption"
-msgstr "Izmantot pilnstāvokļa MPPE"
+msgstr "Izmantot pilnstāvokļa šifrēšanu"
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:150
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:132
@@ -5400,241 +5301,234 @@ msgstr "Izmantot pilnstāvokļa MPPE"
 msgid ""
 "Allow MPPE to use stateful mode. Stateless mode is still attempted first."
 msgstr ""
+"Atļaut MPPE izmantot pilnstāvokļa režīmu. Vispirms tik un tā tiek mēģināts "
+"bezstāvokļa režīms."
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:166
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:148
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:169
-#, fuzzy, kde-format
-#| msgid "Use BSD data compression"
+#, kde-format
 msgid "Allow BSD compression"
-msgstr "Izmantot BSD datu saspiešanu"
+msgstr "Atļaut BSD saspiešanu"
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:168
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:150
-#, fuzzy, kde-format
-#| msgid "Use BSD data compression"
+#, kde-format
 msgid "Allow/disable BSD-Compress compression."
-msgstr "Izmantot BSD datu saspiešanu"
+msgstr "Atļaut/liegt „BSD-Compress“ saspiešanu."
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:177
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:159
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:176
-#, fuzzy, kde-format
-#| msgid "Use Deflate data compression"
+#, kde-format
 msgid "Allow Deflate compression"
-msgstr "Izmantot „Deflate“ datu saspiešanu"
+msgstr "Atļaut „Deflate“ saspiešanu"
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:179
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:161
-#, fuzzy, kde-format
-#| msgid "Use Deflate data compression"
+#, kde-format
 msgid "Allow/disable Deflate compression."
-msgstr "Izmantot „Deflate“ datu saspiešanu"
+msgstr "Atļaut/liegt „Deflate“ saspiešanu."
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:188
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:170
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:183
-#, fuzzy, kde-format
-#| msgid "Use TCP header compression"
+#, kde-format
 msgid "Allow TCP header compression"
-msgstr "Izmantot TCP galvenes saspiešanu"
+msgstr "Atļaut TCP galvenes saspiešanu"
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:195
 #, kde-format
 msgid "Use protocol field compression negotiation"
-msgstr ""
+msgstr "Izmantot protokola lauka saspiešanas vienošanos"
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:202
-#, fuzzy, kde-format
-#| msgid "Use TCP header compression"
+#, kde-format
 msgid "Use Address/Control compression"
-msgstr "Izmantot TCP galvenes saspiešanu"
+msgstr "Izmantot adreses/kontroles saspiešanu"
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:204
 #, kde-format
 msgid "Use Address/Control compression in both directions (send and receive)."
 msgstr ""
+"Izmantot adreses/kontroles saspiešanu abos virzienos (nosūtīšanai un "
+"saņemšanai)."
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:222
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:186
 #, kde-format
 msgid "Send LCP echo-requests to find out whether peer is alive."
 msgstr ""
+"Sūtīt LCP atbalss pieprasījumus, lai noskaidrotu, vai otra puse ir aktīva."
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:233
-#, fuzzy, kde-format
-#| msgid "WireGuard Settings"
+#, kde-format
 msgid "Other Settings"
-msgstr "„WireGuard“ iestatījumi"
+msgstr "Citi iestatījumi"
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:244
 #, kde-format
 msgid "Multilink PPP MRRU:"
-msgstr ""
+msgstr "Multilink PPP MRRU:"
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:246
 #, kde-format
 msgid "Try to negotiate a PPP Multilink on a single connection."
-msgstr ""
+msgstr "Mēģināt vienoties par PPP „Multilink“ vienā savienojumā."
 
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:266
 #, kde-format
 msgid "MRU:"
-msgstr ""
+msgstr "MRU:"
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:27
 #, kde-format
 msgid "IP or hostname of the IPsec gateway."
-msgstr ""
+msgstr "IPsec vārtejas IP vai resursdatora nosaukums."
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:36
 #: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:26
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:67
-#, fuzzy, kde-format
-#| msgid "Username:"
+#, kde-format
 msgid "Group name:"
-msgstr "Lietotājvārds:"
+msgstr "Grupas nosaukums:"
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:39
 #, kde-format
 msgid "Group name, or local identifier, this connection belongs to."
 msgstr ""
+"Grupas nosaukums jeb lokālais identifikators, kuram pieder šis savienojums."
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:51
 #: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:38
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:52
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Enter Password"
+#, kde-format
 msgid "User password:"
-msgstr "Ievadiet paroli:"
+msgstr "Lietotāja parole:"
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:64
 #: editorqml/qml/vpn/libreswan/LibreswanAuth.qml:49
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:82
-#, fuzzy, kde-format
-#| msgid "Password:"
+#, kde-format
 msgid "Group password:"
-msgstr "Parole:"
+msgstr "Grupas parole:"
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:81
-#, fuzzy, kde-format
-#| msgid "Users allowed to activate the connection"
+#, kde-format
 msgid "User name for XAUTH authentication."
-msgstr "Lietotāji, kuriem ir atļauts aktivēt savienojumu"
+msgstr "Lietotājvārds XAUTH autentifikācijai."
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:90
 #, kde-format
 msgid "Phase1 algorithms:"
-msgstr ""
+msgstr "Pirmās fāzes algoritmi:"
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:93
 #, kde-format
 msgid "IKE algorithms to propose. Leave empty for the defaults."
 msgstr ""
+"Piedāvājamie IKE algoritmi. Atstājiet tukšu, lai izmantotu noklusējuma "
+"algoritmus."
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:102
 #, kde-format
 msgid "Phase2 algorithms:"
-msgstr ""
+msgstr "Otrās fāzes algoritmi:"
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:105
 #, kde-format
 msgid "ESP algorithms to propose. Leave empty for the defaults."
 msgstr ""
+"Piedāvājamie ESP algoritmi. Atstājiet tukšu, lai izmantotu noklusējuma "
+"algoritmus."
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:117
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:41
-#, fuzzy, kde-format
-#| msgid "Inner authentication:"
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:78
+#, kde-format
 msgid "(NT-)Domain name for authentication."
-msgstr "Iekšējā autentifikācija:"
+msgstr "(NT) domēna nosaukums autentifikācijai."
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:34
 #, kde-format
 msgid "Address of the VPN gateway, optionally including the port."
-msgstr ""
+msgstr "VPN vārtejas adrese, pēc izvēles ar portu."
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:43
 #, kde-format
 msgid "VPN Protocol:"
-msgstr ""
+msgstr "VPN protokols:"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:46
 #, kde-format
 msgid "Which VPN the gateway speaks. All of these are handled by openconnect."
-msgstr ""
+msgstr "Kuru VPN protokolu lieto vārteja. Tos visus apstrādā openconnect."
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "Disconnect"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Cisco AnyConnect"
-msgstr "Atvienoties"
+msgstr "Cisco AnyConnect"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Juniper Network Connect"
-msgstr ""
+msgstr "Juniper Network Connect"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "PAN Global Protect"
-msgstr ""
+msgstr "PAN Global Protect"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
-#, fuzzy, kde-format
-#| msgid "Connection Speed"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Pulse Connect Secure"
-msgstr "Savienojuma ātrums"
+msgstr "Pulse Connect Secure"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "F5 BIG-IP SSL VPN"
-msgstr ""
+msgstr "F5 BIG-IP SSL VPN"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Fortinet SSL VPN"
-msgstr ""
+msgstr "Fortinet SSL VPN"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:50
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Array SSL VPN"
-msgstr ""
+msgstr "Array SSL VPN"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:75
-#, fuzzy, kde-format
-#| msgid "Type"
+#, kde-format
 msgid "Proxy:"
-msgstr "Tips"
+msgstr "Starpniekserveris:"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:78
 #, kde-format
 msgid "Proxy to reach the gateway through, as a URL."
-msgstr ""
+msgstr "Starpniekserveris (URL), caur kuru sasniegt vārteju."
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:87
-#, fuzzy, kde-format
-#| msgid "Username:"
+#, kde-format
 msgid "User Agent:"
-msgstr "Lietotājvārds:"
+msgstr "Lietotāja aģents:"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:95
 #, kde-format
 msgid "CSD Wrapper Script:"
-msgstr ""
+msgstr "CSD ietinēja skripts:"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:117
 #, kde-format
 msgid "Allow Cisco Secure Desktop trojan"
-msgstr ""
+msgstr "Atļaut Cisco Secure Desktop „trojanu“"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:119
 #, kde-format
@@ -5642,12 +5536,13 @@ msgid ""
 "Run the host-check program the gateway asks for. The wrapper script above "
 "replaces it."
 msgstr ""
+"Palaist resursdatora pārbaudes programmu, ko pieprasa vārteja. Augstāk "
+"norādītais ietinēja skripts to aizstāj."
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:128
-#, fuzzy, kde-format
-#| msgid "Report Bug"
+#, kde-format
 msgid "Reported OS:"
-msgstr "Ziņot par kļūdu"
+msgstr "Paziņotā OS:"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:131
 #, kde-format
@@ -5655,10 +5550,11 @@ msgid ""
 "Operating system to report to the gateway. Leave at the default to report "
 "the real one."
 msgstr ""
+"Operētājsistēma, ko paziņot vārtejai. Atstājiet noklusējuma vērtību, lai "
+"paziņotu īsto."
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item:inlistbox report the real operating system"
 msgid "Default"
 msgstr "Noklusējums"
@@ -5667,99 +5563,92 @@ msgstr "Noklusējums"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "GNU/Linux"
-msgstr ""
+msgstr "GNU/Linux"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "GNU/Linux 64-bit"
-msgstr ""
+msgstr "GNU/Linux, 64 bitu"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Windows"
-msgstr ""
+msgstr "Windows"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Mac OS X"
-msgstr ""
+msgstr "Mac OS X"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Android"
-msgstr ""
+msgstr "Android"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:135
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Apple iOS"
-msgstr ""
+msgstr "Apple iOS"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:142
 #, kde-format
 msgid "Reported Version:"
-msgstr ""
+msgstr "Paziņotā versija:"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:152
-#, fuzzy, kde-format
-#| msgid "Authentication"
+#, kde-format
 msgid "Certificate Authentication"
-msgstr "Autentifikācija"
+msgstr "Sertifikāta autentifikācija"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:175
-#, fuzzy, kde-format
-#| msgid "Private key:"
+#, kde-format
 msgid "Machine Private Key:"
-msgstr "Privātā atslēga:"
+msgstr "Mašīnas privātā atslēga:"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:211
-#, fuzzy, kde-format
-#| msgid "Private key:"
+#, kde-format
 msgid "User Private Key:"
-msgstr "Privātā atslēga:"
+msgstr "Lietotāja privātā atslēga:"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:231
 #, kde-format
 msgid "Use FSID for key passphrase"
-msgstr ""
+msgstr "Izmantot FSID kā atslēgas paroles frāzi"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:240
 #, kde-format
 msgid "Prevent user from manually accepting invalid certificates"
-msgstr ""
+msgstr "Neļaut lietotājam manuāli pieņemt nederīgus sertifikātus"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:255
-#, fuzzy, kde-format
-#| msgid "Authentication"
+#, kde-format
 msgctxt "@action:button"
 msgid "Token Authentication…"
-msgstr "Autentifikācija"
+msgstr "Marķiera autentifikācija…"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:25
 #, kde-format
 msgctxt "@title:window"
 msgid "OpenConnect OTP Tokens"
-msgstr ""
+msgstr "OpenConnect OTP marķieri"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:62
-#, fuzzy, kde-format
-#| msgid "Authentication"
+#, kde-format
 msgid "Software Token Authentication"
-msgstr "Autentifikācija"
+msgstr "Programmatūras marķiera autentifikācija"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:67
-#, fuzzy, kde-format
-#| msgid "Mode:"
+#, kde-format
 msgid "Token Mode:"
-msgstr "Režīms:"
+msgstr "Marķiera režīms:"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
-#, fuzzy, kde-format
-#| msgid "Disabled"
+#, kde-format
 msgctxt "@item:inlistbox no software token"
 msgid "Disabled"
 msgstr "Izslēgts"
@@ -5768,54 +5657,53 @@ msgstr "Izslēgts"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "RSA SecurID — read from ~/.stokenrc"
-msgstr ""
+msgstr "RSA SecurID — nolasīt no ~/.stokenrc"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "RSA SecurID — manually entered"
-msgstr ""
+msgstr "RSA SecurID — ievadīts manuāli"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "TOTP — manually entered"
-msgstr ""
+msgstr "TOTP — ievadīts manuāli"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "HOTP — manually entered"
-msgstr ""
+msgstr "HOTP — ievadīts manuāli"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:70
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Yubikey"
-msgstr ""
+msgstr "Yubikey"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectToken.qml:82
 #, kde-format
 msgid "Token Secret:"
-msgstr ""
+msgstr "Marķiera noslēpums:"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectWebAuth.qml:25
-#, fuzzy, kde-format
-#| msgid "Security Type"
+#, kde-format
 msgctxt "@title:window"
 msgid "Security Key"
-msgstr "Drošības tips"
+msgstr "Drošības atslēga"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectWebAuth.qml:48
 #, kde-format
 msgctxt "@action:button"
 msgid "Retry"
-msgstr ""
+msgstr "Mēģināt vēlreiz"
 
 #: editorqml/qml/vpn/openconnect/OpenconnectWebAuth.qml:139
 #, kde-format
 msgid "Confirm PIN:"
-msgstr ""
+msgstr "Apstipriniet PIN:"
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:38
 #, kde-format
@@ -5823,26 +5711,25 @@ msgid ""
 "Remote gateways, with optional port and protocol (e.g. ovpn.corp.com:1194:"
 "udp)."
 msgstr ""
+"Attālās vārtejas ar neobligātu portu un protokolu (piem., ovpn.corp.com:1194:"
+"udp)."
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:54
-#, fuzzy, kde-format
-#| msgid "Shared Key"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Static Key"
-msgstr "Kopīgota atslēga"
+msgstr "Statiskā atslēga"
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:54
-#, fuzzy, kde-format
-#| msgid "CA certificate:"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Password with Certificates (TLS)"
-msgstr "CA sertifikāts:"
+msgstr "Parole ar sertifikātiem (TLS)"
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:70
-#, fuzzy, kde-format
-#| msgid "CA certificate:"
+#, kde-format
 msgid "Certificate authority (CA) file in .pem format."
-msgstr "CA sertifikāts:"
+msgstr "Sertificēšanas iestādes (CA) datne .pem formātā."
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:94
 #, kde-format
@@ -5850,29 +5737,30 @@ msgid ""
 "Local peer's signed certificate in .pem format (signed by CA of CA "
 "Certificate)."
 msgstr ""
+"Lokālās puses parakstītais sertifikāts .pem formātā (parakstījusi „CA "
+"sertifikāta“ CA)."
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:118
 #, kde-format
 msgid "Local peer's private key in .pem format."
-msgstr ""
+msgstr "Lokālās puses privātā atslēga .pem formātā."
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:133
-#, fuzzy, kde-format
-#| msgid "Private key:"
+#, kde-format
 msgid "Static Key:"
-msgstr "Privātā atslēga:"
+msgstr "Statiskā atslēga:"
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:142
 #, kde-format
 msgid "Pre-shared file for Static Key encryption mode (non-TLS)."
 msgstr ""
+"Iepriekš koplietota datne statiskās atslēgas šifrēšanas režīmam (bez TLS)."
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:157
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:644
-#, fuzzy, kde-format
-#| msgid "Inner authentication:"
+#, kde-format
 msgid "Key Direction:"
-msgstr "Iekšējā autentifikācija:"
+msgstr "Atslēgas virziens:"
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:162
 #, kde-format
@@ -5881,146 +5769,140 @@ msgid ""
 "peer. For example, if the peer uses '1', this connection must use '0'. If "
 "you are unsure what value to use, contact your system administrator."
 msgstr ""
+"Ja tiek izmantots atslēgas virziens, tam jābūt pretējam tam, ko izmanto VPN "
+"otra puse. Piemēram, ja otra puse izmanto „1“, šim savienojumam jāizmanto "
+"„0“. Ja nezināt, kuru vērtību izmantot, sazinieties ar sistēmas "
+"administratoru."
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:166
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:303
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:525
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:617
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:650
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "None"
 msgstr "Nav"
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:173 editorqml/qml/vpn/ssh/Ssh.qml:59
 #: editorqml/qml/vpn/ssh/Ssh.qml:111
-#, fuzzy, kde-format
-#| msgid "IPv4 Address"
+#, kde-format
 msgid "Local IP Address:"
-msgstr "IPv4 adrese"
+msgstr "Lokālā IP adrese:"
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:178
 #, kde-format
 msgid "IP address of the local VPN endpoint."
-msgstr ""
+msgstr "Lokālā VPN galapunkta IP adrese."
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:187 editorqml/qml/vpn/ssh/Ssh.qml:47
 #: editorqml/qml/vpn/ssh/Ssh.qml:97
-#, fuzzy, kde-format
-#| msgid "IPv4 Address"
+#, kde-format
 msgid "Remote IP Address:"
-msgstr "IPv4 adrese"
+msgstr "Attālā IP adrese:"
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:192
 #, kde-format
 msgid "IP address of the remote VPN endpoint."
-msgstr ""
+msgstr "Attālā VPN galapunkta IP adrese."
 
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:206
 #, kde-format
 msgid "Username passed to OpenVPN when prompted for it."
-msgstr ""
+msgstr "Lietotājvārds, ko nodod OpenVPN, kad tas to pieprasa."
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:28
-#, fuzzy, kde-format
-#| msgid "Advanced"
+#, kde-format
 msgctxt "@title:window"
 msgid "Advanced"
 msgstr "Papildu"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:77
-#, fuzzy, kde-format
-#| msgid "WireGuard Settings"
+#, kde-format
 msgid "TLS Settings"
-msgstr "„WireGuard“ iestatījumi"
+msgstr "TLS iestatījumi"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:81
 #, kde-format
 msgid "Proxies"
-msgstr ""
+msgstr "Starpniekserveri"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:112
 #: editorqml/qml/vpn/ssh/SshAdvanced.qml:37
 #, kde-format
 msgid "Use custom gateway port:"
-msgstr ""
+msgstr "Izmantot pielāgotu vārtejas portu:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:136
 #, kde-format
 msgid "Use custom renegotiation interval:"
-msgstr ""
+msgstr "Izmantot pielāgotu atkārtotas vienošanās intervālu:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:154
-#, fuzzy, kde-format
-#| msgid "Use TCP header compression"
+#, kde-format
 msgid "Use compression"
-msgstr "Izmantot TCP galvenes saspiešanu"
+msgstr "Izmantot saspiešanu"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:161
-#, fuzzy, kde-format
-#| msgid "Compression"
+#, kde-format
 msgid "Compression:"
-msgstr "Saspiešana"
+msgstr "Saspiešana:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:175
-#, fuzzy, kde-format
-#| msgid "Use TCP header compression"
+#, kde-format
 msgid "Use asymetric compression"
-msgstr "Izmantot TCP galvenes saspiešanu"
+msgstr "Izmantot asimetrisku saspiešanu"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:182
-#, fuzzy, kde-format
-#| msgid "New %1 connection"
+#, kde-format
 msgid "Use a TCP connection"
-msgstr "Jauns %1 savienojums"
+msgstr "Izmantot TCP savienojumu"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:195
 #, kde-format
 msgid "Set virtual device type:"
-msgstr ""
+msgstr "Iestatīt virtuālās ierīces tipu:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:216
 #, kde-format
 msgid "Set virtual device name:"
-msgstr ""
+msgstr "Iestatīt virtuālās ierīces nosaukumu:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:239
 #: editorqml/qml/vpn/ssh/SshAdvanced.qml:61
 #, kde-format
 msgid "Use custom tunnel Maximum Transmission Unit (MTU):"
-msgstr ""
+msgstr "Izmantot pielāgotu tuneļa maksimālo pārsūtīšanas vienību (MTU):"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:263
 #, kde-format
 msgid "Use custom UDP fragment size:"
-msgstr ""
+msgstr "Izmantot pielāgotu UDP fragmenta izmēru:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:281
 #, kde-format
 msgid "Restrict TCP maximum segment size (MSS)"
-msgstr ""
+msgstr "Ierobežot TCP maksimālo segmenta izmēru (MSS)"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:294
 #, kde-format
 msgid "Specify Path MTU discovery:"
-msgstr ""
+msgstr "Norādīt ceļa MTU noteikšanu:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:311
 #, kde-format
 msgid "Randomize remote hosts"
-msgstr ""
+msgstr "Izvēlēties attālos resursdatorus nejaušā secībā"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:318
 #, kde-format
 msgid "Prefix remote DNS name with random string"
-msgstr ""
+msgstr "Pievienot attālā resursdatora DNS nosaukumam nejaušas virknes prefiksu"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:325
-#, fuzzy, kde-format
-#| msgid "Connect to"
+#, kde-format
 msgid "Connect timeout:"
-msgstr "Savienoties ar"
+msgstr "Savienošanās noildze:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:330
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:331
@@ -6032,116 +5914,111 @@ msgstr "Nav"
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:330
 #, kde-format
 msgid "%1 s"
-msgstr ""
+msgstr "%1 s"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:338
 #, kde-format
 msgid "Allow pull of peer DNS names (FQDN)"
-msgstr ""
+msgstr "Atļaut no otras puses saņemt DNS nosaukumus (FQDN)"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:345
 #, kde-format
 msgid "push peer info"
-msgstr ""
+msgstr "nosūtīt informāciju otrai pusei"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:352
 #, kde-format
 msgid "IPv6 tun link"
-msgstr ""
+msgstr "IPv6 TUN saite"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:365
 #, kde-format
 msgid "Specify ping interval:"
-msgstr ""
+msgstr "Norādīt „ping“ intervālu:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:389
 #, kde-format
 msgid "Specify exit or restart ping:"
-msgstr ""
+msgstr "Norādīt „ping“ iziešanu vai pārstartēšanu:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:416
 #, kde-format
 msgid "Accept authenticated packets from any address (Float)"
-msgstr ""
+msgstr "Pieņemt autentificētas paketes no jebkuras adreses (Float)"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:429
 #, kde-format
 msgid "Specify max routes:"
-msgstr ""
+msgstr "Norādīt maršrutu maksimālo skaitu:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:461
 #, kde-format
 msgid "Cipher:"
-msgstr ""
+msgstr "Šifrs:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:471
 #, kde-format
 msgid "Data Ciphers:"
-msgstr ""
+msgstr "Datu šifri:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:481
 #, kde-format
 msgid "Data Ciphers Fallback:"
-msgstr ""
+msgstr "Atkāpšanās datu šifrs:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:491
-#, fuzzy, kde-format
-#| msgid "Link negotiation:"
+#, kde-format
 msgid "Disable cipher negotiation"
-msgstr "Savienojuma vienošanās:"
+msgstr "Izslēgt šifra vienošanos"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:504
 #, kde-format
 msgid "Use custom size of cipher key:"
-msgstr ""
+msgstr "Izmantot pielāgotu šifra atslēgas izmēru:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:522
-#, fuzzy, kde-format
-#| msgid "Authentication:"
+#, kde-format
 msgid "HMAC Authentication:"
-msgstr "Autentifikācija:"
+msgstr "HMAC autentifikācija:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:525
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Default"
-msgstr "Noklusējums"
+msgstr "Noklusējuma"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:544
-#, fuzzy, kde-format
-#| msgid "User certificate:"
+#, kde-format
 msgid "Server Certificate Check:"
-msgstr "Lietotāja sertifikāts:"
+msgstr "Servera sertifikāta pārbaude:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:548
 #, kde-format
 msgid "Don't verify certificate identification"
-msgstr ""
+msgstr "Nepārbaudīt sertifikāta identifikāciju"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:548
 #, kde-format
 msgid "Verify whole subject exactly"
-msgstr ""
+msgstr "Precīzi pārbaudīt visu subjektu"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:548
 #, kde-format
 msgid "Verify name exactly"
-msgstr ""
+msgstr "Precīzi pārbaudīt nosaukumu"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:548
 #, kde-format
 msgid "Verify name by prefix"
-msgstr ""
+msgstr "Pārbaudīt nosaukumu pēc prefiksa"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:551
 #, kde-format
 msgid "Verify subject partially (legacy mode, strongly discouraged)"
-msgstr ""
+msgstr "Daļēji pārbaudīt subjektu (vecais režīms, ļoti neieteicams)"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:562
-#, fuzzy, kde-format
-#| msgid "Subject match:"
+#, kde-format
 msgid "Subject Match:"
 msgstr "Subjekta atbilstība:"
 
@@ -6149,90 +6026,86 @@ msgstr "Subjekta atbilstība:"
 #, kde-format
 msgid "Connect only to servers whose certificate matches the given subject."
 msgstr ""
+"Savienoties tikai ar serveriem, kuru sertifikāts atbilst norādītajam "
+"subjektam."
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:576
 #, kde-format
 msgid "Verify peer (server) certificate usage signature"
-msgstr ""
+msgstr "Pārbaudīt otras puses (servera) sertifikāta lietojuma parakstu"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:583
-#, fuzzy, kde-format
-#| msgid "User certificate:"
+#, kde-format
 msgid "Remote peer certificate TLS type:"
-msgstr "Lietotāja sertifikāts:"
+msgstr "Otras puses sertifikāta TLS tips:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:595
 #, kde-format
 msgid "Verify peer (server) certificate nsCertType designation"
-msgstr ""
+msgstr "Pārbaudīt otras puses (servera) sertifikāta „nsCertType“ apzīmējumu"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:602
 #, kde-format
 msgid "Remote peer certificate nsCert designation:"
-msgstr ""
+msgstr "Otras puses sertifikāta „nsCert“ apzīmējums:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:607
-#, fuzzy, kde-format
-#| msgid "Service:"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Server"
-msgstr "Serviss:"
+msgstr "Serveris"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:607
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Client"
-msgstr ""
+msgstr "Klients"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:624
-#, fuzzy, kde-format
-#| msgid "Key index:"
+#, kde-format
 msgid "Key File:"
-msgstr "Atslēgas indekss:"
+msgstr "Atslēgas datne:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:657
-#, fuzzy, kde-format
-#| msgid "User certificate:"
+#, kde-format
 msgid "Extra certificates file:"
-msgstr "Lietotāja sertifikāts:"
+msgstr "Papildu sertifikātu datne:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:675
 #, kde-format
 msgid "TLS version minimum:"
-msgstr ""
+msgstr "Minimālā TLS versija:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:687
 #, kde-format
 msgid "or highest"
-msgstr ""
+msgstr "vai augstāka"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:695
 #, kde-format
 msgid "TLS version maximum:"
-msgstr ""
+msgstr "Maksimālā TLS versija:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:703
 #, kde-format
 msgid "CRL verify file:"
-msgstr ""
+msgstr "CRL pārbaudes datne:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:721
 #, kde-format
 msgid "CRL verify directory:"
-msgstr ""
+msgstr "CRL pārbaudes mape:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:755
-#, fuzzy, kde-format
-#| msgid "Type"
+#, kde-format
 msgid "Proxy Type:"
-msgstr "Tips"
+msgstr "Starpniekservera tips:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:758
-#, fuzzy, kde-format
-#| msgid "Not required"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Not Required"
-msgstr "Nav pieprasīts"
+msgstr "Nav nepieciešams"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:767
 #, kde-format
@@ -6240,154 +6113,138 @@ msgid ""
 "Select this option if your organization requires the use of a proxy server "
 "to access the Internet."
 msgstr ""
+"Atlasiet šo opciju, ja jūsu organizācija pieprasa izmantot starpniekserveri, "
+"lai piekļūtu internetam."
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:772
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 address"
-#| msgid "Address"
+#, kde-format
 msgid "Server Address:"
-msgstr "Adrese"
+msgstr "Servera adrese:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:782
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:250
 #, kde-format
 msgid "Port:"
-msgstr ""
+msgstr "Ports:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:796
 #, kde-format
 msgid "Retry indefinitely when errors occur"
-msgstr ""
+msgstr "Kļūdu gadījumā mēģināt atkārtoti bez ierobežojuma"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:803
-#, fuzzy, kde-format
-#| msgid "Username:"
+#, kde-format
 msgid "Proxy Username:"
-msgstr "Lietotājvārds:"
+msgstr "Starpniekservera lietotājvārds:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:819
 #: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:57
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:54
-#, fuzzy, kde-format
-#| msgid "Password:"
+#, kde-format
 msgid "Proxy Password:"
-msgstr "Parole:"
+msgstr "Starpniekservera parole:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAuth.qml:46
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:52
-#, fuzzy, kde-format
-#| msgid "Password:"
+#, kde-format
 msgid "Key Password:"
-msgstr "Parole:"
+msgstr "Atslēgas parole:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnCipherField.qml:21
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item::inlist Default openvpn cipher item"
 msgid "Default"
-msgstr "Noklusējums"
+msgstr "Noklusējuma"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnCipherField.qml:30
 #, kde-format
 msgid "No ciphers were reported by OpenVPN."
-msgstr ""
+msgstr "„OpenVPN“ nepaziņoja nevienu šifru."
 
 #: editorqml/qml/vpn/openvpn/OpenvpnCipherField.qml:30
 #, kde-format
 msgid "Cipher to use for the data channel."
-msgstr ""
+msgstr "Datu kanālam izmantojamais šifrs."
 
 #: editorqml/qml/vpn/pptp/Pptp.qml:27
 #, kde-format
 msgid "PPTP server IP or name."
-msgstr ""
+msgstr "PPTP servera IP vai nosaukums."
 
 #: editorqml/qml/vpn/pptp/Pptp.qml:36
 #, kde-format
 msgid "Login:"
-msgstr ""
+msgstr "Lietotājvārds:"
 
 #: editorqml/qml/vpn/ssh/Ssh.qml:43
-#, fuzzy, kde-format
-#| msgid "WireGuard Settings"
+#, kde-format
 msgid "Network Settings"
-msgstr "„WireGuard“ iestatījumi"
+msgstr "Tīkla iestatījumi"
 
 #: editorqml/qml/vpn/ssh/Ssh.qml:71
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 netmask"
-#| msgid "Netmask"
+#, kde-format
 msgid "Netmask:"
-msgstr "Tīkla maska"
+msgstr "Tīkla maska:"
 
 #: editorqml/qml/vpn/ssh/Ssh.qml:84
 #, kde-format
 msgid "IPv6 Network Settings"
-msgstr ""
+msgstr "IPv6 tīkla iestatījumi"
 
 #: editorqml/qml/vpn/ssh/Ssh.qml:90
-#, fuzzy, kde-format
-#| msgid "IPv6"
+#, kde-format
 msgid "Use IPv6"
-msgstr "IPv6"
+msgstr "Izmantot IPv6"
 
 #: editorqml/qml/vpn/ssh/Ssh.qml:125
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv6 prefix"
-#| msgid "Prefix"
+#, kde-format
 msgid "Prefix:"
-msgstr "Prefikss"
+msgstr "Prefikss:"
 
 #: editorqml/qml/vpn/ssh/Ssh.qml:143
-#, fuzzy, kde-format
-#| msgid "Username:"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "SSH Agent"
-msgstr "Lietotājvārds:"
+msgstr "SSH aģents"
 
 #: editorqml/qml/vpn/ssh/Ssh.qml:143
-#, fuzzy, kde-format
-#| msgid "Inner authentication:"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Key authentication"
-msgstr "Iekšējā autentifikācija:"
+msgstr "Atslēgas autentifikācija"
 
 #: editorqml/qml/vpn/ssh/Ssh.qml:150
-#, fuzzy, kde-format
-#| msgid "Key index:"
+#, kde-format
 msgid "SSH Key File:"
-msgstr "Atslēgas indekss:"
+msgstr "SSH atslēgas datne:"
 
 #: editorqml/qml/vpn/ssh/SshAdvanced.qml:85
 #, kde-format
 msgid "Extra SSH options:"
-msgstr ""
+msgstr "Papildu SSH opcijas:"
 
 #: editorqml/qml/vpn/ssh/SshAdvanced.qml:109
 #, kde-format
 msgid "Remote device number:"
-msgstr ""
+msgstr "Attālinātās ierīces numurs:"
 
 #: editorqml/qml/vpn/ssh/SshAdvanced.qml:129
 #, kde-format
 msgid "Use a TAP device"
-msgstr ""
+msgstr "Izmantot TAP ierīci"
 
 #: editorqml/qml/vpn/ssh/SshAdvanced.qml:142
-#, fuzzy, kde-format
-#| msgctxt "like in Username for athentication"
-#| msgid "Username"
+#, kde-format
 msgid "Remote username"
-msgstr "Lietotājvārds"
+msgstr "Attālinātais lietotājvārds"
 
 #: editorqml/qml/vpn/ssh/SshAdvanced.qml:162
 #, kde-format
 msgid "Do not replace default route"
-msgstr ""
+msgstr "Neaizstāt noklusējuma maršrutu"
 
 #: editorqml/qml/vpn/ssh/SshAuth.qml:23 editorqml/qml/vpn/sstp/SstpAuth.qml:22
-#, fuzzy, kde-format
-#| msgid "Password:"
+#, kde-format
 msgctxt "@label"
 msgid "Password:"
 msgstr "Parole:"
@@ -6395,88 +6252,79 @@ msgstr "Parole:"
 #: editorqml/qml/vpn/sstp/Sstp.qml:39
 #, kde-format
 msgid "Optional"
-msgstr ""
+msgstr "Nav obligāts"
 
 #: editorqml/qml/vpn/sstp/Sstp.qml:79
 #, kde-format
 msgid "Ignore certificate warnings"
-msgstr ""
+msgstr "Ignorēt sertifikāta brīdinājumus"
 
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:60
 #, kde-format
 msgid "Point-to-Point"
-msgstr ""
+msgstr "Divpunktu"
 
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:64
 #, kde-format
 msgid "Proxy"
-msgstr ""
+msgstr "Starpniekserveris"
 
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:134
-#, fuzzy, kde-format
-#| msgid "Use point-to-point encryption (MPPE)"
+#, kde-format
 msgid "Use Microsoft Point-to-Point Encryption"
-msgstr "Izmantot divpunktu šifrēšanu (MPPE)"
+msgstr "Izmantot „Microsoft“ divpunktu šifrēšanu"
 
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:203
 #, kde-format
 msgid "Misc"
-msgstr ""
+msgstr "Dažādi"
 
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:213
 #, kde-format
 msgid "Use custom unit number:"
-msgstr ""
+msgstr "Izmantot pielāgotu ierīces numuru:"
 
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:242
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 address"
-#| msgid "Address"
+#, kde-format
 msgid "Address:"
-msgstr "Adrese"
+msgstr "Adrese:"
 
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:261
 #, kde-format
 msgid "Credentials"
-msgstr ""
+msgstr "Akreditācijas dati"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:41
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 gateway"
-#| msgid "Gateway"
+#, kde-format
 msgid "Gateway"
 msgstr "Vārteja"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:53
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:100
-#, fuzzy, kde-format
-#| msgid "CA certificate:"
+#, kde-format
 msgid "Certificate:"
-msgstr "CA sertifikāts:"
+msgstr "Sertifikāts:"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "CA certificate:"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Certificate/private key"
-msgstr "CA sertifikāts:"
+msgstr "Sertifikāts/privātā atslēga"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "CA certificate:"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Certificate/ssh-agent"
-msgstr "CA sertifikāts:"
+msgstr "Sertifikāts/SSH aģents"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Smartcard"
-msgstr ""
+msgstr "Viedkarte"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "EAP"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "EAP"
 msgstr "EAP"
@@ -6485,99 +6333,90 @@ msgstr "EAP"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "EAP-TTLS"
-msgstr ""
+msgstr "EAP-TTLS"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:88
-#, fuzzy, kde-format
-#| msgid "Preshared key:"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Pre-shared key"
-msgstr "Iepriekš kopīgota atslēga:"
+msgstr "Iepriekš koplietota atslēga"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:90
-#, fuzzy, kde-format
-#| msgid "Unknown"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Unknown (%1)"
-msgstr "Nezināms"
+msgstr "Nezināms (%1)"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:144
-#, fuzzy, kde-format
-#| msgid "Ask for this password every time"
+#, kde-format
 msgid "The PIN is asked for when the connection is activated."
-msgstr "Jautāt paroli katru reizi"
+msgstr "PIN tiek pieprasīts, kad savienojums tiek aktivizēts."
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:164
-#, fuzzy, kde-format
-#| msgid "Preshared key:"
+#, kde-format
 msgid "Pre-shared key:"
-msgstr "Iepriekš kopīgota atslēga:"
+msgstr "Iepriekš koplietota atslēga:"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:182
 #, kde-format
 msgid "The pre-shared key must be at least 20 characters long."
-msgstr ""
+msgstr "Iepriekš koplietotajai atslēgai jābūt vismaz 20 rakstzīmes garai."
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:190
 #, kde-format
 msgid "Options"
-msgstr ""
+msgstr "Opcijas"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:196
-#, fuzzy, kde-format
-#| msgid "IPv4 Address"
+#, kde-format
 msgid "Request an inner IP address"
-msgstr "IPv4 adrese"
+msgstr "Pieprasīt iekšējo IP adresi"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:223
 #, kde-format
 msgid "Enable Custom Cipher Proposals"
-msgstr ""
+msgstr "Ieslēgt pielāgotus šifra priekšlikumus"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:230
 #, kde-format
 msgid "IKE:"
-msgstr ""
+msgstr "IKE:"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:235
 #, kde-format
 msgid "A list of proposals for IKE separated by \";\""
-msgstr ""
+msgstr "IKE priekšlikumu saraksts, atdalīts ar „;“"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:244
 #, kde-format
 msgid "ESP:"
-msgstr ""
+msgstr "ESP:"
 
 #: editorqml/qml/vpn/strongswan/Strongswan.qml:249
 #, kde-format
 msgid "A list of proposals for ESP separated by \";\""
-msgstr ""
+msgstr "ESP priekšlikumu saraksts, atdalīts ar „;“"
 
 #: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:32
-#, fuzzy, kde-format
-#| msgid "Private key password:"
+#, kde-format
 msgctxt "@label:textbox password label for private key password"
 msgid "Private Key Password:"
 msgstr "Privātās atslēgas parole:"
 
 #: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:34
-#, fuzzy, kde-format
-#| msgid "PIN:"
+#, kde-format
 msgctxt "@label:textbox password label for smartcard pin"
 msgid "PIN:"
 msgstr "PIN:"
 
 #: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:36
-#, fuzzy, kde-format
-#| msgid "Preshared key:"
+#, kde-format
 msgctxt "@label:textbox password label for the pre-shared key"
 msgid "Pre-shared key:"
-msgstr "Iepriekš kopīgota atslēga:"
+msgstr "Iepriekš koplietota atslēga:"
 
 #: editorqml/qml/vpn/strongswan/StrongswanAuth.qml:38
-#, fuzzy, kde-format
-#| msgid "Password:"
+#, kde-format
 msgctxt "@label:textbox password label for EAP password"
 msgid "Password:"
 msgstr "Parole:"
@@ -6585,428 +6424,396 @@ msgstr "Parole:"
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:28
 #, kde-format
 msgid "IP/hostname of IPsec gateway."
-msgstr ""
+msgstr "„IPsec“ vārtejas IP/resursdatora nosaukums."
 
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:40
-#, fuzzy, kde-format
-#| msgid "Users allowed to activate the connection"
+#, kde-format
 msgid "User name for the connection."
-msgstr "Lietotāji, kuriem ir atļauts aktivēt savienojumu"
+msgstr "Savienojuma lietotājvārds."
 
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:70
 #, kde-format
 msgid "Group name"
-msgstr ""
+msgstr "Grupas nosaukums"
 
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:99
-#, fuzzy, kde-format
-#| msgid "Inner authentication:"
+#, kde-format
 msgid "Use hybrid authentication"
-msgstr "Iekšējā autentifikācija:"
+msgstr "Izmantot hibrīda veida autentifikāciju"
 
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:101
 #, kde-format
 msgid ""
 "Enable hybrid authentication, i.e. use certificate in addition to password."
 msgstr ""
+"Ieslēgt hibrīda veida autentifikāciju, proti, līdz ar paroli izmantot arī "
+"sertifikātu."
 
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:110
-#, fuzzy, kde-format
-#| msgid "PAC file:"
+#, kde-format
 msgid "CA file:"
-msgstr "PAC datne:"
+msgstr "CA datne:"
 
 #: editorqml/qml/vpn/vpnc/Vpnc.qml:119
-#, fuzzy, kde-format
-#| msgid "CA certificate:"
+#, kde-format
 msgid "CA certificate in PEM format."
-msgstr "CA sertifikāts:"
+msgstr "CA sertifikāts PEM formātā."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:34
-#, fuzzy, kde-format
-#| msgid "Authentication"
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:71
+#, kde-format
 msgid "Identification"
-msgstr "Autentifikācija"
+msgstr "Identifikācija"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:50
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:88
 #, kde-format
 msgid "Vendor:"
-msgstr ""
+msgstr "Ražotājs:"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:53
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:92
 #, kde-format
 msgid "Vendor of your IPsec gateway."
-msgstr ""
+msgstr "Jūsu „IPsec“ vārtejas ražotājs."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:57
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:96
 #, kde-format
 msgctxt "VPNC vendor name"
 msgid "Cisco"
-msgstr ""
+msgstr "Cisco"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:57
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:96
 #, kde-format
 msgctxt "VPNC vendor name"
 msgid "Netscreen"
-msgstr ""
+msgstr "Netscreen"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:57
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:96
 #, kde-format
 msgctxt "VPNC vendor name"
 msgid "Fortigate"
-msgstr ""
+msgstr "Fortigate"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:65
-#, fuzzy, kde-format
-#| msgid "Transport mode:"
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:105
+#, kde-format
 msgid "Transport and Security"
-msgstr "Transporta režīms:"
+msgstr "Transports un drošība"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:69
-#, fuzzy, kde-format
-#| msgid "Connection"
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:108
+#, kde-format
 msgid "Encryption method:"
-msgstr "Savienojums"
+msgstr "Šifrēšanas metode:"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:72
-#, fuzzy, kde-format
-#| msgid "Connection"
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:112
+#, kde-format
 msgid "Encryption method."
-msgstr "Savienojums"
+msgstr "Šifrēšanas metode."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:76
-#, fuzzy, kde-format
-#| msgid "1 (default)"
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:116
+#, kde-format
 msgctxt "VPNC encryption method"
 msgid "Secure (default)"
-msgstr "1 (noklusējuma)"
+msgstr "Droša (noklusējuma)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:76
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:116
 #, kde-format
 msgctxt "VPNC encryption method"
 msgid "Weak (DES encryption, use with caution)"
-msgstr ""
+msgstr "Vāja (DES šifrēšana, izmantot piesardzīgi)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:76
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:116
 #, kde-format
 msgctxt "VPNC encryption method"
 msgid "None (completely insecure)"
-msgstr ""
+msgstr "Nav (pilnīgi nedroša)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:83
-#, fuzzy, kde-format
-#| msgid "DNS Servers:"
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:124
+#, kde-format
 msgid "NAT traversal:"
-msgstr "DNS serveri:"
+msgstr "NAT apstaigāšana:"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:86
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:128
 #, kde-format
 msgid "NAT traversal method to use."
-msgstr ""
+msgstr "Izmantojamā NAT apstaigāšanas metode."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:90
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:132
 #, kde-format
 msgctxt "NAT traversal method"
 msgid "NAT-T when available (default)"
-msgstr ""
+msgstr "NAT-T, kad pieejams (noklusējuma)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:90
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:132
 #, kde-format
 msgctxt "NAT traversal method"
 msgid "NAT-T always"
-msgstr ""
+msgstr "NAT-T vienmēr"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:90
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:132
 #, kde-format
 msgctxt "NAT traversal method"
 msgid "Cisco UDP"
-msgstr ""
+msgstr "Cisco UDP"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:90
-#, fuzzy, kde-format
-#| msgid "Disabled"
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:132
+#, kde-format
 msgctxt "NAT traversal method"
 msgid "Disabled"
-msgstr "Izslēgts"
+msgstr "Izslēgta"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:97
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:140
 #, kde-format
 msgid "IKE DH Group:"
-msgstr ""
+msgstr "IKE DH grupa:"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:100
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:144
 #, kde-format
 msgid "Name of the IKE DH group."
-msgstr ""
+msgstr "IKE DH grupas nosaukums."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:104
-#, fuzzy, kde-format
-#| msgctxt "wireless network cipher"
-#| msgid "Group WEP104"
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:148
+#, kde-format
 msgctxt "IKE DH group"
 msgid "DH Group 1"
-msgstr "Grupas WEP104"
+msgstr "DH 1. grupa"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:104
-#, fuzzy, kde-format
-#| msgid "1 (default)"
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:148
+#, kde-format
 msgctxt "IKE DH group"
 msgid "DH Group 2 (default)"
-msgstr "1 (noklusējuma)"
+msgstr "DH 2. grupa (noklusējuma)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:104
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:148
 #, kde-format
 msgctxt "IKE DH group"
 msgid "DH Group 5"
-msgstr ""
+msgstr "DH 5. grupa"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:111
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:156
 #, kde-format
 msgid "Perfect Forward Secrecy:"
-msgstr ""
+msgstr "Perfekta turpmākā slepenība (PFS):"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:114
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:160
 #, kde-format
 msgid "Diffie-Hellman group to use for PFS."
-msgstr ""
+msgstr "PFS izmantojamā Difija–Helmana grupa."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:118
-#, fuzzy, kde-format
-#| msgid "1 (default)"
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:164
+#, kde-format
 msgctxt "Perfect Forward Secrecy"
 msgid "Server (default)"
-msgstr "1 (noklusējuma)"
+msgstr "Serveris (noklusējuma)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:118
-#, fuzzy, kde-format
-#| msgid "None"
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:164
+#, kde-format
 msgctxt "Perfect Forward Secrecy"
 msgid "None"
 msgstr "Nav"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:118
-#, fuzzy, kde-format
-#| msgctxt "wireless network cipher"
-#| msgid "Group WEP104"
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:164
+#, kde-format
 msgctxt "Perfect Forward Secrecy"
 msgid "DH Group 1"
-msgstr "Grupas WEP104"
+msgstr "DH 1. grupa"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:118
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:164
 #, kde-format
 msgctxt "Perfect Forward Secrecy"
 msgid "DH Group 2"
-msgstr ""
+msgstr "DH 2. grupa"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:118
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:164
 #, kde-format
 msgctxt "Perfect Forward Secrecy"
 msgid "DH Group 5"
-msgstr ""
+msgstr "DH 5. grupa"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:125
-#, fuzzy, kde-format
-#| msgid "IPv4 Address"
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:172
+#, kde-format
 msgid "Local Port:"
-msgstr "IPv4 adrese"
+msgstr "Lokālais ports:"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:127
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:174
 #, kde-format
 msgid ""
 "Local port to use (0-65535). 0 (default value) means random port. 500 is "
 "vpnc's default."
 msgstr ""
+"Izmantojamais lokālais ports (0–65535). 0 (noklusējuma vērtība) nozīmē "
+"nejauši izvēlētu portu. 500 ir „vpnc“ noklusējuma ports."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:145
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:194
 #, kde-format
 msgid "Disable dead peer detection"
-msgstr ""
+msgstr "Izslēgt nereaģējošas puses noteikšanu"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:147
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:196
 #, kde-format
 msgid "Disable sending DPD packets (set timeout to 0)."
-msgstr ""
+msgstr "Izslēgt DPD pakešu sūtīšanu (iestatīt noildzi uz 0)."
 
 #: editorqml/qml/vpn/vpnc/VpncAuth.qml:36
-#, fuzzy, kde-format
-#| msgid "Password:"
+#, kde-format
 msgid "Group Password:"
-msgstr "Parole:"
-
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:18
-#: editorqml/qml/vpn/wireguard/WireguardPeers.qml:26
-#, fuzzy, kde-format
-#| msgid "Store password for this user only (encrypted)"
-msgid "Store secret for this user only (encrypted)"
-msgstr "Saglabāt paroli tikai šim lietotājam (šifrēta)"
+msgstr "Grupas parole:"
 
 #: editorqml/qml/vpn/wireguard/Wireguard.qml:19
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:26
-#, fuzzy, kde-format
-#| msgid "Store password for all users (not encrypted)"
-msgid "Store secret for all users (not encrypted)"
-msgstr "Saglabāt paroli visiem lietotājiem (nešifrēta)"
+#, kde-format
+msgid "Store secret for this user only (encrypted)"
+msgstr "Saglabāt noslēpumu tikai šim lietotājam (šifrētu)"
 
 #: editorqml/qml/vpn/wireguard/Wireguard.qml:20
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:26
-#, fuzzy, kde-format
-#| msgid "This password is not required"
+#, kde-format
+msgid "Store secret for all users (not encrypted)"
+msgstr "Saglabāt noslēpumu visiem lietotājiem (nešifrētu)"
+
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:21
+#: editorqml/qml/vpn/wireguard/WireguardPeers.qml:26
+#, kde-format
 msgid "This secret is not required"
-msgstr "Šī parole nav obligāta"
+msgstr "Šis noslēpums nav nepieciešams"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:36
-#, fuzzy, kde-format
-#| msgid "Name"
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:81
+#, kde-format
 msgid "Name:"
-msgstr "Nosaukums"
+msgstr "Nosaukums:"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:39
-#, fuzzy, kde-format
-#| msgid "The name of the Wi-Fi network to connect to"
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:85
+#, kde-format
 msgid "Name of the network interface this connection creates."
-msgstr "„Wi-Fi“ tīkla nosaukums, ar kuru savienoties"
+msgstr "Tīkla saskarnes nosaukums, ko izveido šis savienojums."
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:51
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:99
 #, kde-format
 msgid "The private key of this interface, as a base64 string."
-msgstr ""
+msgstr "Šīs saskarnes privātā atslēga kā base64 virkne."
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:71
-#, fuzzy, kde-format
-#| msgid "Listen port:"
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:122
+#, kde-format
 msgid "Listen Port:"
 msgstr "Klausīšanās ports:"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:73
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:124
 #, kde-format
 msgid "Port to listen on. Automatic lets WireGuard choose one."
 msgstr ""
+"Ports, kurā klausīties. „Automātiski“ ļauj „WireGuard“ to izvēlēties pašam."
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:90
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:142
 #, kde-format
 msgid "Firewall mark to apply to outgoing packets. Zero disables it."
-msgstr ""
+msgstr "Ugunsmūra atzīme, ko piešķirt izejošajām paketēm. Nulle to izslēdz."
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:117
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:172
 #, kde-format
 msgid "Add routes for the peers' allowed IPs"
-msgstr ""
+msgstr "Pievienot maršrutus dalībnieku atļautajām IP adresēm"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:119
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:174
 #, kde-format
 msgid "Turn this off to route the tunnel yourself."
-msgstr ""
+msgstr "Izslēdziet šo, lai tuneļa maršrutus iestatītu paši."
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:136
-#, fuzzy, kde-format
-#| msgid "Peers…"
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:193
+#, kde-format
 msgctxt "@action:button"
 msgid "Peers…"
 msgstr "Dalībnieki…"
 
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:29
-#, fuzzy, kde-format
-#| msgid "Peer 1"
+#, kde-format
 msgctxt "@title:tab numbered WireGuard peer"
 msgid "Peer %1"
-msgstr "1. dalībnieks"
+msgstr "%1. dalībnieks"
 
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:172
-#, fuzzy, kde-format
-#| msgid "Add new Peer"
+#, kde-format
 msgctxt "@action:button"
 msgid "Add new Peer"
 msgstr "Pievienot jaunu dalībnieku"
 
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:182
-#, fuzzy, kde-format
-#| msgid "Remove this Peer"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove this Peer"
 msgstr "Noņemt šo dalībnieku"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:27
-#, fuzzy, kde-format
-#| msgid "Connection"
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:22
+#, kde-format
 msgctxt "@title:group"
 msgid "Connection"
 msgstr "Savienojums"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
-#, fuzzy, kde-format
-#| msgid "Infrastructure"
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:69
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Infrastructure"
 msgstr "Infrastruktūra"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
-#, fuzzy, kde-format
-#| msgid "Ad-hoc"
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:69
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Ad-hoc"
 msgstr "Ad-hoc"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
-#, fuzzy, kde-format
-#| msgid "Access Point"
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:69
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Access Point"
 msgstr "Piekļuves punkts"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:90
-#, fuzzy, kde-format
-#| msgid "Advanced"
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:80
+#, kde-format
 msgctxt "@title:group"
 msgid "Advanced"
 msgstr "Papildu"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:115
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:107
 #, kde-format
 msgctxt "@item BSSID (MAC address) followed by signal strength"
 msgid "%1 (%2%)"
 msgstr "%1 (%2 %)"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:119
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:111
 #, kde-format
 msgid "Frequency: %1 MHz"
 msgstr "Frekvence: %1 MHz"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:124
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:116
 #, kde-format
 msgid "Channel: %1"
 msgstr "Kanāls: %1"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:131
 #, kde-format
 msgctxt "@item wireless band"
 msgid "Automatic"
 msgstr "Automātiski"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
-#, fuzzy, kde-format
-#| msgid "A (5 GHz)"
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:131
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "A (5 GHz)"
 msgstr "A (5 GHz)"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
-#, fuzzy, kde-format
-#| msgid "B/G (2.4 GHz)"
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:131
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "B/G (2.4 GHz)"
 msgstr "B/G (2,4 GHz)"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:229
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:232
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:95
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:98
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:234
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:237
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:137
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:140
 #, kde-format
 msgctxt "@item MTU is automatically determined"
 msgid "Automatic"
 msgstr "Automātiski"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:229
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:95
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:234
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:137
 #, kde-format
 msgctxt "@item:intext MTU size, %1 is the number of bytes"
 msgid "%1 bytes"
@@ -7033,7 +6840,7 @@ msgstr "Anonīms"
 #, kde-format
 msgctxt "@item:inlist authentication mode"
 msgid "Authenticated"
-msgstr "Autentifikācija"
+msgstr "Autentificēts"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapFast.qml:116
 #, kde-format
@@ -7063,22 +6870,19 @@ msgid "*.der *.pem *.crt *.cer"
 msgstr "*.der *.pem *.crt *.cer"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:133
-#, fuzzy, kde-format
-#| msgid "Automatic"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Automatic"
 msgstr "Automātiski"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:133
-#, fuzzy, kde-format
-#| msgid "Version 0"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Version 0"
 msgstr "0. versija"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:133
-#, fuzzy, kde-format
-#| msgid "Version 1"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Version 1"
 msgstr "1. versija"
@@ -7103,47 +6907,41 @@ msgstr "Atslēgas (*.der *.pem *.p12 *.key)"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
-#, fuzzy, kde-format
-#| msgid "TLS"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "TLS"
 msgstr "TLS"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
-#, fuzzy, kde-format
-#| msgid "PWD"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "PWD"
 msgstr "PWD"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
-#, fuzzy, kde-format
-#| msgid "FAST"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "FAST"
 msgstr "FAST"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
-#, fuzzy, kde-format
-#| msgid "Tunneled TLS (TTLS)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Tunneled TLS (TTLS)"
-msgstr "Tunelēts TLS (TLLS)"
+msgstr "Tunelēts TLS (TTLS)"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
 #: editorqml/qml/wifisecurity/WiredSecurityForm.qml:39
-#, fuzzy, kde-format
-#| msgid "Protected EAP (PEAP)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Protected EAP (PEAP)"
 msgstr "Aizsargāts EAP (PEAP)"
 
 #: editorqml/qml/wifisecurity/authentication/enterprise/WpaEnterprise.qml:26
-#, fuzzy, kde-format
-#| msgid "LEAP"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "LEAP"
 msgstr "LEAP"
@@ -7163,22 +6961,19 @@ msgid "Key index:"
 msgstr "Atslēgas indekss:"
 
 #: editorqml/qml/wifisecurity/authentication/WepKey.qml:44
-#, fuzzy, kde-format
-#| msgid "Open System"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Open System"
 msgstr "Atvērta sistēma"
 
 #: editorqml/qml/wifisecurity/authentication/WepKey.qml:44
-#, fuzzy, kde-format
-#| msgid "Shared Key"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Shared Key"
-msgstr "Kopīgota atslēga"
+msgstr "Koplietota atslēga"
 
 #: editorqml/qml/wifisecurity/DnsList.qml:15
-#, fuzzy, kde-format
-#| msgid "DNS Servers"
+#, kde-format
 msgctxt "@title:window"
 msgid "DNS Servers"
 msgstr "DNS serveri"
@@ -7203,115 +6998,89 @@ msgstr "WPA/WPA2 Personal"
 msgid "WPA/WPA2 Enterprise"
 msgstr "WPA/WPA2 Enterprise"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:56
-#, fuzzy, kde-format
-#| msgid ""
-#| "This option locks this connection to the network device specified by its\n"
-#| "permanent MAC address entered here. Example: 00:11:22:33:44:55"
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:91
+#, kde-format
 msgid ""
 "This option locks this connection to the network device specified by its "
 "permanent MAC address entered here. Example: 00:11:22:33:44:55"
 msgstr ""
-"Šī opcija slēdz šo savienojumu ar tīkla ierīci, kas ir norādīta pēc tās\n"
-"pastāvīgās šeit ievadītās MAC adreses. Piemēram, 00:11:22:33:44:55"
+"Šī opcija piesaista savienojumu tīkla ierīcei, kas norādīta ar šeit ievadīto "
+"tās pastāvīgo MAC adresi. Piemēram: 00:11:22:33:44:55"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:74
-#, fuzzy, kde-format
-#| msgid ""
-#| "The MAC address entered here will be used as hardware address for the\n"
-#| "network device this connection is activated on. This feature is known as "
-#| "MAC\n"
-#| "cloning or spoofing. Example 11:22:33:44:55"
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:114
+#, kde-format
 msgid ""
 "The MAC address entered here will be used as hardware address for the "
 "network device this connection is activated on. This feature is known as MAC "
 "cloning or spoofing. Example: 11:22:33:44:55:66"
 msgstr ""
-"Te ierakstītā MAC adrese tiks izmantota kā aparatūras adrese tīkla\n"
-"ierīcei, ar kuru darbosies šis savienojums. Šī iespēja ir pazīstama kā\n"
-"MAC klonēšana vai viltošana. Piemērs, 11:22:33:44:55"
+"Šeit ievadītā MAC adrese tiks izmantota kā aparatūras adrese tīkla ierīcei, "
+"kurā tiek aktivizēts šis savienojums. Šī iespēja ir pazīstama kā MAC "
+"klonēšana vai viltošana. Piemēram: 11:22:33:44:55:66"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:107
-#, fuzzy, kde-format
-#| msgid ""
-#| "Only transmit packets of the specified size or smaller, breaking larger "
-#| "packets up\n"
-#| "into multiple Ethernet frames"
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:149
+#, kde-format
 msgid ""
 "Only transmit packets of the specified size or smaller, breaking larger "
 "packets up into multiple Ethernet frames"
 msgstr ""
-"Sūtīt tikai norādīta izmēra vai mazākas pakotnes, lielas pakotnes\n"
-"sadalot mazākos „Ethernet“ kadros"
+"Sūtīt tikai norādītā izmēra vai mazākas paketes, lielākas paketes sadalot "
+"vairākos „Ethernet“ kadros"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:114
-#, fuzzy, kde-format
-#| msgid "Ignore"
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:158
+#, kde-format
 msgctxt "@item:inlistbox link negotiation"
 msgid "Ignore"
 msgstr "Ignorēt"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:114
-#, fuzzy, kde-format
-#| msgid "Automatic"
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:158
+#, kde-format
 msgctxt "@item:inlistbox link negotiation"
 msgid "Automatic"
 msgstr "Automātiski"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:114
-#, fuzzy, kde-format
-#| msgid "Manual"
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:158
+#, kde-format
 msgctxt "@item:inlistbox link negotiation"
 msgid "Manual"
 msgstr "Manuāli"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:122
-#, fuzzy, kde-format
-#| msgid ""
-#| "Device link negotiation. If “Manual” is chosen, “Speed” and “Duplex” "
-#| "values will be forced without checking\n"
-#| "the device compatibility. If unsure, leave here “Ignore” or pick "
-#| "“Automatic”."
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:166
+#, kde-format
 msgid ""
 "Device link negotiation. If “Manual” is chosen, “Speed” and “Duplex” values "
 "will be forced without checking the device compatibility. If unsure, leave "
 "here “Ignore” or pick “Automatic”."
 msgstr ""
-"Ierīces savienojuma vienošanās. Izvēloties „manuāli“, tad „ātruma“ un "
-"„dupleksa“ vērtības tiks uzspiestas,\n"
-"nepārbaudot ierīces saderību. Ja nezināt atstājiet te „ignorēt“ vai atlasiet "
-"„automātiski“."
+"Ierīces saites vienošanās. Ja izvēlēts „Manuāli“, „Ātrums“ un „Duplekss“ "
+"vērtības tiks uzspiestas, nepārbaudot ierīces saderību. Ja šaubāties, "
+"atstājiet „Ignorēt“ vai izvēlieties „Automātiski“."
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:128
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:171
 #, kde-format
 msgid "Speed:"
 msgstr "Ātrums:"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:159
-#, fuzzy, kde-format
-#| msgid "Half"
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:207
+#, kde-format
 msgctxt "@item:inlistbox duplex mode"
 msgid "Half"
-msgstr "Puses"
+msgstr "Pusdupleksais"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:159
-#, fuzzy, kde-format
-#| msgid "Full"
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:207
+#, kde-format
 msgctxt "@item:inlistbox duplex mode"
 msgid "Full"
-msgstr "Pilns"
+msgstr "Pilndupleksais"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:167
-#, fuzzy, kde-format
-#| msgid ""
-#| "Request that the device use the specified duplex mode. Either \"half\" or "
-#| "\"full\""
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:215
+#, kde-format
 msgid ""
 "Request that the device use the specified duplex mode. Either “Half” or "
 "“Full”"
 msgstr ""
-"Pieprasīt, lai ierīce izmantotu noteiktu dupleksa režīmu. Vai nu „puses“ vai "
-"„pilnu“"
+"Pieprasīt, lai ierīce izmanto norādīto dupleksa režīmu: „Pusdupleksais“ vai "
+"„Pilndupleksais“"
 
 #: editorqml/settings/generalSettings/advancedpermissionsmodel.cpp:48
 #, kde-format
@@ -7321,43 +7090,33 @@ msgstr "N/P"
 
 #: editorqml/settings/ipv4settings/ipv4routetablemodel.cpp:105
 #: editorqml/settings/ipv6settings/ipv6routetablemodel.cpp:107
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 address"
-#| msgid "Address"
+#, kde-format
 msgctxt "@title:column"
 msgid "Address"
 msgstr "Adrese"
 
 #: editorqml/settings/ipv4settings/ipv4routetablemodel.cpp:107
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 netmask"
-#| msgid "Netmask"
+#, kde-format
 msgctxt "@title:column"
 msgid "Netmask"
 msgstr "Tīkla maska"
 
 #: editorqml/settings/ipv4settings/ipv4routetablemodel.cpp:109
 #: editorqml/settings/ipv6settings/ipv6routetablemodel.cpp:111
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 gateway"
-#| msgid "Gateway"
+#, kde-format
 msgctxt "@title:column"
 msgid "Gateway"
 msgstr "Vārteja"
 
 #: editorqml/settings/ipv4settings/ipv4routetablemodel.cpp:111
 #: editorqml/settings/ipv6settings/ipv6routetablemodel.cpp:113
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv4 route metric"
-#| msgid "Metric"
+#, kde-format
 msgctxt "@title:column"
 msgid "Metric"
 msgstr "Metrika"
 
 #: editorqml/settings/ipv6settings/ipv6routetablemodel.cpp:109
-#, fuzzy, kde-format
-#| msgctxt "Header text for IPv6 prefix"
-#| msgid "Prefix"
+#, kde-format
 msgctxt "@title:column IPv6 prefix length"
 msgid "Prefix"
 msgstr "Prefikss"
@@ -7365,76 +7124,73 @@ msgstr "Prefikss"
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:74
 #, kde-format
 msgid "Choose a Passkey"
-msgstr ""
+msgstr "Izvēlieties piekļuves atslēgu"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:76
 #, kde-format
 msgid "Use your security key with %1"
-msgstr ""
+msgstr "Izmantojiet savu drošības atslēgu ar „%1“"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:80
-#, fuzzy, kde-format
-#| msgid "Not required"
+#, kde-format
 msgid "PIN Required"
-msgstr "Nav pieprasīts"
+msgstr "Nepieciešams PIN"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:82
-#, fuzzy, kde-format
-#| msgid "Not required"
+#, kde-format
 msgid "New PIN Required"
-msgstr "Nav pieprasīts"
+msgstr "Nepieciešams jauns PIN"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:84
-#, fuzzy, kde-format
-#| msgid "Not required"
+#, kde-format
 msgid "Change PIN Required"
-msgstr "Nav pieprasīts"
+msgstr "Nepieciešams nomainīt PIN"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:87
 #, kde-format
 msgid "Something went wrong"
-msgstr ""
+msgstr "Kaut kas nogāja greizi"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:103
 #, kde-format
 msgid "Which passkey do you want to use for %1?"
-msgstr ""
+msgstr "Kuru piekļuves atslēgu vēlaties izmantot „%1“?"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:105
 #, kde-format
 msgid "Touch your security key again to complete the request."
 msgstr ""
+"Lai pabeigtu pieprasījumu, vēlreiz pieskarieties savai drošības atslēgai."
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:109
 #, kde-format
 msgid "Enter the PIN for your security key"
-msgstr ""
+msgstr "Ievadiet drošības atslēgas PIN"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:111
 #, kde-format
 msgid "Set new PIN for your security key"
-msgstr ""
+msgstr "Iestatiet drošības atslēgai jaunu PIN"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:113
 #, kde-format
 msgid "Change PIN for your security key"
-msgstr ""
+msgstr "Nomainiet drošības atslēgas PIN"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:123
 #, kde-format
 msgid "Request Timeout"
-msgstr ""
+msgstr "Pieprasījuma noildze"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:125
-#, fuzzy, kde-format
-#| msgid "Not required"
+#, kde-format
 msgid "Key not registered"
-msgstr "Nav pieprasīts"
+msgstr "Atslēga nav reģistrēta"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:127
 #, kde-format
 msgid "You already registered this device. Try again with device"
-msgstr ""
+msgstr "Šī ierīce jau ir reģistrēta. Mēģiniet vēlreiz ar ierīci"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:129
 #, kde-format
@@ -7442,6 +7198,8 @@ msgid ""
 "The security key is locked because the wrong PIN was entered too many times. "
 "To unlock it, remove and reinsert it."
 msgstr ""
+"Drošības atslēga ir bloķēta, jo pārāk daudz reižu ievadīts nepareizs PIN. "
+"Lai to atbloķētu, izņemiet to un ievietojiet vēlreiz."
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:131
 #, kde-format
@@ -7449,27 +7207,31 @@ msgid ""
 "The security key is locked because the wrong PIN was entered too many times. "
 "You'll need to reset the security key."
 msgstr ""
+"Drošības atslēga ir bloķēta, jo pārāk daudz reižu ievadīts nepareizs PIN. "
+"Jums būs jāatiestata drošības atslēga."
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:133
 #, kde-format
 msgid ""
 "Authenticator removed during verification. Please reinsert and try again"
 msgstr ""
+"Pārbaudes laikā autentifikators tika izņemts. Ievietojiet to vēlreiz un "
+"mēģiniet no jauna"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:135
 #, kde-format
 msgid "Authenticator doesn't have resident key support"
-msgstr ""
+msgstr "Autentifikators neatbalsta rezidentās atslēgas"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:137
 #, kde-format
 msgid "Authenticator missing user verification"
-msgstr ""
+msgstr "Autentifikatoram trūkst lietotāja pārbaudes"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:139
 #, kde-format
 msgid "Authenticator missing Large Blob support"
-msgstr ""
+msgstr "Autentifikatoram trūkst „Large Blob“ atbalsta"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:141
 #, kde-format
@@ -7477,81 +7239,80 @@ msgid ""
 "The security token does not support the server’s required authentication "
 "method."
 msgstr ""
+"Drošības marķieris neatbalsta servera pieprasīto autentifikācijas metodi."
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:143
 #, kde-format
 msgid "Storage Full"
-msgstr ""
+msgstr "Krātuve ir pilna"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:145
 #, kde-format
 msgid "User consent denied"
-msgstr ""
+msgstr "Lietotājs nedeva piekrišanu"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:147
 #, kde-format
 msgid "User Cancelled Request"
-msgstr ""
+msgstr "Lietotājs atcēla pieprasījumu"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:176
 #, kde-format
 msgid "Internal User Verification Locked"
-msgstr ""
+msgstr "Iekšējā lietotāja pārbaude ir bloķēta"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:178
 #, kde-format
 msgid "Wrong PIN. %1 attempt remaining."
 msgid_plural "Wrong PIN. %1 attempts remaining."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Nepareizs PIN. Atlicis %1 mēģinājums."
+msgstr[1] "Nepareizs PIN. Atlikuši %1 mēģinājumi."
+msgstr[2] "Nepareizs PIN. Atlicis %1 mēģinājumu."
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:180
 #, kde-format
 msgid "Too Short. %1 attempt remaining."
 msgid_plural "Too Short. %1 attempts remaining."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Pārāk īss. Atlicis %1 mēģinājums."
+msgstr[1] "Pārāk īss. Atlikuši %1 mēģinājumi."
+msgstr[2] "Pārāk īss. Atlicis %1 mēģinājumu."
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:182
 #, kde-format
 msgid "Invalid Characters. %1 attempt remaining."
 msgid_plural "Invalid Characters. %1 attempts remaining."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Nederīgas rakstzīmes. Atlicis %1 mēģinājums."
+msgstr[1] "Nederīgas rakstzīmes. Atlikuši %1 mēģinājumi."
+msgstr[2] "Nederīgas rakstzīmes. Atlicis %1 mēģinājumu."
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:184
 #, kde-format
 msgid "Same as current PIN. %1 attempt remaining."
 msgid_plural "Same as current PIN. %1 attempts remaining."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Tāds pats kā pašreizējais PIN. Atlicis %1 mēģinājums."
+msgstr[1] "Tāds pats kā pašreizējais PIN. Atlikuši %1 mēģinājumi."
+msgstr[2] "Tāds pats kā pašreizējais PIN. Atlicis %1 mēģinājumu."
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:197
 #, kde-format
 msgctxt "@action:button submit the entered PIN"
 msgid "Next"
-msgstr ""
+msgstr "Tālāk"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:197
 #, kde-format
 msgctxt "@action:button"
 msgid "OK"
-msgstr ""
+msgstr "Labi"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:217
 #, kde-format
 msgctxt "@action:button"
 msgid "Close"
-msgstr ""
+msgstr "Aizvērt"
 
 #: editorqml/settings/vpn/openconnect/openconnectwebauth.cpp:217
-#, fuzzy, kde-format
-#| msgctxt "@action:button Cancel connecting to network"
-#| msgid "Cancel"
+#, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
 msgstr "Atcelt"
@@ -7559,30 +7320,27 @@ msgstr "Atcelt"
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:65
 #, kde-format
 msgid "OTP"
-msgstr ""
+msgstr "OTP"
 
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:65
-#, fuzzy, kde-format
-#| msgid "Authentication"
+#, kde-format
 msgid "authenticator"
-msgstr "Autentifikācija"
+msgstr "autentifikators"
 
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:65
 #, kde-format
 msgid "code"
-msgstr ""
+msgstr "kods"
 
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:65
 #, kde-format
 msgid "token"
-msgstr ""
+msgstr "marķieris"
 
 #: editorqml/settings/vpn/openvpn/openvpnauth.cpp:65
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Enter Password"
+#, kde-format
 msgid "one-time password"
-msgstr "Ievadiet paroli:"
+msgstr "vienreizējā parole"
 
 #: editorqml/settings/wificonnectionsettings/wifisetting.cpp:292
 #, kde-format
@@ -7591,99 +7349,85 @@ msgid "Automatic"
 msgstr "Automātiski"
 
 #: handler.cpp:142
-#, fuzzy, kde-format
-#| msgid "Plasma is missing support for '%1' VPN connections."
+#, kde-format
 msgctxt "@info:status"
 msgid "Plasma is missing support for '%1' VPN connections."
 msgstr "„Plasma“ trūkst atbalsta „%1“ VPN savienojumiem."
 
 #: handler.cpp:145
-#, fuzzy, kde-format
-#| msgid "Report Bug"
+#, kde-format
 msgctxt "@action:button"
 msgid "Report Bug"
 msgstr "Ziņot par kļūdu"
 
 #: handler.cpp:168
-#, fuzzy, kde-format
-#| msgid "NetworkManager is missing support for '%1' VPN connections."
+#, kde-format
 msgctxt "@info:status"
 msgid "NetworkManager is missing support for '%1' VPN connections."
-msgstr "Tīkla pārvaldniekam trūkst atbalsta „%1“ VPN savienojumiem."
+msgstr "„NetworkManager“ trūkst atbalsta „%1“ VPN savienojumiem."
 
 #: handler.cpp:171
-#, fuzzy, kde-format
-#| msgid "Install"
+#, kde-format
 msgctxt "@action:button"
 msgid "Install"
 msgstr "Instalēt"
 
 #: handler.cpp:217
-#, fuzzy, kde-format
-#| msgid "Failed to activate %1"
+#, kde-format
 msgctxt "@title"
 msgid "Failed to activate %1"
 msgstr "Neizdevās aktivizēt „%1“"
 
 #: handler.cpp:391 handler.cpp:420
-#, fuzzy, kde-format
-#| msgid "Failed to add connection %1"
+#, kde-format
 msgctxt "@title"
 msgid "Failed to add connection %1"
 msgstr "Neizdevās pievienot savienojumu „%1“"
 
 #: handler.cpp:398 handler.cpp:429
-#, fuzzy, kde-format
-#| msgid "Connection %1 has been added"
+#, kde-format
 msgctxt "@info:status"
 msgid "Connection %1 has been added"
 msgstr "Savienojums „%1“ ir pievienots"
 
 #: handler.cpp:468
-#, fuzzy, kde-format
-#| msgid "Failed to add %1"
+#, kde-format
 msgctxt "@title"
 msgid "Failed to add %1"
 msgstr "Neizdevās pievienot „%1“"
 
 #: handler.cpp:508
-#, fuzzy, kde-format
-#| msgid "Failed to deactivate %1"
+#, kde-format
 msgctxt "@title"
 msgid "Failed to deactivate %1"
 msgstr "Neizdevās deaktivizēt „%1“"
 
 #: handler.cpp:646
-#, fuzzy, kde-format
-#| msgid "Failed to remove %1"
+#, kde-format
 msgctxt "@title"
 msgid "Failed to forget %1"
-msgstr "Neizdevās noņemt „%1“"
+msgstr "Neizdevās aizmirst „%1“"
 
 #: handler.cpp:653
-#, fuzzy, kde-format
-#| msgid "Connection %1 has been removed"
+#, kde-format
 msgctxt "@info:status"
 msgid "Connection %1 has been forgotten"
-msgstr "Savienojums „%1“ ir noņemts"
+msgstr "Savienojums „%1“ ir aizmirsts"
 
 #: handler.cpp:672
-#, fuzzy, kde-format
-#| msgid "Failed to update connection %1"
+#, kde-format
 msgctxt "@title"
 msgid "Failed to update connection %1"
 msgstr "Neizdevās atjaunināt savienojumu „%1“"
 
 #: handler.cpp:679
-#, fuzzy, kde-format
-#| msgid "Connection %1 has been updated"
+#, kde-format
 msgctxt "@info:status"
 msgid "Connection %1 has been updated"
 msgstr "Savienojums „%1“ ir atjaunināts"
 
 #: handler.cpp:885
-#, fuzzy, kde-format
-#| msgid "Failed to create hotspot %1"
+#, kde-format
 msgctxt "@title"
 msgid "Failed to create hotspot %1"
 msgstr "Neizdevās izveidot tīklāju „%1“"
@@ -7723,7 +7467,7 @@ msgstr "Vadu „Ethernet“ tīkla apraksts"
 #: models/creatableconnectionsmodel.cpp:163
 #, kde-format
 msgid "Wired Ethernet (shared)"
-msgstr "Vadu „Ethernet“ (kopīgots)"
+msgstr "Vadu „Ethernet“ (koplietots)"
 
 #: models/creatableconnectionsmodel.cpp:175
 #: models/creatableconnectionsmodel.cpp:182
@@ -7734,7 +7478,7 @@ msgstr "„Wi-Fi“ apraksts"
 #: models/creatableconnectionsmodel.cpp:180
 #, kde-format
 msgid "Wi-Fi (shared)"
-msgstr "Wi-Fi (kopīgots)"
+msgstr "Wi-Fi (koplietots)"
 
 #: models/creatableconnectionsmodel.cpp:191
 #: models/creatableconnectionsmodel.cpp:201
@@ -7854,17 +7598,17 @@ msgstr "Savienojas ar „%1“"
 #: networkstatus.cpp:225
 #, kde-format
 msgid "Connected to %1 (no connectivity)"
-msgstr "Savienojas ar „%1“ (nav savienojamības)"
+msgstr "Savienots ar „%1“ (nav savienojamības)"
 
 #: networkstatus.cpp:228
 #, kde-format
 msgid "Connected to %1 (limited connectivity)"
-msgstr "Savienojas ar „%1“ (ierobežota savienojamība)"
+msgstr "Savienots ar „%1“ (ierobežota savienojamība)"
 
 #: networkstatus.cpp:231
 #, kde-format
 msgid "Connected to %1 (log in required)"
-msgstr "Savienojas ar „%1“ (jāierakstās)"
+msgstr "Savienots ar „%1“ (jāpierakstās)"
 
 #: networkstatus.cpp:234
 #, kde-format
@@ -7875,12 +7619,12 @@ msgstr "Savienots ar „%1“"
 #, kde-format
 msgctxt "@info:status"
 msgid "NetworkManager service is not running"
-msgstr "„NetworkManager“ serviss nav palaists"
+msgstr "„NetworkManager“ pakalpojums nav palaists"
 
 #: networkstatus.cpp:264
 #, kde-format
 msgid "NetworkManager 0.9.8 required, found %1."
-msgstr "Nepieciešamas Tīkla pārvaldnieks 0.9.8, atrasts %1."
+msgstr "Nepieciešams „NetworkManager“ 0.9.8, atrasts %1."
 
 #: networkstatus.cpp:267
 #, kde-format
@@ -7889,15 +7633,13 @@ msgid "Unknown"
 msgstr "Nezināms"
 
 #: qml/ConnectionItemDelegate.qml:104
-#, fuzzy, kde-format
-#| msgid "Disconnect"
+#, kde-format
 msgctxt "@action:button disconnect from network"
 msgid "Disconnect"
 msgstr "Atvienoties"
 
 #: qml/ConnectionItemDelegate.qml:111
-#, fuzzy, kde-format
-#| msgid "Configure"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure"
 msgstr "Konfigurēt"
@@ -7906,28 +7648,25 @@ msgstr "Konfigurēt"
 #, kde-format
 msgctxt "@action:button forget network connection"
 msgid "Forget"
-msgstr ""
+msgstr "Aizmirst"
 
 #: qml/ConnectionItemDelegate.qml:148
-#, fuzzy, kde-format
-#| msgid "Connected to %1"
+#, kde-format
 msgctxt "@title:window"
 msgid "Connect to %1"
-msgstr "Savienots ar „%1“"
+msgstr "Savienoties ar „%1“"
 
 #: qml/ForgetConnectionDialog.qml:15
-#, fuzzy, kde-format
-#| msgid "New Connection (%1)"
+#, kde-format
 msgctxt "@title:window"
 msgid "Forget Connection"
-msgstr "Jauns savienojums (%1)"
+msgstr "Aizmirst savienojumu"
 
 #: qml/ForgetConnectionDialog.qml:16
-#, fuzzy, kde-format
-#| msgid "Failed to update connection %1"
+#, kde-format
 msgctxt "@info"
 msgid "Forget the connection “%1”?"
-msgstr "Neizdevās atjaunināt savienojumu „%1“"
+msgstr "Vai aizmirst savienojumu „%1“?"
 
 #: qml/TrafficMonitor.qml:37 qml/TrafficMonitor.qml:112
 #, kde-format
@@ -7945,39 +7684,30 @@ msgid "Download"
 msgstr "Lejupielāde"
 
 #, fuzzy
-#~| msgid "Authentication"
 #~ msgid "FortiSSLVPN Authentication"
 #~ msgstr "Autentifikācija"
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "Enter Password"
 #~ msgid "One Time Password"
 #~ msgstr "Ievadiet paroli:"
 
 #, fuzzy
-#~| msgid "WireGuard VPN"
 #~ msgid "Libreswan VPN"
 #~ msgstr "„WireGuard“ VPN"
 
 #, fuzzy
-#~| msgid "Authentication"
 #~ msgid "VPNC Authentication"
 #~ msgstr "Autentifikācija"
 
 #, fuzzy
-#~| msgctxt "Networking is inactive and all devices are disabled"
-#~| msgid "Inactive"
 #~ msgid "Adaptive"
 #~ msgstr "Neaktīva"
 
 #, fuzzy
-#~| msgid "PAP"
 #~ msgid "TAP"
 #~ msgstr "PAP"
 
 #, fuzzy
-#~| msgid "1 (default)"
 #~ msgid "Server (0)"
 #~ msgstr "1 (noklusējuma)"
 

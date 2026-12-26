@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-nm package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-26 01:06+0000\n"
-"PO-Revision-Date: 2024-04-26 13:54+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 24.02.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #: strongswanauth.cpp:62
 #, kde-format
@@ -31,11 +32,10 @@ msgid "Private Key Password:"
 msgstr "Privātās atslēgas parole:"
 
 #: strongswanauth.cpp:66
-#, fuzzy, kde-format
-#| msgid "Private key:"
+#, kde-format
 msgctxt "@label:textbox password label for the pre-shared key"
 msgid "Pre-shared key:"
-msgstr "Privātā atslēga:"
+msgstr "Iepriekš koplietota atslēga:"
 
 #: strongswanauth.cpp:68
 #, kde-format
@@ -50,7 +50,7 @@ msgid ""
 "Configuration uses ssh-agent for authentication, but no ssh-agent found "
 "running."
 msgstr ""
-"Konfigurācija autentifikācijai izmanto SSH aģentu, bet nav atrasts ieslēgts "
+"Konfigurācija autentifikācijai izmanto SSH aģentu, bet nav atrasts palaists "
 "SSH aģents."
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, StrongswanAuth)
@@ -126,14 +126,13 @@ msgstr "EAP"
 #: strongswanprop.ui:124
 #, kde-format
 msgid "EAP-TTLS"
-msgstr ""
+msgstr "EAP-TTLS"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbMethod)
 #: strongswanprop.ui:129
-#, fuzzy, kde-format
-#| msgid "Private key:"
+#, kde-format
 msgid "Pre-shared key"
-msgstr "Privātā atslēga:"
+msgstr "Iepriekš koplietota atslēga"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: strongswanprop.ui:166
@@ -169,7 +168,7 @@ msgstr "Lietotāja parole:"
 #: strongswanprop.ui:294
 #, kde-format
 msgid "Uses the same Username/Password fields as EAP above."
-msgstr ""
+msgstr "Izmanto tos pašus lietotājvārda/paroles laukus, kas EAP augstāk."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: strongswanprop.ui:308
@@ -211,7 +210,7 @@ msgstr "IKE:"
 #: strongswanprop.ui:368
 #, kde-format
 msgid "A list of proposals for IKE separated by \";\""
-msgstr "IKE priekšlikumu saraksts, kas atdalīts ar ';'"
+msgstr "IKE priekšlikumu saraksts, atdalīts ar „;“"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: strongswanprop.ui:375
@@ -223,16 +222,15 @@ msgstr "ESP:"
 #: strongswanprop.ui:382
 #, kde-format
 msgid "A list of proposals for ESP separated by \";\""
-msgstr "ESP priekšlikumu saraksts, kas atdalīts ar ';'"
+msgstr "ESP priekšlikumu saraksts, atdalīts ar „;“"
 
 #: strongswanwidget.cpp:52
-#, fuzzy, kde-format
-#| msgid "Private key:"
+#, kde-format
 msgid "Pre-shared key:"
-msgstr "Privātā atslēga:"
+msgstr "Iepriekš koplietota atslēga:"
 
 #: strongswanwidget.cpp:177
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Unknown (%1)"
-msgstr ""
+msgstr "Nezināms (%1)"

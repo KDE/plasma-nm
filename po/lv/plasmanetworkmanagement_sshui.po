@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -59,7 +59,7 @@ msgstr "Attālais lietotājvārds"
 #: sshadvanced.ui:132
 #, kde-format
 msgid "Do not replace default route"
-msgstr "Neaizvietot noklusējuma maršrutu"
+msgstr "Neaizstāt noklusējuma maršrutu"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, SshAuth)
 #: sshauth.ui:14

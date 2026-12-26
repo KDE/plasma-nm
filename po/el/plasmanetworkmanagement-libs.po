@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:02+0000\n"
+"POT-Creation-Date: 2026-12-26 01:14+0000\n"
 "PO-Revision-Date: 2024-09-19 17:05+0300\n"
 "Last-Translator: Antonis Geralis <capoiosct@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -23,7 +23,7 @@ msgstr ""
 msgid "Error resetting the modem: %1"
 msgstr "Σφάλμα κατά την επαναφορά του μόντεμ: %1"
 
-#: cellular/cellularmodem.cpp:405
+#: cellular/cellularmodem.cpp:408
 #, kde-format
 msgid ""
 "Could not apply the roaming preference. Activating the access point with its "
@@ -32,36 +32,36 @@ msgstr ""
 "Δεν ήταν δυνατή η εφαρμογή της επιλογής περιαγωγής. Το σημείο πρόσβασης θα "
 "ενεργοποιηθεί με την υπάρχουσα ρύθμιση."
 
-#: cellular/cellularmodem.cpp:412
+#: cellular/cellularmodem.cpp:416
 #, kde-format
 msgid "Error activating connection: %1"
 msgstr "Σφάλμα κατά την ενεργοποίηση της σύνδεσης: %1"
 
-#: cellular/cellularmodem.cpp:431
+#: cellular/cellularmodem.cpp:435
 #, kde-format
 msgid "Cannot change roaming because no access point is available."
 msgstr ""
 "Δεν είναι δυνατή η αλλαγή περιαγωγής επειδή δεν υπάρχει διαθέσιμο σημείο "
 "πρόσβασης."
 
-#: cellular/cellularmodem.cpp:438
+#: cellular/cellularmodem.cpp:442
 #, kde-format
 msgid "Error applying roaming preference to the selected access point."
 msgstr ""
 "Σφάλμα κατά την εφαρμογή της επιλογής περιαγωγής στο επιλεγμένο σημείο "
 "πρόσβασης."
 
-#: cellular/cellularmodem.cpp:482
+#: cellular/cellularmodem.cpp:488
 #, kde-format
 msgid "Error adding connection: %1"
 msgstr "Σφάλμα κατά την προσθήκη της σύνδεσης: %1"
 
-#: cellular/cellularmodem.cpp:502
+#: cellular/cellularmodem.cpp:508
 #, kde-format
 msgid "Error removing connection: %1"
 msgstr "Σφάλμα κατά την αφαίρεση της σύνδεσης: %1"
 
-#: cellular/cellularmodem.cpp:539
+#: cellular/cellularmodem.cpp:545
 #, kde-format
 msgid "Error updating connection settings for %1: %2."
 msgstr "Σφάλμα κατά την ενημέρωση των ρυθμίσεων σύνδεσης για το %1: %2."
@@ -684,7 +684,7 @@ msgstr "Συσκευή"
 #: editorqml/qml/components/Wired.qml:30
 #: editorqml/qml/components/WireGuard.qml:31
 #: editorqml/qml/components/Wireless.qml:30
-#: editorqml/qml/ConfigurationDialog.qml:34
+#: editorqml/qml/ConfigurationDialog.qml:44
 #: editorqml/qml/vpn/fortisslvpn/Fortisslvpn.qml:26
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:26
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:69
@@ -1194,7 +1194,7 @@ msgstr "Ταυτότητα:"
 #: editor/settings/ui/802-1x.ui:134 editor/settings/ui/802-1x.ui:572
 #: editor/settings/ui/802-1x.ui:714
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:114
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:38
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:74
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:101
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapTls.qml:30
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapTtls.qml:102
@@ -1453,7 +1453,7 @@ msgstr "Διαγραφή"
 #. i18n: ectx: property (text), widget (QLabel, modeLabel)
 #: editor/settings/ui/bond.ui:110 editor/settings/ui/wificonnectionwidget.ui:68
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:614
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:70
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:65
 #, kde-format
 msgid "Mode:"
 msgstr "Λειτουργία:"
@@ -1577,7 +1577,7 @@ msgstr "Αριθμός:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, autoconnect)
 #: editor/settings/ui/connectionwidget.ui:17
-#: editorqml/qml/generalSettings/GeneralSettings.qml:24
+#: editorqml/qml/generalSettings/GeneralSettings.qml:33
 #, kde-format
 msgid "Connect automatically with priority"
 msgstr "Αυτόματη σύνδεση με προτεραιότητα"
@@ -1598,7 +1598,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, allUsers)
 #: editor/settings/ui/connectionwidget.ui:47
-#: editorqml/qml/generalSettings/GeneralSettings.qml:60
+#: editorqml/qml/generalSettings/GeneralSettings.qml:62
 #, kde-format
 msgid "All users may connect to this network"
 msgstr "Όλοι οι χρήστες μπορούν να συνδεθούν σε αυτό το δίκτυο"
@@ -1623,14 +1623,14 @@ msgstr ""
 #. i18n: ectx: property (text), widget (QPushButton, pushButtonPermissions)
 #. i18n: ectx: property (text), widget (QPushButton, btnAdvanced)
 #: editor/settings/ui/connectionwidget.ui:69 editor/settings/ui/ipv4.ui:38
-#: editorqml/qml/generalSettings/GeneralSettings.qml:69
+#: editorqml/qml/generalSettings/GeneralSettings.qml:71
 #, kde-format
 msgid "Advanced…"
 msgstr "Για προχωρημένους…"
 
 #. i18n: ectx: property (text), widget (QCheckBox, autoconnectVpn)
 #: editor/settings/ui/connectionwidget.ui:79
-#: editorqml/qml/generalSettings/GeneralSettings.qml:91
+#: editorqml/qml/generalSettings/GeneralSettings.qml:95
 #, kde-format
 msgid "Automatically connect to VPN"
 msgstr "Αυτόματη σύνδεση με VPN όταν χρησιμοποιείται αυτή η σύνδεση"
@@ -1647,7 +1647,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, firewallZoneLabel)
 #: editor/settings/ui/connectionwidget.ui:102
-#: editorqml/qml/generalSettings/GeneralSettings.qml:114
+#: editorqml/qml/generalSettings/GeneralSettings.qml:119
 #, kde-format
 msgid "Firewall zone:"
 msgstr "Ζώνη τείχους προστασίας:"
@@ -1664,7 +1664,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, meteredLabel)
 #: editor/settings/ui/connectionwidget.ui:134
-#: editorqml/qml/generalSettings/GeneralSettings.qml:128
+#: editorqml/qml/generalSettings/GeneralSettings.qml:135
 #, kde-format
 msgid "Metered:"
 msgstr "Ογκοχρέωση:"
@@ -1688,7 +1688,7 @@ msgstr "Αυτόματα"
 
 #. i18n: ectx: property (text), widget (QLabel, dnsOverTlsLabel)
 #: editor/settings/ui/connectionwidget.ui:182
-#: editorqml/qml/generalSettings/GeneralSettings.qml:138
+#: editorqml/qml/generalSettings/GeneralSettings.qml:147
 #, fuzzy, kde-format
 #| msgid "DNS Servers:"
 msgid "DNS over TLS:"
@@ -1765,7 +1765,7 @@ msgstr "Λειτουργία μεταφοράς:"
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: editor/settings/ui/infiniband.ui:41
 #: editor/settings/ui/wiredconnectionwidget.ui:23
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:21
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:53
 #, kde-format
 msgid "Restrict to device:"
 msgstr "Περιορισμός στη συσκευή:"
@@ -1778,9 +1778,9 @@ msgstr "Περιορισμός στη συσκευή:"
 #: editor/settings/ui/wiredconnectionwidget.ui:89
 #: editor/settings/ui/wireguardinterfacewidget.ui:89
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:276
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:102
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:219
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:85
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:155
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:223
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:126
 #, kde-format
 msgid "MTU:"
 msgstr "ΜTU:"
@@ -1833,8 +1833,8 @@ msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, dnsSearch)
 #: editor/settings/ui/ipv4.ui:89 editor/settings/ui/ipv6.ui:277
-#: editorqml/qml/ipv4/IPv4Settings.qml:96
-#: editorqml/qml/ipv6/IPv6Settings.qml:96
+#: editorqml/qml/ipv4/IPv4Settings.qml:102
+#: editorqml/qml/ipv6/IPv6Settings.qml:102
 #, kde-format
 msgid ""
 "Use this field to specify one or more DNS domains to search. Use ',' to "
@@ -1845,8 +1845,8 @@ msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, dnsSearchMorePushButton)
 #: editor/settings/ui/ipv4.ui:96 editor/settings/ui/ipv6.ui:284
-#: editorqml/qml/ipv4/IPv4Settings.qml:110
-#: editorqml/qml/ipv6/IPv6Settings.qml:110
+#: editorqml/qml/ipv4/IPv4Settings.qml:116
+#: editorqml/qml/ipv6/IPv6Settings.qml:116
 #, kde-format
 msgid "Edit the list of DNS domains being searched"
 msgstr "Επεξεργασία της λίστας εξυπηρετητών DNS για αναζήτηση"
@@ -1891,7 +1891,7 @@ msgstr ""
 "τη μετρική της διαδρομής."
 
 #. i18n: ectx: property (text), widget (QLabel, labelDhcpClientId)
-#: editor/settings/ui/ipv4.ui:215 editorqml/qml/ipv4/IPv4Settings.qml:115
+#: editor/settings/ui/ipv4.ui:215 editorqml/qml/ipv4/IPv4Settings.qml:122
 #, kde-format
 msgid "DHCP Client ID:"
 msgstr "Αναγνωριστικό πελάτη DHCP:"
@@ -1903,7 +1903,7 @@ msgid "Route Metric:"
 msgstr "Μετρική διαδρομής:"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, method)
-#: editor/settings/ui/ipv4.ui:259 editorqml/qml/ipv4/IPv4Settings.qml:37
+#: editor/settings/ui/ipv4.ui:259 editorqml/qml/ipv4/IPv4Settings.qml:39
 #, kde-format
 msgid ""
 "How to configure the IPv4 address:\n"
@@ -1967,8 +1967,8 @@ msgstr "Ανενεργή"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, dns)
 #: editor/settings/ui/ipv4.ui:310 editor/settings/ui/ipv6.ui:76
-#: editorqml/qml/ipv4/IPv4Settings.qml:59
-#: editorqml/qml/ipv6/IPv6Settings.qml:59
+#: editorqml/qml/ipv4/IPv4Settings.qml:63
+#: editorqml/qml/ipv6/IPv6Settings.qml:63
 #, kde-format
 msgid ""
 "Use this field to specify the IP address(es) of one or more DNS servers. Use "
@@ -1980,8 +1980,8 @@ msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, dnsMorePushButton)
 #: editor/settings/ui/ipv4.ui:317 editor/settings/ui/ipv6.ui:83
-#: editorqml/qml/ipv4/IPv4Settings.qml:73
-#: editorqml/qml/ipv6/IPv6Settings.qml:73
+#: editorqml/qml/ipv4/IPv4Settings.qml:77
+#: editorqml/qml/ipv6/IPv6Settings.qml:77
 #, kde-format
 msgid "Edit the list of DNS servers"
 msgstr "Επεξεργασία λίστας εξυπηρετητών DNS"
@@ -1997,7 +1997,7 @@ msgstr ""
 "αν η διαμόρφωση IPv4 αποτύχει αλλά η διαμόρφωση IPv6 επιτύχει"
 
 #. i18n: ectx: property (text), widget (QCheckBox, ipv4RequiredCB)
-#: editor/settings/ui/ipv4.ui:333 editorqml/qml/ipv4/IPv4Settings.qml:302
+#: editor/settings/ui/ipv4.ui:333 editorqml/qml/ipv4/IPv4Settings.qml:305
 #, kde-format
 msgid "IPv4 is required for this connection"
 msgstr "Το IPv4 απαιτείται για τη σύνδεση αυτή"
@@ -2040,7 +2040,7 @@ msgstr ""
 "αν η διαμόρφωση IPv6 αποτύχει αλλά η IPv4 επιτύχει"
 
 #. i18n: ectx: property (text), widget (QCheckBox, ipv6RequiredCB)
-#: editor/settings/ui/ipv6.ui:33 editorqml/qml/ipv6/IPv6Settings.qml:320
+#: editor/settings/ui/ipv6.ui:33 editorqml/qml/ipv6/IPv6Settings.qml:317
 #, kde-format
 msgid "IPv6 is required for this connection"
 msgstr "Το IPv6 απαιτείται για τη σύνδεση αυτή"
@@ -2079,7 +2079,7 @@ msgid "Enabled (prefer temporary addresses)"
 msgstr "Ενεργή (να προτιμάται προσωρινή διεύθυνση)"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, method)
-#: editor/settings/ui/ipv6.ui:227 editorqml/qml/ipv6/IPv6Settings.qml:37
+#: editor/settings/ui/ipv6.ui:227 editorqml/qml/ipv6/IPv6Settings.qml:39
 #, kde-format
 msgid ""
 "How to configure the IPv6 address:\n"
@@ -2126,7 +2126,7 @@ msgstr "Ιδιωτικότητα:"
 #. i18n: ectx: property (title), widget (QGroupBox, authGroup)
 #: editor/settings/ui/ppp.ui:23
 #: editorqml/qml/vpn/fortisslvpn/Fortisslvpn.qml:43
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:34
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:69
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:57
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:51 editorqml/qml/vpn/ssh/Ssh.qml:136
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:81
@@ -2291,7 +2291,7 @@ msgstr "Σύνδεση"
 
 #. i18n: ectx: property (text), widget (QLabel, SSIDLabel)
 #: editor/settings/ui/wificonnectionwidget.ui:39
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:34
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:25
 #, kde-format
 msgid "SSID:"
 msgstr "SSID:"
@@ -2336,7 +2336,7 @@ msgstr "Σημείο πρόσβασης"
 
 #. i18n: ectx: property (text), widget (QLabel, BSSIDLabel)
 #: editor/settings/ui/wificonnectionwidget.ui:128
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:97
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:83
 #, kde-format
 msgid "Restrict to BSSID:"
 msgstr "θΠεριορισμός στο BSSID:"
@@ -2353,7 +2353,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, bandLabel)
 #: editor/settings/ui/wificonnectionwidget.ui:163
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:133
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:127
 #, kde-format
 msgid "Band:"
 msgstr "Ζώνη:"
@@ -2392,7 +2392,7 @@ msgstr "B/G (2.4 GHz)"
 
 #. i18n: ectx: property (text), widget (QLabel, channelLabel)
 #: editor/settings/ui/wificonnectionwidget.ui:205
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:145
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:141
 #, kde-format
 msgid "Channel:"
 msgstr "Κανάλι:"
@@ -2411,7 +2411,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: editor/settings/ui/wificonnectionwidget.ui:232
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:164
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:160
 #, kde-format
 msgid "Restrict to network adapter:"
 msgstr "Περιορισμός σε προσαρμογέα δικτύου:"
@@ -2430,7 +2430,7 @@ msgstr ""
 #: editor/settings/ui/wificonnectionwidget.ui:258
 #: editor/settings/ui/wiredconnectionwidget.ui:47
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:197
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:60
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:96
 #, kde-format
 msgid "Cloned MAC address:"
 msgstr "Κλώνος διεύθυνσης MAC:"
@@ -2446,8 +2446,8 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, btnRandomMacAddr)
 #: editor/settings/ui/wificonnectionwidget.ui:292
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:212
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:78
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:215
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:118
 #, kde-format
 msgid "Random…"
 msgstr "Τυχαία…"
@@ -2473,21 +2473,21 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: editor/settings/ui/wificonnectionwidget.ui:345
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:242
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:248
 #, kde-format
 msgid "Visibility:"
 msgstr "Ορατότητα:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, hiddenNetwork)
 #: editor/settings/ui/wificonnectionwidget.ui:361
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:243
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:250
 #, kde-format
 msgid "Hidden network"
 msgstr "Κρυφό δίκτυο"
 
 #. i18n: ectx: property (text), widget (QLabel, securitySectionLabel)
 #: editor/settings/ui/wificonnectionwidget.ui:368
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:73
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:113
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:73
 #, kde-format
 msgid "Security"
@@ -2640,8 +2640,8 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, btnRandomMacAddr)
 #: editor/settings/ui/wiredconnectionwidget.ui:80
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:135
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:136
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:182
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:183
 #, kde-format
 msgid "Random"
 msgstr "Τυχαία"
@@ -2666,7 +2666,7 @@ msgstr "Όριο ταχύτητας:"
 
 #. i18n: ectx: property (text), widget (QLabel, duplexLabel)
 #: editor/settings/ui/wiredconnectionwidget.ui:132
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:154
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:201
 #, kde-format
 msgid "Duplex:"
 msgstr "Αμφίδρομη:"
@@ -2695,7 +2695,7 @@ msgstr "Πλήρης"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: editor/settings/ui/wiredconnectionwidget.ui:174
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:111
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:154
 #, kde-format
 msgid "Link negotiation:"
 msgstr "Διαπραγμάτευση ζεύξης:"
@@ -2809,7 +2809,7 @@ msgstr "Ρυθμίσεις WireGuard"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: editor/settings/ui/wireguardinterfacewidget.ui:20
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:31
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:78
 #, kde-format
 msgid "Interface"
 msgstr "Διεπαφή"
@@ -2852,7 +2852,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, fwmarkLabel)
 #: editor/settings/ui/wireguardinterfacewidget.ui:72
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:88
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:140
 #, kde-format
 msgid "fwmark:"
 msgstr "fwmark:"
@@ -4280,17 +4280,17 @@ msgctxt "@title:window"
 msgid "Configuration"
 msgstr "Ρυθμίσεις"
 
-#: editorqml/qml/ConfigurationDialog.qml:42
+#: editorqml/qml/ConfigurationDialog.qml:51
 #, kde-format
 msgid "Ask for PIN on modem detection"
 msgstr "Ερώτηση για PIN κατά τον εντοπισμό μόντεμ"
 
-#: editorqml/qml/ConfigurationDialog.qml:49
+#: editorqml/qml/ConfigurationDialog.qml:60
 #, kde-format
 msgid "Show virtual connections"
 msgstr "Εμφάνιση εικονικών συνδέσεων"
 
-#: editorqml/qml/ConfigurationDialog.qml:55
+#: editorqml/qml/ConfigurationDialog.qml:68
 #, kde-format
 msgid "Create new connections as system connections"
 msgstr "Δημιουργία νέων συνδέσεων ως συνδέσεων συστήματος"
@@ -4301,7 +4301,7 @@ msgctxt "@title:window"
 msgid "New Connection"
 msgstr "Νέα σύνδεση"
 
-#: editorqml/qml/CreateConnectionDialog.qml:84
+#: editorqml/qml/CreateConnectionDialog.qml:88
 #, kde-format
 msgctxt "@label"
 msgid "Connection name:"
@@ -4374,47 +4374,47 @@ msgctxt "@title:window"
 msgid "Allowed Users"
 msgstr "Επιτρεπόμενοι χρήστες"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:131
+#: editorqml/qml/generalSettings/GeneralSettings.qml:139
 #, kde-format
 msgctxt "@item metered mode"
 msgid "Automatic"
 msgstr "Αυτόματα"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:131
+#: editorqml/qml/generalSettings/GeneralSettings.qml:139
 #, fuzzy, kde-format
 #| msgid "Yes"
 msgctxt "@item:inlistbox"
 msgid "Yes"
 msgstr "Ναι"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:131
+#: editorqml/qml/generalSettings/GeneralSettings.qml:139
 #, fuzzy, kde-format
 #| msgid "No"
 msgctxt "@item:inlistbox"
 msgid "No"
 msgstr "Όχι"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:142
+#: editorqml/qml/generalSettings/GeneralSettings.qml:152
 #, fuzzy, kde-format
 #| msgid "Default"
 msgctxt "@item DNS over TLS mode"
 msgid "Default"
 msgstr "Προκαθορισμένο"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:143
+#: editorqml/qml/generalSettings/GeneralSettings.qml:153
 #, fuzzy, kde-format
 #| msgid "No"
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "No"
 msgstr "Όχι"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:144
+#: editorqml/qml/generalSettings/GeneralSettings.qml:154
 #, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "Opportunistic"
 msgstr ""
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:145
+#: editorqml/qml/generalSettings/GeneralSettings.qml:155
 #, fuzzy, kde-format
 #| msgctxt "Header text for IPv4 route metric"
 #| msgid "Metric"
@@ -4478,21 +4478,21 @@ msgid "Edit IPv4 Routes"
 msgstr "Επεξεργασία των διαδρομών IPv4"
 
 #: editorqml/qml/ipv4/IPv4Routes.qml:125
-#: editorqml/qml/ipv4/IPv4Settings.qml:254
+#: editorqml/qml/ipv4/IPv4Settings.qml:255
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "10.0.0.0"
 msgstr "10.0.0.0"
 
 #: editorqml/qml/ipv4/IPv4Routes.qml:127
-#: editorqml/qml/ipv4/IPv4Settings.qml:256
+#: editorqml/qml/ipv4/IPv4Settings.qml:257
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "255.255.255.0"
 msgstr "255.255.255.0"
 
 #: editorqml/qml/ipv4/IPv4Routes.qml:129
-#: editorqml/qml/ipv4/IPv4Settings.qml:258
+#: editorqml/qml/ipv4/IPv4Settings.qml:259
 #: editorqml/qml/ipv6/IPv6Routes.qml:133
 #: editorqml/qml/ipv6/IPv6Settings.qml:261
 #, kde-format
@@ -4512,60 +4512,60 @@ msgctxt "@action:button Remove a selected row"
 msgid "Remove"
 msgstr "Αφαίρεση"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:26
-#: editorqml/qml/ipv6/IPv6Settings.qml:26
+#: editorqml/qml/ipv4/IPv4Settings.qml:27
+#: editorqml/qml/ipv6/IPv6Settings.qml:27
 #, fuzzy, kde-format
 #| msgid "Method:"
 msgctxt "@label"
 msgid "Method:"
 msgstr "Μέθοδος:"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv4 method"
 msgid "Automatic"
 msgstr "Αυτόματα"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv4 method"
 msgid "Automatic (Only addresses)"
 msgstr "Αυτόματα (μόνο διευθύνσεις)"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv4 method"
 msgid "Link-Local"
 msgstr "Τοπική σύνδεση"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox like in use Manual configuration"
 msgid "Manual"
 msgstr "Χειροκίνητα"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv4 method"
 msgid "Shared to other computers"
 msgstr "Κοινή χρήση με άλλους υπολογιστές"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox like in this setting is Disabled"
 msgid "Disabled"
 msgstr "Ανενεργή"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:78
-#: editorqml/qml/ipv6/IPv6Settings.qml:78
+#: editorqml/qml/ipv4/IPv4Settings.qml:83
+#: editorqml/qml/ipv6/IPv6Settings.qml:83
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Search Domains:"
 msgstr "Τομείς αναζήτησης:"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:126
+#: editorqml/qml/ipv4/IPv4Settings.qml:134
 #, kde-format
 msgid ""
 "Use this field to specify the DHCP client ID which is a string sent to the "
@@ -4576,16 +4576,16 @@ msgstr ""
 "DHCP για την αναγνώριση του τοπικού υπολογιστή. Ο διακομιστής μπορεί να το "
 "χρησιμοποιήσει για να προσαρμόσει τη διάρκεια μίσθωσης και τις επιλογές DHCP."
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:129
-#: editorqml/qml/ipv6/IPv6Settings.qml:132
+#: editorqml/qml/ipv4/IPv4Settings.qml:139
+#: editorqml/qml/ipv6/IPv6Settings.qml:141
 #, fuzzy, kde-format
 #| msgid "Route Metric:"
 msgctxt "@label"
 msgid "Route Metric:"
 msgstr "Μετρική διαδρομής:"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:155
-#: editorqml/qml/ipv6/IPv6Settings.qml:158
+#: editorqml/qml/ipv4/IPv4Settings.qml:166
+#: editorqml/qml/ipv6/IPv6Settings.qml:168
 #, kde-format
 msgid ""
 "A score that helps choose the best path for data packets to reach their "
@@ -4600,8 +4600,8 @@ msgstr ""
 "Με την προεπιλεγμένη τιμή -1, το NetworkManager επιλέγει και διαχειρίζεται "
 "τη μετρική της διαδρομής."
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:162
-#: editorqml/qml/ipv6/IPv6Settings.qml:165
+#: editorqml/qml/ipv4/IPv4Settings.qml:172
+#: editorqml/qml/ipv6/IPv6Settings.qml:174
 #, fuzzy, kde-format
 #| msgid "Addresses"
 msgctxt "@title:group"
@@ -4610,7 +4610,7 @@ msgstr "Διευθύνσεις"
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:281
 #: editorqml/qml/ipv4/SearchDomainList.qml:85
-#: editorqml/qml/ipv6/IPv6Settings.qml:293
+#: editorqml/qml/ipv6/IPv6Settings.qml:292
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:91
 #: editorqml/qml/wifisecurity/DnsList.qml:91
 #, fuzzy, kde-format
@@ -4619,9 +4619,9 @@ msgctxt "@action:button Add an entry"
 msgid "Add"
 msgstr "Προσθήκη"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:289
+#: editorqml/qml/ipv4/IPv4Settings.qml:288
 #: editorqml/qml/ipv4/SearchDomainList.qml:99
-#: editorqml/qml/ipv6/IPv6Settings.qml:301
+#: editorqml/qml/ipv6/IPv6Settings.qml:299
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:105
 #: editorqml/qml/wifisecurity/DnsList.qml:105
 #, fuzzy, kde-format
@@ -4630,7 +4630,7 @@ msgctxt "@action:button Remove an entry"
 msgid "Remove"
 msgstr "Αφαίρεση"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:310
+#: editorqml/qml/ipv4/IPv4Settings.qml:313
 #, kde-format
 msgid ""
 "Allows the connection to complete if IPv4 configuration fails but IPv6 "
@@ -4650,7 +4650,7 @@ msgid "Advanced…"
 msgstr "Για προχωρημένους…"
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:332
-#: editorqml/qml/ipv6/IPv6Settings.qml:346
+#: editorqml/qml/ipv6/IPv6Settings.qml:339
 #, kde-format
 msgctxt "@action:button"
 msgid "Routes…"
@@ -4699,68 +4699,68 @@ msgctxt "@info:placeholder IPv6 prefix length"
 msgid "64"
 msgstr "64"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv6 method"
 msgid "Automatic"
 msgstr "Αυτόματα"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv6 method"
 msgid "Automatic (Only addresses)"
 msgstr "Αυτόματα (μόνο διευθύνσεις)"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv6 method"
 msgid "Automatic (Only DHCP)"
 msgstr "Αυτόματο (μόνο DHCP)"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv6 method"
 msgid "Link-Local"
 msgstr "Τοπική σύνδεση"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox like in this setting is Ignored"
 msgid "Ignored"
 msgstr "Αγνόηση"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:115
+#: editorqml/qml/ipv6/IPv6Settings.qml:122
 #, fuzzy, kde-format
 #| msgid "Privacy:"
 msgctxt "@label"
 msgid "Privacy:"
 msgstr "Ιδιωτικότητα:"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:120
+#: editorqml/qml/ipv6/IPv6Settings.qml:128
 #, kde-format
 msgctxt "@item:inlistbox IPv6 privacy extensions left to NetworkManager"
 msgid "Default"
 msgstr "Προκαθορισμένο"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:120
+#: editorqml/qml/ipv6/IPv6Settings.qml:128
 #, kde-format
 msgctxt "@item:inlistbox privacy disabled"
 msgid "Disabled"
 msgstr "Ανενεργή"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:120
+#: editorqml/qml/ipv6/IPv6Settings.qml:128
 #, kde-format
 msgctxt "@item:inlistbox IPv6 privacy extensions"
 msgid "Enabled (prefer public address)"
 msgstr "Ενεργή (να προτιμάται δημόσια διεύθυνση)"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:120
+#: editorqml/qml/ipv6/IPv6Settings.qml:128
 #, kde-format
 msgctxt "@item:inlistbox IPv6 privacy extensions"
 msgid "Enabled (prefer temporary addresses)"
 msgstr "Ενεργή (να προτιμάται προσωρινή διεύθυνση)"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:128
+#: editorqml/qml/ipv6/IPv6Settings.qml:136
 #, kde-format
 msgid ""
 "Configure IPv6 Privacy Extensions for SLAAC, described in RFC4941. If "
@@ -4778,7 +4778,7 @@ msgctxt "@info:placeholder"
 msgid "2001:db8::1"
 msgstr "2001:db8::1"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:330
+#: editorqml/qml/ipv6/IPv6Settings.qml:326
 #, kde-format
 msgid ""
 "When connecting to IPv4-capable networks, allows the connection to complete "
@@ -4887,32 +4887,32 @@ msgstr "Πιστοποιητικό χρήστη:"
 msgid "User Key:"
 msgstr "Κλειδί χρήστη:"
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:40
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:75
 #, kde-format
 msgid "Use a One-Time Password"
 msgstr "Χρήση κωδικού μίας χρήσης"
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:42
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:77
 #, kde-format
 msgid "Ask for a one-time password every time this connection is activated."
 msgstr "Ζητά κωδικό μίας χρήσης κάθε φορά που ενεργοποιείται αυτή η σύνδεση."
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:53
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:90
 #, kde-format
 msgid "2FA"
 msgstr "2FA"
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:55
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:92
 #, kde-format
 msgid "Use two-factor authentication. This supersedes the one-time password."
 msgstr "Χρήση ταυτοποίησης δύο παραγόντων. Υπερισχύει του κωδικού μίας χρήσης."
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:64
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:102
 #, kde-format
 msgid "Realm:"
 msgstr "Περιοχή:"
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:77
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:116
 #, kde-format
 msgid "Trusted certificate:"
 msgstr "Έμπιστο πιστοποιητικό:"
@@ -4961,10 +4961,10 @@ msgstr ""
 
 #: editorqml/qml/vpn/iodine/Iodine.qml:74
 #: editorqml/qml/vpn/iodine/Iodine.qml:75
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:80
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:81
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:107
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:108
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:131
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:132
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:160
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:161
 #, kde-format
 msgid "Automatic"
 msgstr "Αυτόματα"
@@ -5036,7 +5036,7 @@ msgstr "Πιστοποιητικό σε μορφή .pem, .der, .crt, .cer ή .p1
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:154 editorqml/qml/vpn/l2tp/L2tpIpsec.qml:141
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:109
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:48
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:95
 #, kde-format
 msgid "Private Key:"
 msgstr "Ιδιωτικό κλειδί:"
@@ -5486,7 +5486,7 @@ msgid "ESP algorithms to propose. Leave empty for the defaults."
 msgstr "Προτεινόμενοι αλγόριθμοι ESP. Αφήστε κενό για τις προεπιλογές."
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:117
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:41
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:78
 #, kde-format
 msgid "(NT-)Domain name for authentication."
 msgstr "Όνομα τομέα (NT) για ταυτοποίηση."
@@ -6546,180 +6546,180 @@ msgstr "Αρχείο CA:"
 msgid "CA certificate in PEM format."
 msgstr "Πιστοποιητικό CA σε μορφή PEM."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:34
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:71
 #, kde-format
 msgid "Identification"
 msgstr "Στοιχεία ταυτότητας"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:50
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:88
 #, kde-format
 msgid "Vendor:"
 msgstr "Κατασκευαστής:"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:53
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:92
 #, kde-format
 msgid "Vendor of your IPsec gateway."
 msgstr "Κατασκευαστής της δικτυακής πύλης IPsec."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:57
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:96
 #, kde-format
 msgctxt "VPNC vendor name"
 msgid "Cisco"
 msgstr "Cisco"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:57
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:96
 #, kde-format
 msgctxt "VPNC vendor name"
 msgid "Netscreen"
 msgstr "Netscreen"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:57
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:96
 #, kde-format
 msgctxt "VPNC vendor name"
 msgid "Fortigate"
 msgstr "Fortigate"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:65
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:105
 #, kde-format
 msgid "Transport and Security"
 msgstr "Μεταφορά και ασφάλεια"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:69
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:108
 #, kde-format
 msgid "Encryption method:"
 msgstr "Μέθοδος κρυπτογράφησης:"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:72
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:112
 #, kde-format
 msgid "Encryption method."
 msgstr "Μέθοδος κρυπτογράφησης."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:76
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:116
 #, kde-format
 msgctxt "VPNC encryption method"
 msgid "Secure (default)"
 msgstr "Ασφαλής (προεπιλογή)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:76
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:116
 #, kde-format
 msgctxt "VPNC encryption method"
 msgid "Weak (DES encryption, use with caution)"
 msgstr "Ασθενής (κρυπτογράφηση DES, χρησιμοποιήστε με προσοχή)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:76
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:116
 #, kde-format
 msgctxt "VPNC encryption method"
 msgid "None (completely insecure)"
 msgstr "Καμία (εντελώς ανασφαλής)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:83
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:124
 #, kde-format
 msgid "NAT traversal:"
 msgstr "Διέλευση NAT:"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:86
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:128
 #, kde-format
 msgid "NAT traversal method to use."
 msgstr "Μέθοδος που θα χρησιμοποιηθεί για τη διέλευση NAT."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:90
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:132
 #, kde-format
 msgctxt "NAT traversal method"
 msgid "NAT-T when available (default)"
 msgstr "NAT-T όταν είναι διαθέσιμο (προεπιλογή)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:90
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:132
 #, kde-format
 msgctxt "NAT traversal method"
 msgid "NAT-T always"
 msgstr "Πάντα NAT-T"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:90
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:132
 #, kde-format
 msgctxt "NAT traversal method"
 msgid "Cisco UDP"
 msgstr "Cisco UDP"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:90
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:132
 #, kde-format
 msgctxt "NAT traversal method"
 msgid "Disabled"
 msgstr "Ανενεργή"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:97
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:140
 #, kde-format
 msgid "IKE DH Group:"
 msgstr "Ομάδα IKE DH:"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:100
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:144
 #, kde-format
 msgid "Name of the IKE DH group."
 msgstr "Όνομα της ομάδας IKE DH."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:104
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:148
 #, kde-format
 msgctxt "IKE DH group"
 msgid "DH Group 1"
 msgstr "Ομάδα DH 1"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:104
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:148
 #, kde-format
 msgctxt "IKE DH group"
 msgid "DH Group 2 (default)"
 msgstr "Ομάδα DH 2 (προεπιλογή)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:104
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:148
 #, kde-format
 msgctxt "IKE DH group"
 msgid "DH Group 5"
 msgstr "Ομάδα DH 5"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:111
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:156
 #, kde-format
 msgid "Perfect Forward Secrecy:"
 msgstr "Τέλεια μυστικότητα προώθησης (PFS):"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:114
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:160
 #, kde-format
 msgid "Diffie-Hellman group to use for PFS."
 msgstr "Ομάδα Diffie-Hellman για χρήση με PFS."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:118
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:164
 #, kde-format
 msgctxt "Perfect Forward Secrecy"
 msgid "Server (default)"
 msgstr "Διακομιστής (προεπιλογή)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:118
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:164
 #, kde-format
 msgctxt "Perfect Forward Secrecy"
 msgid "None"
 msgstr "Καμία"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:118
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:164
 #, kde-format
 msgctxt "Perfect Forward Secrecy"
 msgid "DH Group 1"
 msgstr "Ομάδα DH 1"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:118
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:164
 #, kde-format
 msgctxt "Perfect Forward Secrecy"
 msgid "DH Group 2"
 msgstr "Ομάδα DH 2"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:118
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:164
 #, kde-format
 msgctxt "Perfect Forward Secrecy"
 msgid "DH Group 5"
 msgstr "Ομάδα DH 5"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:125
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:172
 #, kde-format
 msgid "Local Port:"
 msgstr "Τοπική θύρα:"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:127
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:174
 #, kde-format
 msgid ""
 "Local port to use (0-65535). 0 (default value) means random port. 500 is "
@@ -6728,12 +6728,12 @@ msgstr ""
 "Τοπική θύρα που θα χρησιμοποιηθεί (0-65535). Το 0 (προεπιλογή) επιλέγει "
 "τυχαία θύρα. Η προεπιλογή του vpnc είναι 500."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:145
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:194
 #, kde-format
 msgid "Disable dead peer detection"
 msgstr "Απενεργοποίηση ανίχνευσης απώλειας ομότιμου κόμβου"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:147
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:196
 #, kde-format
 msgid "Disable sending DPD packets (set timeout to 0)."
 msgstr "Απενεργοποίηση αποστολής πακέτων DPD (χρονικό όριο 0)."
@@ -6743,7 +6743,7 @@ msgstr "Απενεργοποίηση αποστολής πακέτων DPD (χρ
 msgid "Group Password:"
 msgstr "Κωδικός πρόσβασης ομάδας:"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:18
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:19
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:26
 #, kde-format
 msgid "Store secret for this user only (encrypted)"
@@ -6751,7 +6751,7 @@ msgstr ""
 "Αποθήκευση στοιχείων ταυτοποίησης μόνο για αυτόν τον χρήστη (με "
 "κρυπτογράφηση)"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:19
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:20
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:26
 #, kde-format
 msgid "Store secret for all users (not encrypted)"
@@ -6759,57 +6759,57 @@ msgstr ""
 "Αποθήκευση στοιχείων ταυτοποίησης για όλους τους χρήστες (χωρίς "
 "κρυπτογράφηση)"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:20
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:21
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:26
 #, kde-format
 msgid "This secret is not required"
 msgstr "Αυτά τα στοιχεία ταυτοποίησης δεν απαιτούνται"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:36
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:81
 #, kde-format
 msgid "Name:"
 msgstr "Όνομα"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:39
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:85
 #, kde-format
 msgid "Name of the network interface this connection creates."
 msgstr "Όνομα της διεπαφής δικτύου που δημιουργεί αυτή η σύνδεση."
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:51
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:99
 #, kde-format
 msgid "The private key of this interface, as a base64 string."
 msgstr "Το ιδιωτικό κλειδί αυτής της διεπαφής ως συμβολοσειρά base64."
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:71
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:122
 #, kde-format
 msgid "Listen Port:"
 msgstr "Θύρα ακρόασης:"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:73
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:124
 #, kde-format
 msgid "Port to listen on. Automatic lets WireGuard choose one."
 msgstr "Θύρα ακρόασης. Με την αυτόματη επιλογή, τη θύρα επιλέγει το WireGuard."
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:90
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:142
 #, kde-format
 msgid "Firewall mark to apply to outgoing packets. Zero disables it."
 msgstr ""
 "Σήμανση τείχους προστασίας για εξερχόμενα πακέτα. Το μηδέν την απενεργοποιεί."
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:117
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:172
 #, kde-format
 msgid "Add routes for the peers' allowed IPs"
 msgstr ""
 "Προσθήκη διαδρομών για τις επιτρεπόμενες διευθύνσεις IP των ομότιμων κόμβων"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:119
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:174
 #, kde-format
 msgid "Turn this off to route the tunnel yourself."
 msgstr ""
 "Απενεργοποιήστε αυτή την επιλογή για να ρυθμίσετε μόνοι σας τη δρομολόγηση "
 "της σήραγγας."
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:136
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:193
 #, kde-format
 msgctxt "@action:button"
 msgid "Peers…"
@@ -6833,88 +6833,88 @@ msgctxt "@action:button"
 msgid "Remove this Peer"
 msgstr "Αφαίρεση αυτού του ομότιμου κόμβου"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:27
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:22
 #, fuzzy, kde-format
 #| msgid "Connection"
 msgctxt "@title:group"
 msgid "Connection"
 msgstr "Σύνδεση"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:69
 #, fuzzy, kde-format
 #| msgid "Infrastructure"
 msgctxt "@item:inlistbox"
 msgid "Infrastructure"
 msgstr "Υποδομή"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:69
 #, fuzzy, kde-format
 #| msgid "Ad-hoc"
 msgctxt "@item:inlistbox"
 msgid "Ad-hoc"
 msgstr "Ad-hoc"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:69
 #, fuzzy, kde-format
 #| msgid "Access Point"
 msgctxt "@item:inlistbox"
 msgid "Access Point"
 msgstr "Σημείο πρόσβασης"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:90
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:80
 #, fuzzy, kde-format
 #| msgid "Advanced"
 msgctxt "@title:group"
 msgid "Advanced"
 msgstr "Για προχωρημένους"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:115
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:107
 #, kde-format
 msgctxt "@item BSSID (MAC address) followed by signal strength"
 msgid "%1 (%2%)"
 msgstr "%1 (%2%)"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:119
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:111
 #, kde-format
 msgid "Frequency: %1 MHz"
 msgstr "θΣυχνότητα: %1 MHz"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:124
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:116
 #, kde-format
 msgid "Channel: %1"
 msgstr "Κανάλι: %1"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:131
 #, kde-format
 msgctxt "@item wireless band"
 msgid "Automatic"
 msgstr "Αυτόματα"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:131
 #, fuzzy, kde-format
 #| msgid "A (5 GHz)"
 msgctxt "@item:inlistbox"
 msgid "A (5 GHz)"
 msgstr "A (5 GHz)"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:131
 #, fuzzy, kde-format
 #| msgid "B/G (2.4 GHz)"
 msgctxt "@item:inlistbox"
 msgid "B/G (2.4 GHz)"
 msgstr "B/G (2.4 GHz)"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:229
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:232
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:95
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:98
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:234
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:237
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:137
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:140
 #, kde-format
 msgctxt "@item MTU is automatically determined"
 msgid "Automatic"
 msgstr "θΑυτόματα"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:229
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:95
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:234
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:137
 #, kde-format
 msgctxt "@item:intext MTU size, %1 is the number of bytes"
 msgid "%1 bytes"
@@ -7111,7 +7111,7 @@ msgstr "WPA/WPA2 για προσωπική χρήση"
 msgid "WPA/WPA2 Enterprise"
 msgstr "WPA/WPA2 για επιχειρήσεις"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:56
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:91
 #, kde-format
 msgid ""
 "This option locks this connection to the network device specified by its "
@@ -7120,7 +7120,7 @@ msgstr ""
 "Η επιλογή περιορίζει τη σύνδεση στη συσκευή δικτύου της οποίας τη μόνιμη "
 "διεύθυνση MAC εισάγετε εδώ. Παράδειγμα: 00:11:22:33:44:55"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:74
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:114
 #, kde-format
 msgid ""
 "The MAC address entered here will be used as hardware address for the "
@@ -7131,7 +7131,7 @@ msgstr ""
 "συσκευής δικτύου στην οποία ενεργοποιείται η σύνδεση. Αυτό είναι γνωστό ως "
 "κλωνοποίηση ή πλαστογράφηση MAC. Παράδειγμα: 11:22:33:44:55:66"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:107
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:149
 #, kde-format
 msgid ""
 "Only transmit packets of the specified size or smaller, breaking larger "
@@ -7140,25 +7140,25 @@ msgstr ""
 "Μεταδίδει μόνο πακέτα έως το καθορισμένο μέγεθος, χωρίζοντας τα μεγαλύτερα "
 "σε περισσότερα πλαίσια Ethernet"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:114
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:158
 #, kde-format
 msgctxt "@item:inlistbox link negotiation"
 msgid "Ignore"
 msgstr "Αγνόηση"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:114
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:158
 #, kde-format
 msgctxt "@item:inlistbox link negotiation"
 msgid "Automatic"
 msgstr "Αυτόματα"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:114
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:158
 #, kde-format
 msgctxt "@item:inlistbox link negotiation"
 msgid "Manual"
 msgstr "Χειροκίνητα"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:122
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:166
 #, kde-format
 msgid ""
 "Device link negotiation. If “Manual” is chosen, “Speed” and “Duplex” values "
@@ -7170,24 +7170,24 @@ msgstr ""
 "συμβατότητας της συσκευής. Αν δεν είστε βέβαιοι, διατηρήστε την «Αγνόηση» ή "
 "επιλέξτε «Αυτόματα»."
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:128
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:171
 #, kde-format
 msgid "Speed:"
 msgstr "Ταχύτητα:"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:159
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:207
 #, kde-format
 msgctxt "@item:inlistbox duplex mode"
 msgid "Half"
 msgstr "Απλή"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:159
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:207
 #, kde-format
 msgctxt "@item:inlistbox duplex mode"
 msgid "Full"
 msgstr "Πλήρης"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:167
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:215
 #, kde-format
 msgid ""
 "Request that the device use the specified duplex mode. Either “Half” or "

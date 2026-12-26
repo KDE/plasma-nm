@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 24.02.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #. i18n: ectx: property (text), widget (QPushButton, advancedButton)
 #: fortisslvpn.ui:36
@@ -62,8 +62,7 @@ msgstr "Lietotājvārds:"
 msgid ""
 "Set the name used for authenticating the local system to the peer to <name>."
 msgstr ""
-"Iestatīt nosaukumu lokālās sistēmas autentifikācijai ar vienādranga sistēmu "
-"uz <name>."
+"Iestatīt nosaukumu lokālās sistēmas autentifikācijai ar otru pusi uz <name>."
 
 #. i18n: ectx: property (text), widget (QLabel, passwordLabel)
 #: fortisslvpn.ui:109 fortisslvpnauth.ui:26

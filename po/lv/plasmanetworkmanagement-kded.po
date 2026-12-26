@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:05+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #: ../kdedqml/mobilewizard.cpp:37
 #, kde-format
@@ -136,7 +136,7 @@ msgstr "Sniedziet VPN savienojuma „%1“ noslēpumus:"
 #: ../kdedqml/passwordprompt.cpp:154 passworddialog.cpp:136
 #, kde-format
 msgid "VPN secrets (%1) dialog"
-msgstr "VPN noslēpumu (%1) lodziņš"
+msgstr "VPN noslēpumu (%1) dialoglodziņš"
 
 #: ../kdedqml/qml/MobileWizard.qml:53
 #, kde-format
@@ -201,7 +201,7 @@ msgstr "Jūsu platjoslas tarifa plāna nosaukums"
 msgctxt "Mobile Connection Wizard"
 msgid "(in some cases) Your broadband billing plan APN (Access Point Name)"
 msgstr ""
-"(dažos gadījumos) Jūsu platjoslas tarifa plāna APN (piekļuves punkta "
+"(dažos gadījumos) jūsu platjoslas tarifa plāna APN (piekļuves punkta "
 "nosaukums)"
 
 #: ../kdedqml/qml/MobileWizard.qml:113
@@ -447,12 +447,12 @@ msgstr "Tīkla autentifikācija"
 #: connectivitymonitor.cpp:70
 #, kde-format
 msgid "You need to log into this network"
-msgstr "Jums jāierakstās šajā tīklā"
+msgstr "Jums jāpierakstās šajā tīklā"
 
 #: connectivitymonitor.cpp:72
 #, kde-format
 msgid "Log in"
-msgstr "Ierakstīties"
+msgstr "Pierakstīties"
 
 #: connectivitymonitor.cpp:97
 #, kde-format
@@ -588,14 +588,14 @@ msgctxt ""
 "@info:status Notification when the device failed due to "
 "SharedStartFailedReason"
 msgid "The shared service failed to start"
-msgstr "Neizdevās palaist kopīgotos pakalpojumus"
+msgstr "Neizdevās palaist koplietošanas pakalpojumu"
 
 #: notification.cpp:144
 #, kde-format
 msgctxt ""
 "@info:status Notification when the device failed due to SharedFailedReason"
 msgid "The shared service failed"
-msgstr "Kopīgotā pakalpojuma kļūda"
+msgstr "Koplietošanas pakalpojuma kļūda"
 
 #: notification.cpp:147
 #, kde-format

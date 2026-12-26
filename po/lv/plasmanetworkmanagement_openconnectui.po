@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-10 01:04+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #: openconnectauth.cpp:345
 #, kde-format
@@ -33,7 +33,7 @@ msgstr "Savienojas ar resursdatoru, uzgaidiet…"
 #, kde-format
 msgctxt "Verb, to proceed with login"
 msgid "Login"
-msgstr "Ierakstīties"
+msgstr "Pierakstīties"
 
 #: openconnectauth.cpp:846
 #, kde-format
@@ -349,7 +349,7 @@ msgstr "Izvēlieties ieejas atslēgu"
 #: openconnectwebauthdialog.cpp:112
 #, kde-format
 msgid "Which passkey do you want to use for %1?"
-msgstr "Kuru ieejas atslēgu vēlaties lietot priekš „%1“?"
+msgstr "Kuru ieejas atslēgu vēlaties lietot ierīcei „%1“?"
 
 #: openconnectwebauthdialog.cpp:129
 #, kde-format

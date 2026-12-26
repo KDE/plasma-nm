@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasmanetworkmanagement-libs\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:02+0000\n"
+"POT-Creation-Date: 2026-12-26 01:14+0000\n"
 "PO-Revision-Date: 2026-12-23 11:35+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -24,7 +24,7 @@ msgstr ""
 msgid "Error resetting the modem: %1"
 msgstr "Грешка при ресетовању модема: %1"
 
-#: cellular/cellularmodem.cpp:405
+#: cellular/cellularmodem.cpp:408
 #, kde-format
 msgid ""
 "Could not apply the roaming preference. Activating the access point with its "
@@ -33,32 +33,32 @@ msgstr ""
 "Не могу да применим поставку роминга. Активирам приступну тачку са њеном "
 "постојећом поставком."
 
-#: cellular/cellularmodem.cpp:412
+#: cellular/cellularmodem.cpp:416
 #, kde-format
 msgid "Error activating connection: %1"
 msgstr "Грешка при активирању везе: %1"
 
-#: cellular/cellularmodem.cpp:431
+#: cellular/cellularmodem.cpp:435
 #, kde-format
 msgid "Cannot change roaming because no access point is available."
 msgstr "Не могу да променим роминг јер нема доступне приступне тачке."
 
-#: cellular/cellularmodem.cpp:438
+#: cellular/cellularmodem.cpp:442
 #, kde-format
 msgid "Error applying roaming preference to the selected access point."
 msgstr "Грешка при примени поставке роминга на изабрану приступну тачку."
 
-#: cellular/cellularmodem.cpp:482
+#: cellular/cellularmodem.cpp:488
 #, kde-format
 msgid "Error adding connection: %1"
 msgstr "Грешка при додавању везе: %1"
 
-#: cellular/cellularmodem.cpp:502
+#: cellular/cellularmodem.cpp:508
 #, kde-format
 msgid "Error removing connection: %1"
 msgstr "Грешка при уклањању везе: %1"
 
-#: cellular/cellularmodem.cpp:539
+#: cellular/cellularmodem.cpp:545
 #, kde-format
 msgid "Error updating connection settings for %1: %2."
 msgstr "Грешка при ажурирању поставки везе за %1: %2."
@@ -678,7 +678,7 @@ msgstr "Уређај"
 #: editorqml/qml/components/Wired.qml:30
 #: editorqml/qml/components/WireGuard.qml:31
 #: editorqml/qml/components/Wireless.qml:30
-#: editorqml/qml/ConfigurationDialog.qml:34
+#: editorqml/qml/ConfigurationDialog.qml:44
 #: editorqml/qml/vpn/fortisslvpn/Fortisslvpn.qml:26
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:26
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:69
@@ -1203,7 +1203,7 @@ msgstr "Идентитет:"
 #: editor/settings/ui/802-1x.ui:134 editor/settings/ui/802-1x.ui:572
 #: editor/settings/ui/802-1x.ui:714
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:114
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:38
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:74
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapPeap.qml:101
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapTls.qml:30
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapTtls.qml:102
@@ -1463,7 +1463,7 @@ msgstr "Обриши"
 #. i18n: ectx: property (text), widget (QLabel, modeLabel)
 #: editor/settings/ui/bond.ui:110 editor/settings/ui/wificonnectionwidget.ui:68
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:614
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:70
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:65
 #, kde-format
 msgid "Mode:"
 msgstr "Режим:"
@@ -1586,7 +1586,7 @@ msgstr "Број:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, autoconnect)
 #: editor/settings/ui/connectionwidget.ui:17
-#: editorqml/qml/generalSettings/GeneralSettings.qml:24
+#: editorqml/qml/generalSettings/GeneralSettings.qml:33
 #, kde-format
 msgid "Connect automatically with priority"
 msgstr "Аутоматски се повежи са приоритетом"
@@ -1607,7 +1607,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, allUsers)
 #: editor/settings/ui/connectionwidget.ui:47
-#: editorqml/qml/generalSettings/GeneralSettings.qml:60
+#: editorqml/qml/generalSettings/GeneralSettings.qml:62
 #, kde-format
 msgid "All users may connect to this network"
 msgstr "Сви корисници могу да се повежу на ову мрежу"
@@ -1631,14 +1631,14 @@ msgstr ""
 #. i18n: ectx: property (text), widget (QPushButton, pushButtonPermissions)
 #. i18n: ectx: property (text), widget (QPushButton, btnAdvanced)
 #: editor/settings/ui/connectionwidget.ui:69 editor/settings/ui/ipv4.ui:38
-#: editorqml/qml/generalSettings/GeneralSettings.qml:69
+#: editorqml/qml/generalSettings/GeneralSettings.qml:71
 #, kde-format
 msgid "Advanced…"
 msgstr "Напредно…"
 
 #. i18n: ectx: property (text), widget (QCheckBox, autoconnectVpn)
 #: editor/settings/ui/connectionwidget.ui:79
-#: editorqml/qml/generalSettings/GeneralSettings.qml:91
+#: editorqml/qml/generalSettings/GeneralSettings.qml:95
 #, kde-format
 msgid "Automatically connect to VPN"
 msgstr "Аутоматски се повежи на ВПН"
@@ -1655,7 +1655,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, firewallZoneLabel)
 #: editor/settings/ui/connectionwidget.ui:102
-#: editorqml/qml/generalSettings/GeneralSettings.qml:114
+#: editorqml/qml/generalSettings/GeneralSettings.qml:119
 #, kde-format
 msgid "Firewall zone:"
 msgstr "Зона заштитног зида:"
@@ -1672,7 +1672,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, meteredLabel)
 #: editor/settings/ui/connectionwidget.ui:134
-#: editorqml/qml/generalSettings/GeneralSettings.qml:128
+#: editorqml/qml/generalSettings/GeneralSettings.qml:135
 #, kde-format
 msgid "Metered:"
 msgstr "Наплата по протоку:"
@@ -1697,7 +1697,7 @@ msgstr "аутоматски"
 
 #. i18n: ectx: property (text), widget (QLabel, dnsOverTlsLabel)
 #: editor/settings/ui/connectionwidget.ui:182
-#: editorqml/qml/generalSettings/GeneralSettings.qml:138
+#: editorqml/qml/generalSettings/GeneralSettings.qml:147
 #, kde-format
 msgid "DNS over TLS:"
 msgstr "ДНС преко ТЛС‑а:"
@@ -1770,7 +1770,7 @@ msgstr "Режим преноса:"
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: editor/settings/ui/infiniband.ui:41
 #: editor/settings/ui/wiredconnectionwidget.ui:23
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:21
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:53
 #, kde-format
 msgid "Restrict to device:"
 msgstr "Ограничи на уређај:"
@@ -1783,9 +1783,9 @@ msgstr "Ограничи на уређај:"
 #: editor/settings/ui/wiredconnectionwidget.ui:89
 #: editor/settings/ui/wireguardinterfacewidget.ui:89
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:276
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:102
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:219
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:85
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:155
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:223
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:126
 #, kde-format
 msgid "MTU:"
 msgstr "МТУ:"
@@ -1838,8 +1838,8 @@ msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, dnsSearch)
 #: editor/settings/ui/ipv4.ui:89 editor/settings/ui/ipv6.ui:277
-#: editorqml/qml/ipv4/IPv4Settings.qml:96
-#: editorqml/qml/ipv6/IPv6Settings.qml:96
+#: editorqml/qml/ipv4/IPv4Settings.qml:102
+#: editorqml/qml/ipv6/IPv6Settings.qml:102
 #, kde-format
 msgid ""
 "Use this field to specify one or more DNS domains to search. Use ',' to "
@@ -1850,8 +1850,8 @@ msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, dnsSearchMorePushButton)
 #: editor/settings/ui/ipv4.ui:96 editor/settings/ui/ipv6.ui:284
-#: editorqml/qml/ipv4/IPv4Settings.qml:110
-#: editorqml/qml/ipv6/IPv6Settings.qml:110
+#: editorqml/qml/ipv4/IPv4Settings.qml:116
+#: editorqml/qml/ipv6/IPv6Settings.qml:116
 #, kde-format
 msgid "Edit the list of DNS domains being searched"
 msgstr "Уреди списак ДНС домена за претрагу"
@@ -1896,7 +1896,7 @@ msgstr ""
 "управља њом."
 
 #. i18n: ectx: property (text), widget (QLabel, labelDhcpClientId)
-#: editor/settings/ui/ipv4.ui:215 editorqml/qml/ipv4/IPv4Settings.qml:115
+#: editor/settings/ui/ipv4.ui:215 editorqml/qml/ipv4/IPv4Settings.qml:122
 #, kde-format
 msgid "DHCP Client ID:"
 msgstr "ДХЦП ИД клијента:"
@@ -1908,7 +1908,7 @@ msgid "Route Metric:"
 msgstr "Метрика руте:"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, method)
-#: editor/settings/ui/ipv4.ui:259 editorqml/qml/ipv4/IPv4Settings.qml:37
+#: editor/settings/ui/ipv4.ui:259 editorqml/qml/ipv4/IPv4Settings.qml:39
 #, kde-format
 msgid ""
 "How to configure the IPv4 address:\n"
@@ -1972,8 +1972,8 @@ msgstr "искључено"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, dns)
 #: editor/settings/ui/ipv4.ui:310 editor/settings/ui/ipv6.ui:76
-#: editorqml/qml/ipv4/IPv4Settings.qml:59
-#: editorqml/qml/ipv6/IPv6Settings.qml:59
+#: editorqml/qml/ipv4/IPv4Settings.qml:63
+#: editorqml/qml/ipv6/IPv6Settings.qml:63
 #, kde-format
 msgid ""
 "Use this field to specify the IP address(es) of one or more DNS servers. Use "
@@ -1984,8 +1984,8 @@ msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, dnsMorePushButton)
 #: editor/settings/ui/ipv4.ui:317 editor/settings/ui/ipv6.ui:83
-#: editorqml/qml/ipv4/IPv4Settings.qml:73
-#: editorqml/qml/ipv6/IPv6Settings.qml:73
+#: editorqml/qml/ipv4/IPv4Settings.qml:77
+#: editorqml/qml/ipv6/IPv6Settings.qml:77
 #, kde-format
 msgid "Edit the list of DNS servers"
 msgstr "Уреди списак ДНС сервера"
@@ -2000,7 +2000,7 @@ msgstr ""
 "Омогућава успостављање везе ако ИПв4 постава не прође али ИПв6 постава прође."
 
 #. i18n: ectx: property (text), widget (QCheckBox, ipv4RequiredCB)
-#: editor/settings/ui/ipv4.ui:333 editorqml/qml/ipv4/IPv4Settings.qml:302
+#: editor/settings/ui/ipv4.ui:333 editorqml/qml/ipv4/IPv4Settings.qml:305
 #, kde-format
 msgid "IPv4 is required for this connection"
 msgstr "Ова веза захтева ИПв4"
@@ -2041,7 +2041,7 @@ msgstr ""
 "постава не прође али ИПв4 постава прође."
 
 #. i18n: ectx: property (text), widget (QCheckBox, ipv6RequiredCB)
-#: editor/settings/ui/ipv6.ui:33 editorqml/qml/ipv6/IPv6Settings.qml:320
+#: editor/settings/ui/ipv6.ui:33 editorqml/qml/ipv6/IPv6Settings.qml:317
 #, kde-format
 msgid "IPv6 is required for this connection"
 msgstr "Ова веза захтева ИПв6"
@@ -2079,7 +2079,7 @@ msgid "Enabled (prefer temporary addresses)"
 msgstr "укључено (пожељне привремене адресе)"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, method)
-#: editor/settings/ui/ipv6.ui:227 editorqml/qml/ipv6/IPv6Settings.qml:37
+#: editor/settings/ui/ipv6.ui:227 editorqml/qml/ipv6/IPv6Settings.qml:39
 #, kde-format
 msgid ""
 "How to configure the IPv6 address:\n"
@@ -2127,7 +2127,7 @@ msgstr "Приватност:"
 #. i18n: ectx: property (title), widget (QGroupBox, authGroup)
 #: editor/settings/ui/ppp.ui:23
 #: editorqml/qml/vpn/fortisslvpn/Fortisslvpn.qml:43
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:34
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:69
 #: editorqml/qml/vpn/l2tp/L2tpPpp.qml:57
 #: editorqml/qml/vpn/pptp/PptpAdvanced.qml:51 editorqml/qml/vpn/ssh/Ssh.qml:136
 #: editorqml/qml/vpn/sstp/SstpAdvanced.qml:81
@@ -2292,7 +2292,7 @@ msgstr "Веза"
 
 #. i18n: ectx: property (text), widget (QLabel, SSIDLabel)
 #: editor/settings/ui/wificonnectionwidget.ui:39
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:34
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:25
 #, kde-format
 msgid "SSID:"
 msgstr "ССИД:"
@@ -2337,7 +2337,7 @@ msgstr "приступна тачка"
 
 #. i18n: ectx: property (text), widget (QLabel, BSSIDLabel)
 #: editor/settings/ui/wificonnectionwidget.ui:128
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:97
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:83
 #, kde-format
 msgid "Restrict to BSSID:"
 msgstr "Ограничи на БССИД:"
@@ -2354,7 +2354,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, bandLabel)
 #: editor/settings/ui/wificonnectionwidget.ui:163
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:133
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:127
 #, kde-format
 msgid "Band:"
 msgstr "Појас:"
@@ -2393,7 +2393,7 @@ msgstr "B/G (2.4 GHz)"
 
 #. i18n: ectx: property (text), widget (QLabel, channelLabel)
 #: editor/settings/ui/wificonnectionwidget.ui:205
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:145
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:141
 #, kde-format
 msgid "Channel:"
 msgstr "Канал:"
@@ -2411,7 +2411,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: editor/settings/ui/wificonnectionwidget.ui:232
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:164
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:160
 #, kde-format
 msgid "Restrict to network adapter:"
 msgstr "Ограничи на мрежни адаптер:"
@@ -2429,7 +2429,7 @@ msgstr ""
 #: editor/settings/ui/wificonnectionwidget.ui:258
 #: editor/settings/ui/wiredconnectionwidget.ui:47
 #: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:197
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:60
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:96
 #, kde-format
 msgid "Cloned MAC address:"
 msgstr "Клонирана МАЦ адреса:"
@@ -2444,8 +2444,8 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, btnRandomMacAddr)
 #: editor/settings/ui/wificonnectionwidget.ui:292
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:212
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:78
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:215
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:118
 #, kde-format
 msgid "Random…"
 msgstr "Насумично…"
@@ -2470,21 +2470,21 @@ msgstr "Направи везу за скривену мрежу"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: editor/settings/ui/wificonnectionwidget.ui:345
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:242
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:248
 #, kde-format
 msgid "Visibility:"
 msgstr "Видљивост:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, hiddenNetwork)
 #: editor/settings/ui/wificonnectionwidget.ui:361
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:243
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:250
 #, kde-format
 msgid "Hidden network"
 msgstr "Скривена мрежа"
 
 #. i18n: ectx: property (text), widget (QLabel, securitySectionLabel)
 #: editor/settings/ui/wificonnectionwidget.ui:368
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:73
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:113
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:73
 #, kde-format
 msgid "Security"
@@ -2635,8 +2635,8 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, btnRandomMacAddr)
 #: editor/settings/ui/wiredconnectionwidget.ui:80
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:135
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:136
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:182
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:183
 #, kde-format
 msgid "Random"
 msgstr "Насумично"
@@ -2660,7 +2660,7 @@ msgstr "Ограничење брзине:"
 
 #. i18n: ectx: property (text), widget (QLabel, duplexLabel)
 #: editor/settings/ui/wiredconnectionwidget.ui:132
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:154
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:201
 #, kde-format
 msgid "Duplex:"
 msgstr "Дуплекс:"
@@ -2689,7 +2689,7 @@ msgstr "пуни"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: editor/settings/ui/wiredconnectionwidget.ui:174
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:111
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:154
 #, kde-format
 msgid "Link negotiation:"
 msgstr "Преговарање о вези:"
@@ -2804,7 +2804,7 @@ msgstr "WireGuard поставке"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: editor/settings/ui/wireguardinterfacewidget.ui:20
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:31
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:78
 #, kde-format
 msgid "Interface"
 msgstr "Сучеље"
@@ -2847,7 +2847,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, fwmarkLabel)
 #: editor/settings/ui/wireguardinterfacewidget.ui:72
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:88
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:140
 #, kde-format
 msgid "fwmark:"
 msgstr "fwmark:"
@@ -4285,17 +4285,17 @@ msgctxt "@title:window"
 msgid "Configuration"
 msgstr "Постава"
 
-#: editorqml/qml/ConfigurationDialog.qml:42
+#: editorqml/qml/ConfigurationDialog.qml:51
 #, kde-format
 msgid "Ask for PIN on modem detection"
 msgstr "Тражи ПИН при откривању модема"
 
-#: editorqml/qml/ConfigurationDialog.qml:49
+#: editorqml/qml/ConfigurationDialog.qml:60
 #, kde-format
 msgid "Show virtual connections"
 msgstr "Прикажи виртуелне везе"
 
-#: editorqml/qml/ConfigurationDialog.qml:55
+#: editorqml/qml/ConfigurationDialog.qml:68
 #, kde-format
 msgid "Create new connections as system connections"
 msgstr "Прави нове везе као системске"
@@ -4307,7 +4307,7 @@ msgctxt "@title:window"
 msgid "New Connection"
 msgstr "Нова веза"
 
-#: editorqml/qml/CreateConnectionDialog.qml:84
+#: editorqml/qml/CreateConnectionDialog.qml:88
 #, kde-format
 msgctxt "@label"
 msgid "Connection name:"
@@ -4380,43 +4380,43 @@ msgid "Allowed Users"
 msgstr "Дозвољени корисници"
 
 # >> @item
-#: editorqml/qml/generalSettings/GeneralSettings.qml:131
+#: editorqml/qml/generalSettings/GeneralSettings.qml:139
 #, kde-format
 msgctxt "@item metered mode"
 msgid "Automatic"
 msgstr "аутоматски"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:131
+#: editorqml/qml/generalSettings/GeneralSettings.qml:139
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Yes"
 msgstr "да"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:131
+#: editorqml/qml/generalSettings/GeneralSettings.qml:139
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "No"
 msgstr "не"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:142
+#: editorqml/qml/generalSettings/GeneralSettings.qml:152
 #, kde-format
 msgctxt "@item DNS over TLS mode"
 msgid "Default"
 msgstr "подразумевано"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:143
+#: editorqml/qml/generalSettings/GeneralSettings.qml:153
 #, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "No"
 msgstr "не"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:144
+#: editorqml/qml/generalSettings/GeneralSettings.qml:154
 #, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "Opportunistic"
 msgstr "по могућству"
 
-#: editorqml/qml/generalSettings/GeneralSettings.qml:145
+#: editorqml/qml/generalSettings/GeneralSettings.qml:155
 #, kde-format
 msgctxt "@item:inlistbox DNS over TLS mode"
 msgid "Strict"
@@ -4475,21 +4475,21 @@ msgid "Edit IPv4 Routes"
 msgstr "Уређивање ИПв4 рута"
 
 #: editorqml/qml/ipv4/IPv4Routes.qml:125
-#: editorqml/qml/ipv4/IPv4Settings.qml:254
+#: editorqml/qml/ipv4/IPv4Settings.qml:255
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "10.0.0.0"
 msgstr "10.0.0.0"
 
 #: editorqml/qml/ipv4/IPv4Routes.qml:127
-#: editorqml/qml/ipv4/IPv4Settings.qml:256
+#: editorqml/qml/ipv4/IPv4Settings.qml:257
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "255.255.255.0"
 msgstr "255.255.255.0"
 
 #: editorqml/qml/ipv4/IPv4Routes.qml:129
-#: editorqml/qml/ipv4/IPv4Settings.qml:258
+#: editorqml/qml/ipv4/IPv4Settings.qml:259
 #: editorqml/qml/ipv6/IPv6Routes.qml:133
 #: editorqml/qml/ipv6/IPv6Settings.qml:261
 #, kde-format
@@ -4509,60 +4509,60 @@ msgctxt "@action:button Remove a selected row"
 msgid "Remove"
 msgstr "Уклони"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:26
-#: editorqml/qml/ipv6/IPv6Settings.qml:26
+#: editorqml/qml/ipv4/IPv4Settings.qml:27
+#: editorqml/qml/ipv6/IPv6Settings.qml:27
 #, kde-format
 msgctxt "@label"
 msgid "Method:"
 msgstr "Метод:"
 
 # >> @item
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv4 method"
 msgid "Automatic"
 msgstr "аутоматски"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv4 method"
 msgid "Automatic (Only addresses)"
 msgstr "аутоматски (само адресе)"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv4 method"
 msgid "Link-Local"
 msgstr "везнолокално"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox like in use Manual configuration"
 msgid "Manual"
 msgstr "ручно"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv4 method"
 msgid "Shared to other computers"
 msgstr "дељено другим рачунарима"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:29
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
+#: editorqml/qml/ipv4/IPv4Settings.qml:31
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox like in this setting is Disabled"
 msgid "Disabled"
 msgstr "искључено"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:78
-#: editorqml/qml/ipv6/IPv6Settings.qml:78
+#: editorqml/qml/ipv4/IPv4Settings.qml:83
+#: editorqml/qml/ipv6/IPv6Settings.qml:83
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Search Domains:"
 msgstr "Домени за претрагу:"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:126
+#: editorqml/qml/ipv4/IPv4Settings.qml:134
 #, kde-format
 msgid ""
 "Use this field to specify the DHCP client ID which is a string sent to the "
@@ -4573,15 +4573,15 @@ msgstr ""
 "серверу ради идентификације локалног рачунара. На основу ње, ДХЦП сервер "
 "може прилагодити ДХЦП најам и опције."
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:129
-#: editorqml/qml/ipv6/IPv6Settings.qml:132
+#: editorqml/qml/ipv4/IPv4Settings.qml:139
+#: editorqml/qml/ipv6/IPv6Settings.qml:141
 #, kde-format
 msgctxt "@label"
 msgid "Route Metric:"
 msgstr "Метрика руте:"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:155
-#: editorqml/qml/ipv6/IPv6Settings.qml:158
+#: editorqml/qml/ipv4/IPv4Settings.qml:166
+#: editorqml/qml/ipv6/IPv6Settings.qml:168
 #, kde-format
 msgid ""
 "A score that helps choose the best path for data packets to reach their "
@@ -4597,8 +4597,8 @@ msgstr ""
 "Подразумевана вредност -1 значи да Менаџер мреже бира стварну метрику руте и "
 "управља њом."
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:162
-#: editorqml/qml/ipv6/IPv6Settings.qml:165
+#: editorqml/qml/ipv4/IPv4Settings.qml:172
+#: editorqml/qml/ipv6/IPv6Settings.qml:174
 #, kde-format
 msgctxt "@title:group"
 msgid "Addresses"
@@ -4606,7 +4606,7 @@ msgstr "Адресе"
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:281
 #: editorqml/qml/ipv4/SearchDomainList.qml:85
-#: editorqml/qml/ipv6/IPv6Settings.qml:293
+#: editorqml/qml/ipv6/IPv6Settings.qml:292
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:91
 #: editorqml/qml/wifisecurity/DnsList.qml:91
 #, kde-format
@@ -4614,9 +4614,9 @@ msgctxt "@action:button Add an entry"
 msgid "Add"
 msgstr "Додај"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:289
+#: editorqml/qml/ipv4/IPv4Settings.qml:288
 #: editorqml/qml/ipv4/SearchDomainList.qml:99
-#: editorqml/qml/ipv6/IPv6Settings.qml:301
+#: editorqml/qml/ipv6/IPv6Settings.qml:299
 #: editorqml/qml/wifisecurity/AlternativeSubjectMatch.qml:105
 #: editorqml/qml/wifisecurity/DnsList.qml:105
 #, kde-format
@@ -4624,7 +4624,7 @@ msgctxt "@action:button Remove an entry"
 msgid "Remove"
 msgstr "Уклони"
 
-#: editorqml/qml/ipv4/IPv4Settings.qml:310
+#: editorqml/qml/ipv4/IPv4Settings.qml:313
 #, kde-format
 msgid ""
 "Allows the connection to complete if IPv4 configuration fails but IPv6 "
@@ -4643,7 +4643,7 @@ msgid "Advanced…"
 msgstr "Напредно…"
 
 #: editorqml/qml/ipv4/IPv4Settings.qml:332
-#: editorqml/qml/ipv6/IPv6Settings.qml:346
+#: editorqml/qml/ipv6/IPv6Settings.qml:339
 #, kde-format
 msgctxt "@action:button"
 msgid "Routes…"
@@ -4690,67 +4690,67 @@ msgid "64"
 msgstr "64"
 
 # >> @item
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv6 method"
 msgid "Automatic"
 msgstr "аутоматски"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv6 method"
 msgid "Automatic (Only addresses)"
 msgstr "аутоматски (само адресе)"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv6 method"
 msgid "Automatic (Only DHCP)"
 msgstr "аутоматски (само ДХЦП)"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox IPv6 method"
 msgid "Link-Local"
 msgstr "везнолокално"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:29
+#: editorqml/qml/ipv6/IPv6Settings.qml:31
 #, kde-format
 msgctxt "@item:inlistbox like in this setting is Ignored"
 msgid "Ignored"
 msgstr "игнорисано"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:115
+#: editorqml/qml/ipv6/IPv6Settings.qml:122
 #, kde-format
 msgctxt "@label"
 msgid "Privacy:"
 msgstr "Приватност:"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:120
+#: editorqml/qml/ipv6/IPv6Settings.qml:128
 #, kde-format
 msgctxt "@item:inlistbox IPv6 privacy extensions left to NetworkManager"
 msgid "Default"
 msgstr "подразумевано"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:120
+#: editorqml/qml/ipv6/IPv6Settings.qml:128
 #, kde-format
 msgctxt "@item:inlistbox privacy disabled"
 msgid "Disabled"
 msgstr "искључено"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:120
+#: editorqml/qml/ipv6/IPv6Settings.qml:128
 #, kde-format
 msgctxt "@item:inlistbox IPv6 privacy extensions"
 msgid "Enabled (prefer public address)"
 msgstr "укључено (пожељна јавна адреса)"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:120
+#: editorqml/qml/ipv6/IPv6Settings.qml:128
 #, kde-format
 msgctxt "@item:inlistbox IPv6 privacy extensions"
 msgid "Enabled (prefer temporary addresses)"
 msgstr "укључено (пожељне привремене адресе)"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:128
+#: editorqml/qml/ipv6/IPv6Settings.qml:136
 #, kde-format
 msgid ""
 "Configure IPv6 Privacy Extensions for SLAAC, described in RFC4941. If "
@@ -4767,7 +4767,7 @@ msgctxt "@info:placeholder"
 msgid "2001:db8::1"
 msgstr "2001:db8::1"
 
-#: editorqml/qml/ipv6/IPv6Settings.qml:330
+#: editorqml/qml/ipv6/IPv6Settings.qml:326
 #, kde-format
 msgid ""
 "When connecting to IPv4-capable networks, allows the connection to complete "
@@ -4875,33 +4875,33 @@ msgstr "Кориснички сертификат:"
 msgid "User Key:"
 msgstr "Кориснички кључ:"
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:40
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:75
 #, kde-format
 msgid "Use a One-Time Password"
 msgstr "Користи једнократну лозинку"
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:42
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:77
 #, kde-format
 msgid "Ask for a one-time password every time this connection is activated."
 msgstr "Тражи једнократну лозинку при сваком активирању ове везе."
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:53
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:90
 #, kde-format
 msgid "2FA"
 msgstr "Двофакторска аутентификација"
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:55
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:92
 #, kde-format
 msgid "Use two-factor authentication. This supersedes the one-time password."
 msgstr ""
 "Користи двофакторску аутентификацију. Има предност над једнократном лозинком."
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:64
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:102
 #, kde-format
 msgid "Realm:"
 msgstr "Царство:"
 
-#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:77
+#: editorqml/qml/vpn/fortisslvpn/FortisslvpnAdvanced.qml:116
 #, kde-format
 msgid "Trusted certificate:"
 msgstr "Поуздани сертификат:"
@@ -4949,10 +4949,10 @@ msgstr ""
 # >> @item
 #: editorqml/qml/vpn/iodine/Iodine.qml:74
 #: editorqml/qml/vpn/iodine/Iodine.qml:75
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:80
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:81
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:107
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:108
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:131
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:132
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:160
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:161
 #, kde-format
 msgid "Automatic"
 msgstr "аутоматски"
@@ -5025,7 +5025,7 @@ msgstr "Сертификат у формату .pem, .der, .crt, .cer или .p1
 
 #: editorqml/qml/vpn/l2tp/L2tp.qml:154 editorqml/qml/vpn/l2tp/L2tpIpsec.qml:141
 #: editorqml/qml/vpn/openvpn/Openvpn.qml:109
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:48
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:95
 #, kde-format
 msgid "Private Key:"
 msgstr "Приватни кључ:"
@@ -5464,7 +5464,7 @@ msgid "ESP algorithms to propose. Leave empty for the defaults."
 msgstr "Предложени ЕСП алгоритми. Оставите празно за подразумеване."
 
 #: editorqml/qml/vpn/libreswan/Libreswan.qml:117
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:41
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:78
 #, kde-format
 msgid "(NT-)Domain name for authentication."
 msgstr "Име (НТ-)домена за аутентификацију."
@@ -6476,180 +6476,180 @@ msgstr "ЦА фајл:"
 msgid "CA certificate in PEM format."
 msgstr "ЦА сертификат у формату ПЕМ."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:34
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:71
 #, kde-format
 msgid "Identification"
 msgstr "Идентификација"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:50
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:88
 #, kde-format
 msgid "Vendor:"
 msgstr "Произвођач:"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:53
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:92
 #, kde-format
 msgid "Vendor of your IPsec gateway."
 msgstr "Произвођач вашег ИПсек мрежног излаза."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:57
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:96
 #, kde-format
 msgctxt "VPNC vendor name"
 msgid "Cisco"
 msgstr "Сиско"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:57
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:96
 #, kde-format
 msgctxt "VPNC vendor name"
 msgid "Netscreen"
 msgstr "Нетскрин"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:57
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:96
 #, kde-format
 msgctxt "VPNC vendor name"
 msgid "Fortigate"
 msgstr "Fortigate"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:65
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:105
 #, kde-format
 msgid "Transport and Security"
 msgstr "Транспорт и безбедност"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:69
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:108
 #, kde-format
 msgid "Encryption method:"
 msgstr "Метод шифровања:"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:72
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:112
 #, kde-format
 msgid "Encryption method."
 msgstr "Метод шифровања."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:76
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:116
 #, kde-format
 msgctxt "VPNC encryption method"
 msgid "Secure (default)"
 msgstr "безбедно (подразумевано)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:76
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:116
 #, kde-format
 msgctxt "VPNC encryption method"
 msgid "Weak (DES encryption, use with caution)"
 msgstr "слабо (ДЕС шифровање, користити обазриво)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:76
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:116
 #, kde-format
 msgctxt "VPNC encryption method"
 msgid "None (completely insecure)"
 msgstr "никакво (потпуно небезбедно)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:83
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:124
 #, kde-format
 msgid "NAT traversal:"
 msgstr "НАТ‑пролаз:"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:86
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:128
 #, kde-format
 msgid "NAT traversal method to use."
 msgstr "Жељени метод НАТ‑пролаза."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:90
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:132
 #, kde-format
 msgctxt "NAT traversal method"
 msgid "NAT-T when available (default)"
 msgstr "НАТ‑пролаз када је доступно (подразумевано)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:90
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:132
 #, kde-format
 msgctxt "NAT traversal method"
 msgid "NAT-T always"
 msgstr "увек НАТ‑пролаз"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:90
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:132
 #, kde-format
 msgctxt "NAT traversal method"
 msgid "Cisco UDP"
 msgstr "Сисков УДП"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:90
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:132
 #, kde-format
 msgctxt "NAT traversal method"
 msgid "Disabled"
 msgstr "искључено"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:97
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:140
 #, kde-format
 msgid "IKE DH Group:"
 msgstr "ИКЕ ДХ група:"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:100
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:144
 #, kde-format
 msgid "Name of the IKE DH group."
 msgstr "Име ИКЕ ДХ групе."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:104
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:148
 #, kde-format
 msgctxt "IKE DH group"
 msgid "DH Group 1"
 msgstr "ДХ група 1"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:104
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:148
 #, kde-format
 msgctxt "IKE DH group"
 msgid "DH Group 2 (default)"
 msgstr "ДХ група 2 (подразумевано)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:104
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:148
 #, kde-format
 msgctxt "IKE DH group"
 msgid "DH Group 5"
 msgstr "ДХ група 5"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:111
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:156
 #, kde-format
 msgid "Perfect Forward Secrecy:"
 msgstr "ПФС:"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:114
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:160
 #, kde-format
 msgid "Diffie-Hellman group to use for PFS."
 msgstr "Дифи‑Хелманова група која се користи за ПФС."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:118
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:164
 #, kde-format
 msgctxt "Perfect Forward Secrecy"
 msgid "Server (default)"
 msgstr "сервер (подразумевано)"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:118
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:164
 #, kde-format
 msgctxt "Perfect Forward Secrecy"
 msgid "None"
 msgstr "ништа"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:118
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:164
 #, kde-format
 msgctxt "Perfect Forward Secrecy"
 msgid "DH Group 1"
 msgstr "ДХ група 1"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:118
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:164
 #, kde-format
 msgctxt "Perfect Forward Secrecy"
 msgid "DH Group 2"
 msgstr "ДХ група 2"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:118
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:164
 #, kde-format
 msgctxt "Perfect Forward Secrecy"
 msgid "DH Group 5"
 msgstr "ДХ група 5"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:125
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:172
 #, kde-format
 msgid "Local Port:"
 msgstr "Локални порт:"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:127
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:174
 #, kde-format
 msgid ""
 "Local port to use (0-65535). 0 (default value) means random port. 500 is "
@@ -6658,12 +6658,12 @@ msgstr ""
 "Жељени локални порт (0–65535). 0 (подразумевано) значи насумичан порт. 500 "
 "је подразумевано за ВПНЦ."
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:145
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:194
 #, kde-format
 msgid "Disable dead peer detection"
 msgstr "Без откривања мртвих парњака"
 
-#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:147
+#: editorqml/qml/vpn/vpnc/VpncAdvanced.qml:196
 #, kde-format
 msgid "Disable sending DPD packets (set timeout to 0)."
 msgstr "Без слања ДПД пакета (поставља прековреме на 0)."
@@ -6673,66 +6673,66 @@ msgstr "Без слања ДПД пакета (поставља прековре
 msgid "Group Password:"
 msgstr "Групна лозинка:"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:18
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:19
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:26
 #, kde-format
 msgid "Store secret for this user only (encrypted)"
 msgstr "Складишти тајну само за овог корисника (шифровано)"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:19
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:20
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:26
 #, kde-format
 msgid "Store secret for all users (not encrypted)"
 msgstr "Складишти тајну за све кориснике (без шифровања)"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:20
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:21
 #: editorqml/qml/vpn/wireguard/WireguardPeers.qml:26
 #, kde-format
 msgid "This secret is not required"
 msgstr "Ова тајна није неопходна"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:36
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:81
 #, kde-format
 msgid "Name:"
 msgstr "Име:"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:39
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:85
 #, kde-format
 msgid "Name of the network interface this connection creates."
 msgstr "Име мрежног сучеља које ова веза ствара."
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:51
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:99
 #, kde-format
 msgid "The private key of this interface, as a base64 string."
 msgstr "Приватни кључ овог сучеља, у база64 облику."
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:71
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:122
 #, kde-format
 msgid "Listen Port:"
 msgstr "Порт за ослушкивање:"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:73
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:124
 #, kde-format
 msgid "Port to listen on. Automatic lets WireGuard choose one."
 msgstr "Порт за ослушкивање. Ако остане „аутоматски“, порт бира WireGuard."
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:90
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:142
 #, kde-format
 msgid "Firewall mark to apply to outgoing packets. Zero disables it."
 msgstr ""
 "Ознака заштитног зида која се примењује на одлазне пакете. Нула је искључује."
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:117
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:172
 #, kde-format
 msgid "Add routes for the peers' allowed IPs"
 msgstr "Додај руте за дозвољене ИП адресе парњака"
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:119
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:174
 #, kde-format
 msgid "Turn this off to route the tunnel yourself."
 msgstr "Искључите ово да бисте сами усмеравали тунел."
 
-#: editorqml/qml/vpn/wireguard/Wireguard.qml:136
+#: editorqml/qml/vpn/wireguard/Wireguard.qml:193
 #, kde-format
 msgctxt "@action:button"
 msgid "Peers…"
@@ -6756,84 +6756,84 @@ msgctxt "@action:button"
 msgid "Remove this Peer"
 msgstr "Уклони овог парњака"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:27
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:22
 #, kde-format
 msgctxt "@title:group"
 msgid "Connection"
 msgstr "Веза"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:69
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Infrastructure"
 msgstr "инфраструктурна"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:69
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Ad-hoc"
 msgstr "импровизована"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:73
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:69
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Access Point"
 msgstr "приступна тачка"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:90
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:80
 #, kde-format
 msgctxt "@title:group"
 msgid "Advanced"
 msgstr "Напредно"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:115
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:107
 #, kde-format
 msgctxt "@item BSSID (MAC address) followed by signal strength"
 msgid "%1 (%2%)"
 msgstr "%1 (%2%)"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:119
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:111
 #, kde-format
 msgid "Frequency: %1 MHz"
 msgstr "Фреквенција: %1 MHz"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:124
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:116
 #, kde-format
 msgid "Channel: %1"
 msgstr "Канал: %1"
 
 # >> @item
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:131
 #, kde-format
 msgctxt "@item wireless band"
 msgid "Automatic"
 msgstr "аутоматски"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:131
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "A (5 GHz)"
 msgstr "A (5 GHz)"
 
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:136
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:131
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "B/G (2.4 GHz)"
 msgstr "B/G (2.4 GHz)"
 
 # >> @item
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:229
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:232
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:95
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:98
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:234
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:237
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:137
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:140
 #, kde-format
 msgctxt "@item MTU is automatically determined"
 msgid "Automatic"
 msgstr "аутоматски"
 
 # >! Plurals.
-#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:229
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:95
+#: editorqml/qml/wificonnectionsettings/WifiConnectionSettings.qml:234
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:137
 #, kde-format
 msgctxt "@item:intext MTU size, %1 is the number of bytes"
 msgid "%1 bytes"
@@ -7019,7 +7019,7 @@ msgstr "ВПА/ВПА2 лични"
 msgid "WPA/WPA2 Enterprise"
 msgstr "ВПА/ВПА2 предузетнички"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:56
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:91
 #, kde-format
 msgid ""
 "This option locks this connection to the network device specified by its "
@@ -7028,7 +7028,7 @@ msgstr ""
 "Ова опција забрављује ову везу на мрежни уређај задат по овде унетој трајној "
 "МАЦ адреси. Пример: 00:11:22:33:44:55."
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:74
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:114
 #, kde-format
 msgid ""
 "The MAC address entered here will be used as hardware address for the "
@@ -7039,7 +7039,7 @@ msgstr ""
 "којем се активира ова веза. Ова могућност назива се клонирањем или "
 "маскирањем МАЦ‑а. Пример: 11:22:33:44:55:66"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:107
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:149
 #, kde-format
 msgid ""
 "Only transmit packets of the specified size or smaller, breaking larger "
@@ -7048,26 +7048,26 @@ msgstr ""
 "Преносе се пакети само задате и мање величине, док се већи растављају у "
 "вишеструке етернетске оквире."
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:114
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:158
 #, kde-format
 msgctxt "@item:inlistbox link negotiation"
 msgid "Ignore"
 msgstr "игнорисано"
 
 # >> @item
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:114
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:158
 #, kde-format
 msgctxt "@item:inlistbox link negotiation"
 msgid "Automatic"
 msgstr "аутоматски"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:114
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:158
 #, kde-format
 msgctxt "@item:inlistbox link negotiation"
 msgid "Manual"
 msgstr "ручно"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:122
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:166
 #, kde-format
 msgid ""
 "Device link negotiation. If “Manual” is chosen, “Speed” and “Duplex” values "
@@ -7078,24 +7078,24 @@ msgstr ""
 "„Дуплекс“ намећу се без провере сагласности уређаја. Ако нисте сигурни, "
 "оставите „игнорисано“ или изаберите „аутоматски“."
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:128
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:171
 #, kde-format
 msgid "Speed:"
 msgstr "Брзина:"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:159
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:207
 #, kde-format
 msgctxt "@item:inlistbox duplex mode"
 msgid "Half"
 msgstr "половични"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:159
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:207
 #, kde-format
 msgctxt "@item:inlistbox duplex mode"
 msgid "Full"
 msgstr "пуни"
 
-#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:167
+#: editorqml/qml/wiredconnectionsettings/WiredConnectionSettings.qml:215
 #, kde-format
 msgid ""
 "Request that the device use the specified duplex mode. Either “Half” or "

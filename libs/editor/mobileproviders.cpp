@@ -251,6 +251,11 @@ ProviderData MobileProviders::parseProvider(const QDomNode &providerNode)
 
 QStringList MobileProviders::getProvidersFromMCCMNC(const QString &targetMccMnc)
 {
+    // Only keep the matching providers, so that getApns() looks up the right one
+    // Provider names are not unique across countries
+    mProvidersGsm.clear();
+    mProvidersCdma.clear();
+
     QStringList result;
 
     QDomNode n = docElement.firstChild();
@@ -268,6 +273,7 @@ QStringList MobileProviders::getProvidersFromMCCMNC(const QString &targetMccMnc)
 
                     if (data.mccmncs.contains(targetMccMnc)) {
                         result << data.name;
+                        mProvidersGsm.insert(data.name, e2.firstChild());
                     }
                 }
                 n2 = n2.nextSibling();
@@ -313,6 +319,8 @@ QVariantMap MobileProviders::getApnInfo(const QString &apn)
                 temp.insert(QStringLiteral("password"), e.text());
             } else if (e.tagName().toLower() == QLatin1String("dns")) {
                 dnsList.append(e.text());
+            } else if (e.tagName().toLower() == QLatin1String("usage")) {
+                temp.insert(QStringLiteral("usageType"), e.attribute(QStringLiteral("type")).toLower());
             }
         }
 

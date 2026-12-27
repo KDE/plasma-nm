@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasmanetworkmanagement-libs\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-26 01:14+0000\n"
+"POT-Creation-Date: 2026-12-27 01:06+0000\n"
 "PO-Revision-Date: 2026-12-23 11:35+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -925,7 +925,7 @@ msgstr "⁠ПАН (лична обласна мрежа)"
 
 #: editor/settings/connectionstatuswidget.cpp:33
 #: editorqml/qml/ConnectionDialog.qml:59
-#: editorqml/qml/wifistatus/ConnectionStatusForm.qml:15
+#: editorqml/qml/wifistatus/ConnectionStatusForm.qml:22
 #, kde-format
 msgid "Disconnected"
 msgstr "Неповезано"

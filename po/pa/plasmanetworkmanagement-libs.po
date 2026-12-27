@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-26 01:14+0000\n"
+"POT-Creation-Date: 2026-12-27 01:06+0000\n"
 "PO-Revision-Date: 2025-02-28 10:21-0600\n"
 "Last-Translator: A S Alam <aman@punlinux.org>\n"
 "Language-Team: pa\n"
@@ -998,7 +998,7 @@ msgstr "PAN (ਪਰਸਨਲ ਏਰੀਆ ਨੈੱਟਵਰਕ)"
 
 #: editor/settings/connectionstatuswidget.cpp:33
 #: editorqml/qml/ConnectionDialog.qml:59
-#: editorqml/qml/wifistatus/ConnectionStatusForm.qml:15
+#: editorqml/qml/wifistatus/ConnectionStatusForm.qml:22
 #, fuzzy, kde-format
 #| msgctxt "There is no active network connection"
 #| msgid "Disconnected"

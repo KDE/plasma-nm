@@ -168,7 +168,7 @@ msgstr "CSD qobiq skripti:"
 #: openconnectprop.ui:106
 #, kde-format
 msgid "Allow Cisco Secure Desktop trojan"
-msgstr "Cisco Secure Desktop dasturiga ruxsat beriş"
+msgstr "Cisco Secure Desktop troyaniga ruxsat beriş"
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
 #: openconnectprop.ui:116
@@ -240,7 +240,7 @@ msgstr "GNU/Linux 64-bit"
 #: openconnectprop.ui:200
 #, kde-format
 msgid "Windows"
-msgstr "Oynalar"
+msgstr "Windows"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbReportedOs)
 #: openconnectprop.ui:205

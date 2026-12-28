@@ -87,7 +87,7 @@ msgstr "Sertifikat:"
 #: strongswanprop.ui:65
 #, kde-format
 msgid "Identity:"
-msgstr "Şaxsni tasdiqlaş:"
+msgstr "Identifikator:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #: strongswanprop.ui:88

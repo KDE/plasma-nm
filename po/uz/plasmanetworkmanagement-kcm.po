@@ -61,7 +61,7 @@ msgstr "'%1' ulanişiga kiritilgan özgarişlarni saqlamoqçimisiz?"
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Changes"
-msgstr "Belgi uslubini özgartiriş"
+msgstr "Özgarişlarni saqlaş"
 
 #: kcm.cpp:609
 #, kde-format

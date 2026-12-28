@@ -1176,7 +1176,7 @@ msgstr "Parol:"
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapTls.qml:23
 #, kde-format
 msgid "Identity:"
-msgstr "Şaxsni tasdiqlaş:"
+msgstr "Identifikator:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_32)
 #. i18n: ectx: property (text), widget (QLabel, label_30)
@@ -1664,8 +1664,8 @@ msgid ""
 "Indicates to applications whether the connection is metered and therefore\n"
 "data usage should be restricted."
 msgstr ""
-"Ilovalarga ulaniş hisoblagiçli ekanligini va şuninig uçun\n"
-"ma'lumotlar sarfi çeklanişi kerakligini bildiradi."
+"Ilovalarga ulaniş hisoblagiçli ekanligini va şuning uçun\n"
+"maʼlumotlar sarfi çeklanişi kerakligini bildiradi."
 
 #. i18n: ectx: property (text), item, widget (KComboBox, metered)
 #: editor/settings/ui/connectionwidget.ui:164
@@ -2081,7 +2081,7 @@ msgstr ""
 "ni eʼtiborsiz qoldiriş)\n"
 "• Link-Local: avtomatik lokal manzillaşdan foydalaniş (fe80::/10)\n"
 "• Qölda: statik IP manzilini kiritiş\n"
-"• Eʼtiborsiz: IPv6 moslaşni ötkaşib yuboriş, lekin ulanişga ruxsat beriş\n"
+"• Eʼtiborsiz: IPv6 moslaşni ötkazib yuboriş, lekin ulanişga ruxsat beriş\n"
 "• Öçirilgan: IPv6 ni butunlay öçiriş"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, method)
@@ -3307,7 +3307,7 @@ msgstr "Ulaniş uzilmoqda"
 #, kde-format
 msgctxt "network interface connection failed state label"
 msgid "Connection Failed"
-msgstr "Uquvsiz ulaniş (Ulaniş muvaffaqiyatsiz tugadi)"
+msgstr "Ulaniş muvaffaqiyatsiz tugadi"
 
 #: editor/uiutils.cpp:329 editor/uiutils.cpp:363
 #, kde-format
@@ -5522,7 +5522,7 @@ msgstr "CSD qobiq skripti:"
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:117
 #, kde-format
 msgid "Allow Cisco Secure Desktop trojan"
-msgstr "Cisco Secure Desktop dasturiga ruxsat beriş"
+msgstr "Cisco Secure Desktop troyaniga ruxsat beriş"
 
 #: editorqml/qml/vpn/openconnect/Openconnect.qml:119
 #, kde-format
@@ -5993,7 +5993,7 @@ msgstr "Sertifikat identifikatorini tekşirmaslik"
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:548
 #, kde-format
 msgid "Verify whole subject exactly"
-msgstr "Butun subʼektni aniq tekşiriş"
+msgstr "Butun subyektni aniq tekşiriş"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:548
 #, kde-format
@@ -6008,17 +6008,17 @@ msgstr "Nomni prefiks böyiça tekşiriş"
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:551
 #, kde-format
 msgid "Verify subject partially (legacy mode, strongly discouraged)"
-msgstr "Subʼektni qisman tekşiriş (eskirgan rejim, tavsiya etilmaydi)"
+msgstr "Subyektni qisman tekşiriş (eskirgan rejim, tavsiya etilmaydi)"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:562
 #, kde-format
 msgid "Subject Match:"
-msgstr "Subʼekt mosligi:"
+msgstr "Subyekt mosligi:"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:567
 #, kde-format
 msgid "Connect only to servers whose certificate matches the given subject."
-msgstr "Faqat sertifikati berilgan subʼektga mos keladigan serverlarga ulaniş."
+msgstr "Faqat sertifikati berilgan subyektga mos keladigan serverlarga ulaniş."
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:576
 #, kde-format
@@ -6667,7 +6667,7 @@ msgstr "Uşbu maxfiy kalit talab qilinmaydi"
 #: editorqml/qml/vpn/wireguard/Wireguard.qml:81
 #, kde-format
 msgid "Name:"
-msgstr "Ismi:"
+msgstr "Nomi:"
 
 #: editorqml/qml/vpn/wireguard/Wireguard.qml:85
 #, kde-format
@@ -7649,7 +7649,7 @@ msgstr "%1 ga ulaniş"
 #, kde-format
 msgctxt "@title:window"
 msgid "Forget Connection"
-msgstr "Ulanişni esda saqlamaslik"
+msgstr "Ulanişni unutiş"
 
 #: qml/ForgetConnectionDialog.qml:16
 #, kde-format

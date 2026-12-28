@@ -922,7 +922,7 @@ msgstr "Subʼektni qisman tekşiriş (eskirgan rejim, tavsiya etilmaydi)"
 msgid ""
 "Subject or Common Name to verify server certificate information against."
 msgstr ""
-"Server sertifikati maʼlumotlarini tekşiriş uçun Mavzu yoki Umumiy nom (CN)."
+"Server sertifikati maʼlumotlarini tekşiriş uçun Subyekt yoki Umumiy nom (CN)."
 
 #. i18n: ectx: property (text), widget (QLabel, lbSubjectMatch)
 #: openvpnadvanced.ui:927
@@ -937,7 +937,7 @@ msgid ""
 "Connect only to servers whose certificate matches the given subject. "
 "Example: /CN=myvpn.company.com"
 msgstr ""
-"Faqat sertifikati berilgan mavzuga mos keladigan serverlargagina ulaniş. "
+"Faqat sertifikati berilgan subyektga mos keladigan serverlargagina ulaniş. "
 "Misol: /CN=myvpn.company.com"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkRemoteCertTls)

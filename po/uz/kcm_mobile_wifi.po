@@ -19,7 +19,7 @@ msgstr ""
 #: ui/ConnectDialog.qml:58
 #, kde-format
 msgid "Invalid input."
-msgstr "Notöğri kiriş."
+msgstr "Kiritilgan maʼlumot notöğri."
 
 #: ui/ConnectionInfo.qml:16
 #, kde-format

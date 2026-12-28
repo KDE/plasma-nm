@@ -231,7 +231,7 @@ msgstr "Signal sifati"
 #: ui/ModemPage.qml:157
 #, kde-format
 msgid "State"
-msgstr "Viloyat / Ştat"
+msgstr "Holati"
 
 #: ui/ModemPage.qml:165
 #, kde-format

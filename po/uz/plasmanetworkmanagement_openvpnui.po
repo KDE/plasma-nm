@@ -895,7 +895,7 @@ msgstr "Sertifikat identifikatorini tekşirmaslik"
 #: openvpnadvanced.ui:894
 #, kde-format
 msgid "Verify whole subject exactly"
-msgstr "Butun subʼektni aniq tekşiriş"
+msgstr "Butun subyektni aniq tekşiriş"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cbCertCheck)
 #: openvpnadvanced.ui:899
@@ -913,7 +913,7 @@ msgstr "Nomni prefiks böyiça tekşiriş"
 #: openvpnadvanced.ui:909
 #, kde-format
 msgid "Verify subject partially (legacy mode, strongly discouraged)"
-msgstr "Subʼektni qisman tekşiriş (eskirgan rejim, tavsiya etilmaydi)"
+msgstr "Subyektni qisman tekşiriş (eskirgan rejim, tavsiya etilmaydi)"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, lbSubjectMatch)
 #. i18n: ectx: property (toolTip), widget (QLineEdit, subjectMatch)
@@ -928,7 +928,7 @@ msgstr ""
 #: openvpnadvanced.ui:927
 #, kde-format
 msgid "Subject Match:"
-msgstr "Subʼekt mosligi:"
+msgstr "Subyekt mosligi:"
 
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, subjectMatch)
 #: openvpnadvanced.ui:943

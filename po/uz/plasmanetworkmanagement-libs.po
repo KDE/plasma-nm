@@ -1473,13 +1473,13 @@ msgstr " ms"
 #: editor/settings/ui/bond.ui:192
 #, kde-format
 msgid "Link up delay:"
-msgstr "Ulaniş keçiğişi:"
+msgstr "Ulaniş keçikişi:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
 #: editor/settings/ui/bond.ui:212
 #, kde-format
 msgid "Link down delay:"
-msgstr "Uziliş keçiğişi:"
+msgstr "Uziliş keçikişi:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_8)
 #: editor/settings/ui/bond.ui:239
@@ -1532,7 +1532,7 @@ msgstr "Ustuvorlik:"
 #: editor/settings/ui/bridge.ui:174
 #, kde-format
 msgid "Forward delay:"
-msgstr "Yönaltiriş keçiğişi:"
+msgstr "Yönaltiriş keçikişi:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: editor/settings/ui/bridge.ui:203
@@ -1865,7 +1865,7 @@ msgid ""
 "Default value -1 means that NetworkManager gets to choose and manage the "
 "actual metric of the route."
 msgstr ""
-"Masofa, keşikiş va işonçlilik kabi omillar asosida maʼlumot paketlari "
+"Masofa, keçikiş va işonçlilik kabi omillar asosida maʼlumot paketlari "
 "manziliga yetib borişi uçun eng yaxşi yölni tanlaşga yordam beradigan baho.\n"
 "\n"
 "Standart -1 qiymati NetworkManager marşrutning haqiqiy metrikasini özi "

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 01:06+0000\n"
-"PO-Revision-Date: 2026-12-17 21:17+0300\n"
+"PO-Revision-Date: 2026-12-29 22:53+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 "X-POOTLE-MTIME: 1413102236.000000\n"
 
 #: cellular/cellularmodem.cpp:148
@@ -1326,7 +1326,7 @@ msgstr "PAC dosyası:"
 #: editorqml/qml/wifisecurity/authentication/enterprise/eap/EapTtls.qml:130
 #, kde-format
 msgid "Inner authentication:"
-msgstr "Dahili doğrulama:"
+msgstr "Dâhilî doğrulama:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, fastInnerAuth)
 #. i18n: ectx: property (text), item, widget (KComboBox, peapInnerAuth)
@@ -3030,7 +3030,7 @@ msgstr ""
 "            Bir NAT eşlemlemesini geçerli tutmak veya güvenlik duvarını\n"
 "            çalışır tutmak için gönderilecek kimlik doğrulanmış paketin\n"
 "            ne kadar aralıklarla gönderileceğini belirtmek için kullanılan\n"
-"            1 ve 65535 dahil olmak üzere saniye aralığı.\n"
+"            1 ve 65535 dâhil olmak üzere saniye aralığı.\n"
 "            Örneğin, arabirim çok az trafik gönderiyorsa; ancak herhangi\n"
 "            bir zamanda bir eşten trafik alabilirse ve NAT arkasındaysa\n"
 "            arabirim 25 saniyelik düzenli bir yaşama bağlı tutma işleminden\n"
@@ -6015,7 +6015,7 @@ msgstr "Adı, öneke göre doğrula"
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:551
 #, kde-format
 msgid "Verify subject partially (legacy mode, strongly discouraged)"
-msgstr "Özneyi kısmî olarak doğrula (eski kip, şiddetle tavsiye edilmez)"
+msgstr "Özneyi kısmi olarak doğrula (eski kip, şiddetle tavsiye edilmez)"
 
 #: editorqml/qml/vpn/openvpn/OpenvpnAdvanced.qml:562
 #, kde-format

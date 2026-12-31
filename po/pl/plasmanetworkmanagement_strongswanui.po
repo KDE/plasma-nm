@@ -1,21 +1,22 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2014-2015, 2017, 2019, 2024, 2026 Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
 #
-# SPDX-FileCopyrightText: 2014, 2015, 2017, 2019, 2024 Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-26 01:06+0000\n"
-"PO-Revision-Date: 2024-02-24 16:52+0100\n"
+"PO-Revision-Date: 2026-12-30 17:28+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
-"Language-Team: Polish <kde-i18n-doc@kde.org>\n"
+"Language-Team: pl\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #: strongswanauth.cpp:62
 #, kde-format
@@ -30,11 +31,10 @@ msgid "Private Key Password:"
 msgstr "Hasło klucza prywatnego:"
 
 #: strongswanauth.cpp:66
-#, fuzzy, kde-format
-#| msgid "Private key:"
+#, kde-format
 msgctxt "@label:textbox password label for the pre-shared key"
 msgid "Pre-shared key:"
-msgstr "Klucz prywatny:"
+msgstr "Klucz współdzielony:"
 
 #: strongswanauth.cpp:68
 #, kde-format
@@ -125,14 +125,13 @@ msgstr "EAP"
 #: strongswanprop.ui:124
 #, kde-format
 msgid "EAP-TTLS"
-msgstr ""
+msgstr "EAP-TTLS"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbMethod)
 #: strongswanprop.ui:129
-#, fuzzy, kde-format
-#| msgid "Private key:"
+#, kde-format
 msgid "Pre-shared key"
-msgstr "Klucz prywatny:"
+msgstr "Klucz współdzielony"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: strongswanprop.ui:166
@@ -168,7 +167,7 @@ msgstr "Hasło użytkownika:"
 #: strongswanprop.ui:294
 #, kde-format
 msgid "Uses the same Username/Password fields as EAP above."
-msgstr ""
+msgstr "Używa tych samych pól nazwy użytkownika/hasła jak EAP powyżej."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: strongswanprop.ui:308
@@ -225,16 +224,15 @@ msgid "A list of proposals for ESP separated by \";\""
 msgstr "Lista propozycji dla ESP oddzielona znakiem \";\""
 
 #: strongswanwidget.cpp:52
-#, fuzzy, kde-format
-#| msgid "Private key:"
+#, kde-format
 msgid "Pre-shared key:"
-msgstr "Klucz prywatny:"
+msgstr "Klucz współdzielony:"
 
 #: strongswanwidget.cpp:177
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Unknown (%1)"
-msgstr ""
+msgstr "Nieznany (%1)"
 
 #~ msgid "Store"
 #~ msgstr "Przechowuj"

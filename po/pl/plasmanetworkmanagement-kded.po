@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:05+0000\n"
-"PO-Revision-Date: 2026-05-16 12:31+0200\n"
+"PO-Revision-Date: 2026-12-30 17:32+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
 "Language: pl\n"
@@ -16,74 +16,70 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
-"X-Generator: Lokalize 26.04.0\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #: ../kdedqml/mobilewizard.cpp:37
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "My country is not listed"
-msgstr ""
+msgstr "Mój kraj nie jest wymieniony"
 
 #: ../kdedqml/mobilewizard.cpp:65
-#, fuzzy, kde-format
-#| msgid "No Network Connection"
+#, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "New Mobile Broadband Connection"
-msgstr "Brak połączenia z siecią"
+msgstr "Nowe przenośne połączenie szerokopasmowe"
 
 #: ../kdedqml/mobilewizard.cpp:70
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "My plan is not listed…"
-msgstr ""
+msgstr "Mój plan nie jest wymieniony..."
 
 #: ../kdedqml/mobilewizard.cpp:246
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Installed GSM device"
-msgstr ""
+msgstr "Wgrane urządzenie GSM"
 
 #: ../kdedqml/mobilewizard.cpp:251
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Installed CDMA device"
-msgstr ""
+msgstr "Wgrane urządzenie CDMA"
 
 #: ../kdedqml/mobilewizard.cpp:332
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Any GSM device"
-msgstr ""
+msgstr "Dowolne urządzenie GSM"
 
 #: ../kdedqml/mobilewizard.cpp:333
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Any CDMA device"
-msgstr ""
+msgstr "Dowolne urządzenie CDMA"
 
 #: ../kdedqml/mobilewizard.cpp:578
-#, fuzzy, kde-format
-#| msgid "Unknown Error"
+#, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Unknown Provider"
-msgstr "Nieznany błąd"
+msgstr "Nieznany dostawca"
 
 #: ../kdedqml/mobilewizard.cpp:586
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Default"
-msgstr ""
+msgstr "Domyślne"
 
 #: ../kdedqml/mobilewizard.cpp:646
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "APN: %1"
-msgstr ""
+msgstr "APN: %1"
 
 #: ../kdedqml/passwordprompt.cpp:80
-#, fuzzy, kde-format
-#| msgctxt "@info:status 'secrets' means the authentication needed for a VPN"
-#| msgid "No secrets were requested"
+#, kde-format
 msgctxt "@info:status"
 msgid "No secrets were requested"
 msgstr "Nie zapytano o żadne dane dostępowe"
@@ -129,7 +125,7 @@ msgstr "Brakuje ustawień VPN"
 #: ../kdedqml/passwordprompt.cpp:149
 #, kde-format
 msgid "Cannot ask for the secrets of a %1 connection."
-msgstr ""
+msgstr "Nie można odpytać o dane dostępowe dla połączenia %1."
 
 #: ../kdedqml/passwordprompt.cpp:153 passworddialog.cpp:135
 #, kde-format
@@ -145,31 +141,31 @@ msgstr "Okno dialogowe danych dostępowych VPN (%1)"
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Set up a Mobile Broadband Connection"
-msgstr ""
+msgstr "Ustaw komórkowe połączenie szerokopasmowe"
 
 #: ../kdedqml/qml/MobileWizard.qml:53
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Choose your Provider's Country"
-msgstr ""
+msgstr "Wybierz kraj twojego dostawcy"
 
 #: ../kdedqml/qml/MobileWizard.qml:53
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Choose your Provider"
-msgstr ""
+msgstr "Wybierz swojego dostawcę"
 
 #: ../kdedqml/qml/MobileWizard.qml:53
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Choose your Billing Plan"
-msgstr ""
+msgstr "Wybierz twój plan bilingowy"
 
 #: ../kdedqml/qml/MobileWizard.qml:53
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Confirm Mobile Broadband Settings"
-msgstr ""
+msgstr "Potwierdź ustawienia przenośnej sieci szerokopasmowej"
 
 #: ../kdedqml/qml/MobileWizard.qml:72
 #, kde-format
@@ -178,66 +174,70 @@ msgid ""
 "This assistant helps you easily set up a mobile broadband connection to a "
 "cellular (3G) network."
 msgstr ""
+"Ten pomocnik pomoże ci łatwo ustawić połączenie komórkowej sieci "
+"szerokopasmowej (3G)."
 
 #: ../kdedqml/qml/MobileWizard.qml:80
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "You will need the following information:"
-msgstr ""
+msgstr "Będziesz potrzebował następujących danych:"
 
 #: ../kdedqml/qml/MobileWizard.qml:84
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Your broadband provider's name"
-msgstr ""
+msgstr "Nazwa dostawcy internetu szerokopasmowego"
 
 #: ../kdedqml/qml/MobileWizard.qml:84
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Your broadband billing plan name"
-msgstr ""
+msgstr "Nazwa abonamentu twojego dostawcy internetu szerokopasmowego"
 
 #: ../kdedqml/qml/MobileWizard.qml:84
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "(in some cases) Your broadband billing plan APN (Access Point Name)"
 msgstr ""
+"(w niektórych przypadkach) APN (Nazwa Punktu Dostępowego) abonamentu twojego "
+"dostawcy internetu szerokopasmowego"
 
 #: ../kdedqml/qml/MobileWizard.qml:113
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Create a connection for this mobile broadband device:"
-msgstr ""
+msgstr "Utwórz połączenie dla tego urządzenia sieci komórkowej:"
 
 #: ../kdedqml/qml/MobileWizard.qml:137
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Country List:"
-msgstr ""
+msgstr "Wykaz krajów:"
 
 #: ../kdedqml/qml/MobileWizard.qml:176
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Select your provider from a list:"
-msgstr ""
+msgstr "Wybierz swojego dostawcę z wykazu:"
 
 #: ../kdedqml/qml/MobileWizard.qml:216
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "I cannot find my provider and I wish to enter it manually:"
-msgstr ""
+msgstr "Nie mogę znaleźć swojego dostawcy i chcę go podać ręcznie:"
 
 #: ../kdedqml/qml/MobileWizard.qml:245
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Select your plan:"
-msgstr ""
+msgstr "Wybierz swój plan:"
 
 #: ../kdedqml/qml/MobileWizard.qml:260
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Selected plan APN (Access Point Name):"
-msgstr ""
+msgstr "Wybrany APN (z ang. Nazwa Punktu Dostępowego) dla planu:"
 
 #: ../kdedqml/qml/MobileWizard.qml:289
 #, kde-format
@@ -248,49 +248,55 @@ msgid ""
 "\n"
 "If you are unsure of your plan please ask your provider for your plan's APN."
 msgstr ""
+"Uwaga: Wybranie nieprawidłowego planu może skutkować problemami "
+"rozliczeniowymi dla twojego konta internetowego lub może uniemożliwić "
+"łączność.\n"
+"\n"
+"Jeżeli nie jesteś pewny(a) twojego planu, to zapytaj dostawcy o APN twojego "
+"planu."
 
 #: ../kdedqml/qml/MobileWizard.qml:306
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid ""
 "Your mobile broadband connection is configured with the following settings:"
-msgstr ""
+msgstr "Twoje szerokopasmowe połączenie przenośnej ma następujące ustawienia:"
 
 #: ../kdedqml/qml/MobileWizard.qml:313
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Your Provider:"
-msgstr ""
+msgstr "Twój dostawca:"
 
 #: ../kdedqml/qml/MobileWizard.qml:329
 #, kde-format
 msgctxt "Mobile Connection Wizard"
 msgid "Your Plan:"
-msgstr ""
+msgstr "Twój Plan:"
 
 #: ../kdedqml/qml/MobileWizard.qml:363
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
-msgstr ""
+msgstr "Anuluj"
 
 #: ../kdedqml/qml/MobileWizard.qml:373
 #, kde-format
 msgctxt "@action:button Go to the previous wizard page"
 msgid "Back"
-msgstr ""
+msgstr "Wstecz"
 
 #: ../kdedqml/qml/MobileWizard.qml:380
 #, kde-format
 msgctxt "@action:button"
 msgid "Finish"
-msgstr ""
+msgstr "Zakończ"
 
 #: ../kdedqml/qml/MobileWizard.qml:380
 #, kde-format
 msgctxt "@action:button Go to the next wizard page"
 msgid "Next"
-msgstr ""
+msgstr "Dalej"
 
 #. i18n: ectx: property (text), widget (QLabel, labelPass)
 #: ../kdedqml/qml/PasswordPrompt.qml:90 passworddialog.ui:92
@@ -465,17 +471,13 @@ msgstr ""
 "dostępu do Internetu."
 
 #: modemmonitor.cpp:224
-#, fuzzy, kde-format
-#| msgctxt "Title for GSM PIN/PUK unlock error dialog"
-#| msgid "PIN/PUK unlock error"
+#, kde-format
 msgctxt "@title Notification for a SIM that could not be unlocked"
 msgid "PIN/PUK unlock error"
 msgstr "Błąd odblokowania PIN/PUK"
 
 #: modemmonitor.cpp:225
-#, fuzzy, kde-format
-#| msgctxt "Text in GSM PIN/PUK unlock error dialog"
-#| msgid "Error unlocking modem: %1"
+#, kde-format
 msgctxt "@info"
 msgid "Error unlocking modem: %1"
 msgstr "Błąd odblokowywania modemu: %1"

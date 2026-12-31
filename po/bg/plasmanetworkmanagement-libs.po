@@ -7690,39 +7690,3 @@ msgstr "Качване"
 #, kde-format
 msgid "Download"
 msgstr "Изтегляне"
-
-#~ msgid "FortiSSLVPN Authentication"
-#~ msgstr "Автентикация на FortiSSLVPN"
-
-#~ msgid "One Time Password"
-#~ msgstr "Еднократна парола"
-
-#~ msgid "Iodine VPN"
-#~ msgstr "Iodine VPN"
-
-#~ msgid "L2TP VPN"
-#~ msgstr "L2TP VPN"
-
-#~ msgid "Libreswan VPN"
-#~ msgstr "Libreswan VPN"
-
-#~ msgid "OpenVPN VPN"
-#~ msgstr "OpenVPN VPN"
-
-#~ msgid "PPTP VPN"
-#~ msgstr "PPTP VPN"
-
-#~ msgid "Password passed to PPTP when prompted for it."
-#~ msgstr "Парола, предавана на PPTP при заявка."
-
-#~ msgid "SSH VPN"
-#~ msgstr "SSH VPN"
-
-#~ msgid "SSTP VPN"
-#~ msgstr "SSTP VPN"
-
-#~ msgid "strongSwan VPN"
-#~ msgstr "strongSwan VPN"
-
-#~ msgid "VPNC Authentication"
-#~ msgstr "Автентификация на VPNC"

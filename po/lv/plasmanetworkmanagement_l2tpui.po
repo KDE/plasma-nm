@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 03:00+0000\n"
-"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -433,7 +433,7 @@ msgstr "Piespiest UDP iekapsulēšanu"
 #: l2tpipsec.ui:352
 #, kde-format
 msgid "Remote ID:"
-msgstr "Attālinātais ID:"
+msgstr "Attālais ID:"
 
 #: l2tpipsecwidget.cpp:46
 #, kde-format

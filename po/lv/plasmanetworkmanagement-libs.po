@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 01:06+0000\n"
-"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -6226,7 +6226,7 @@ msgstr "Papildu SSH opcijas:"
 #: editorqml/qml/vpn/ssh/SshAdvanced.qml:109
 #, kde-format
 msgid "Remote device number:"
-msgstr "Attālinātās ierīces numurs:"
+msgstr "Attālās ierīces numurs:"
 
 #: editorqml/qml/vpn/ssh/SshAdvanced.qml:129
 #, kde-format
@@ -6236,7 +6236,7 @@ msgstr "Izmantot TAP ierīci"
 #: editorqml/qml/vpn/ssh/SshAdvanced.qml:142
 #, kde-format
 msgid "Remote username"
-msgstr "Attālinātais lietotājvārds"
+msgstr "Attālais lietotājvārds"
 
 #: editorqml/qml/vpn/ssh/SshAdvanced.qml:162
 #, kde-format

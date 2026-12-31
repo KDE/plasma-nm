@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -41,7 +41,7 @@ msgstr "Papildu SSH opcijas:"
 #: sshadvanced.ui:88
 #, kde-format
 msgid "Remote device number:"
-msgstr "Attālinātās ierīces numurs:"
+msgstr "Attālās ierīces numurs:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chk_useTapDevice)
 #: sshadvanced.ui:107
@@ -96,7 +96,7 @@ msgstr "Tīkla iestatījumi"
 #: sshwidget.ui:79 sshwidget.ui:134
 #, kde-format
 msgid "Remote IP Address:"
-msgstr "Attālinātā IP adrese:"
+msgstr "Attālā IP adrese:"
 
 #. i18n: ectx: property (text), widget (QLabel, lbl_localIp)
 #. i18n: ectx: property (text), widget (QLabel, lbl_localIpv6)

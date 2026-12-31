@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-nm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 03:00+0000\n"
-"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -44,8 +44,8 @@ msgid ""
 "You can specify multiple hosts for redundancy (use commas or spaces as "
 "delimiters)."
 msgstr ""
-"Attālinātā vārteja(as), pēc izvēles norādot portu un protokolu (piemēram, "
-"ovpn.corp.com:1234:tcp).\n"
+"Attālā vārteja(as), pēc izvēles norādot portu un protokolu (piemēram, ovpn."
+"corp.com:1234:tcp).\n"
 "Rezervei varat norādīt vairākus resursdatorus (tos varat atdalīt ar komatiem "
 "vai atstarpēm)."
 
@@ -509,7 +509,7 @@ msgstr ""
 #: openvpnadvanced.ui:364
 #, kde-format
 msgid "Randomize remote hosts"
-msgstr "Sajaukt vietām attālinātos resursdatorus"
+msgstr "Sajaukt vietām attālos resursdatorus"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkRandRemHostname)
 #: openvpnadvanced.ui:371
@@ -966,7 +966,7 @@ msgstr "Pārbaudīt otras puses (servera) sertifikāta lietojuma parakstu"
 #: openvpnadvanced.ui:975
 #, kde-format
 msgid "Remote peer certificate TLS type:"
-msgstr "Attālinātā otras puses sertifikāta TLS tips:"
+msgstr "Attālās puses sertifikāta TLS tips:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbRemoteCertTls)
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbNsCertType)
@@ -1004,7 +1004,7 @@ msgstr "Pārbaudīt otras puses (servera) sertifikāta „nsCertType“ apzīmē
 #: openvpnadvanced.ui:1023
 #, kde-format
 msgid "Remote peer certificate nsCert designation:"
-msgstr "Attālināts otras puses sertifikāta „nsCert“ apzīmējums:"
+msgstr "Attālās puses sertifikāta „nsCert“ apzīmējums:"
 
 #. i18n: ectx: property (toolTip), widget (QGroupBox, useExtraTlsAuth)
 #: openvpnadvanced.ui:1052
@@ -1222,7 +1222,7 @@ msgstr ""
 #, kde-format
 msgid "Connect to remote host through a proxy with this address."
 msgstr ""
-"Savienoties ar attālinātu resursdatoru caur starpniekserveri, izmantojot šo "
+"Savienoties ar attālu resursdatoru caur starpniekserveri, izmantojot šo "
 "adresi."
 
 #. i18n: ectx: property (text), widget (QLabel, label_12)
@@ -1237,7 +1237,7 @@ msgstr "Servera adrese:"
 #, kde-format
 msgid "Connect to remote host through a proxy with this port."
 msgstr ""
-"Savienoties ar attālinātu resursdatoru caur starpniekserveri, izmantojot šo "
+"Savienoties ar attālu resursdatoru caur starpniekserveri, izmantojot šo "
 "portu."
 
 #. i18n: ectx: property (text), widget (QLabel, label_13)

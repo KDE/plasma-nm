@@ -46,7 +46,9 @@ ConnectionIcon::ConnectionIcon(QObject *parent)
             NetworkManager::WirelessDevice::Ptr wifiDevice = device.staticCast<NetworkManager::WirelessDevice>();
             if (wifiDevice) {
                 connect(wifiDevice.data(), &NetworkManager::WirelessDevice::availableConnectionAppeared, this, &ConnectionIcon::wirelessNetworkAppeared);
+                connect(wifiDevice.data(), &NetworkManager::WirelessDevice::availableConnectionDisappeared, this, &ConnectionIcon::wirelessNetworkDisappeared);
                 connect(wifiDevice.data(), &NetworkManager::WirelessDevice::networkAppeared, this, &ConnectionIcon::wirelessNetworkAppeared);
+                connect(wifiDevice.data(), &NetworkManager::WirelessDevice::networkDisappeared, this, &ConnectionIcon::wirelessNetworkDisappeared);
             }
         }
     }
@@ -249,6 +251,11 @@ void ConnectionIcon::wirelessNetworkAppeared(const QString &network)
     setIcons();
 }
 
+void ConnectionIcon::wirelessNetworkDisappeared(const QString &network)
+{
+    wirelessNetworkAppeared(network);
+}
+
 void ConnectionIcon::setStates()
 {
     bool connecting = false;
@@ -418,7 +425,9 @@ void ConnectionIcon::setDisconnectedIcon()
     }
 
     bool wired = false;
-    bool wireless = false;
+    bool hasWirelessDevice = false;
+    bool wirelessEnabled = false;
+    bool hasAvailableWirelessNetworks = false;
     bool modem = false;
 
     m_limited = false;
@@ -427,10 +436,16 @@ void ConnectionIcon::setDisconnectedIcon()
     for (const NetworkManager::Device::Ptr &device : NetworkManager::networkInterfaces()) {
         if (device->type() == NetworkManager::Device::Ethernet) {
             wired = hasEthernetCarrier();
-        } else if (device->type() == NetworkManager::Device::Wifi //
-                   && NetworkManager::isWirelessHardwareEnabled()) {
-            wireless = true;
-        } else if (device->type() == NetworkManager::Device::Modem //
+        } else if (device->type() == NetworkManager::Device::Wifi) {
+            hasWirelessDevice = true;
+            if (NetworkManager::isWirelessEnabled() && NetworkManager::isWirelessHardwareEnabled()) {
+                wirelessEnabled = true;
+                NetworkManager::WirelessDevice::Ptr wifiDevice = device.objectCast<NetworkManager::WirelessDevice>();
+                if (wifiDevice && (!wifiDevice->accessPoints().isEmpty() || !wifiDevice->availableConnections().isEmpty())) {
+                    hasAvailableWirelessNetworks = true;
+                }
+            }
+        } else if (device->type() == NetworkManager::Device::Modem 
                    && NetworkManager::isWwanHardwareEnabled()) {
             modem = true;
         }
@@ -440,13 +455,21 @@ void ConnectionIcon::setDisconnectedIcon()
         setConnectionIcon(QStringLiteral("network-wired-disconnected"));
         setConnectionTooltipIcon(QStringLiteral("network-wired"));
         return;
-    } else if (wireless) {
+    } else if (hasAvailableWirelessNetworks) {
+        setConnectionIcon(QStringLiteral("network-wireless-available"));
+        setConnectionTooltipIcon(QStringLiteral("network-wireless-connected-00"));
+        return;
+    } else if (wirelessEnabled) {
         setConnectionIcon(QStringLiteral("network-wireless-disconnected"));
         setConnectionTooltipIcon(QStringLiteral("network-wireless-connected-00"));
         return;
     } else if (modem) {
         setConnectionIcon(QStringLiteral("network-mobile-available"));
         setConnectionTooltipIcon(QStringLiteral("phone"));
+        return;
+    } else if (hasWirelessDevice) {
+        setConnectionIcon(QStringLiteral("network-wireless-off"));
+        setConnectionTooltipIcon(QStringLiteral("network-wireless-off"));
         return;
     } else {
         setConnectionIcon(QStringLiteral("network-unavailable"));

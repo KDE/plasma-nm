@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:15+0000\n"
-"PO-Revision-Date: 2026-12-24 17:59+0300\n"
+"PO-Revision-Date: 2026-12-30 16:57+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -902,7 +902,7 @@ msgstr "Adı tam olarak onayla"
 #: openvpnadvanced.ui:904
 #, kde-format
 msgid "Verify name by prefix"
-msgstr "Adı önek tarafından onayla"
+msgstr "Adı ön ek tarafından onayla"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cbCertCheck)
 #: openvpnadvanced.ui:909

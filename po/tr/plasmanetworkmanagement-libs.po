@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 03:16+0000\n"
-"PO-Revision-Date: 2026-12-29 22:53+0300\n"
+"PO-Revision-Date: 2026-12-30 16:57+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -1021,7 +1021,7 @@ msgstr "Adres"
 #, kde-format
 msgctxt "Header text for IPv6 prefix"
 msgid "Prefix"
-msgstr "Önek"
+msgstr "Ön Ek"
 
 #: editor/settings/ipv6widget.cpp:46 editor/widgets/ipv6routeswidget.cpp:30
 #, kde-format
@@ -2808,7 +2808,7 @@ msgid ""
 msgstr ""
 "İsteğe bağlı.\n"
 "Giden paketler için bir fwmark. “0” veya “off” olarak ayarlanırsa\n"
-"bu seçenek devre dışı bırakılır. 0x ile öneklenirse onaltılık\n"
+"bu seçenek devre dışı bırakılır. 0x ile ön eklenirse onaltılık\n"
 "olarak da belirtilebilir."
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, mtuLineEdit)
@@ -4615,7 +4615,7 @@ msgstr "IPv6’yı kullan"
 #: editorqml/qml/vpn/ssh/Ssh.qml:125
 #, kde-format
 msgid "Prefix:"
-msgstr "Önek:"
+msgstr "Ön ek:"
 
 #: editorqml/qml/vpn/ssh/Ssh.qml:140
 #, kde-format
@@ -5080,7 +5080,7 @@ msgstr "Metrik"
 #, kde-format
 msgctxt "@title:column IPv6 prefix length"
 msgid "Prefix"
-msgstr "Önek"
+msgstr "Ön Ek"
 
 #: editorqml/settings/wificonnectionsettings/wifisetting.cpp:292
 #, kde-format
